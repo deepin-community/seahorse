@@ -155,10 +155,10 @@ public class GkrNetworkPassInfo : ItemInfo {
             return;
 
         /* If it's customized by the application or user then display that */
-        if (!is_custom_network_label (server, user, object, port, label))
-            this.label = calc_network_label (attrs, true);
-        else
+        if (is_custom_network_label (server, user, object, port, label))
             this.label = label;
+        else
+            this.label = calc_network_label (attrs, true);
 
         unowned string symbol = "@";
         if (user == null) {
@@ -170,9 +170,13 @@ public class GkrNetworkPassInfo : ItemInfo {
             object = "";
 
         if (server != null && protocol != null) {
-            this.details = GLib.Markup.printf_escaped("%s://%s%s%s/%s",
+            var full_url = GLib.Markup.printf_escaped("%s://%s%s%s/%s",
                                                       protocol, user, symbol,
                                                       server, object);
+            if (this.label == null || this.label == "")
+                this.label = full_url;
+            else
+                this.details = full_url;
         }
     }
 
@@ -198,7 +202,7 @@ public class GkrNetworkPassInfo : ItemInfo {
         if (object != null)
             generated.append_printf ("/%s", object);
 
-        return (generated.str == label);
+        return (generated.str != label);
     }
 
     private string? calc_network_label(HashTable<string, string>? attrs,
@@ -224,6 +228,21 @@ public class GkrNetworkPassInfo : ItemInfo {
                                  string match) {
         unowned string? protocol = get_attribute_string(attrs, "protocol");
         return protocol != null && protocol.ascii_casecmp(match) == 0;
+    }
+}
+
+/** Used for Evolution-Data-Server (E-D-S) passwordss */
+public class EdsPassInfo : ItemInfo {
+
+    public EdsPassInfo(string label, HashTable<string, string>? attrs) {
+        base(label, attrs, null);
+
+        // Set the Epiphany icon
+        query_installed_apps("org.gnome.Evolution");
+
+        unowned string? uri = get_attribute_string(attrs, "e-source-uid");
+        if (uri != null)
+            this.details = uri;
     }
 }
 

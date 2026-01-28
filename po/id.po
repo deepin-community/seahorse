@@ -4,21 +4,21 @@
 #
 # Andika Triwidada <andika@gmail.com>, 2010, 2011, 2012, 2013, 2014.
 # Dirgita <dirgitadevina@yahoo.co.id>, 2011, 2012, 2014.
-# Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2017-2021.
+# Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2017-2022.
 msgid ""
 msgstr ""
 "Project-Id-Version: seahorse master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues\n"
-"POT-Creation-Date: 2021-08-21 10:41+0000\n"
-"PO-Revision-Date: 2021-08-26 13:31+0700\n"
-"Last-Translator: Andika Triwidada <andika@gmail.com>\n"
+"POT-Creation-Date: 2022-06-26 18:42+0000\n"
+"PO-Revision-Date: 2022-07-12 17:40+0700\n"
+"Last-Translator: Kukuh Syafaat <kukuhsyafaat@gnome.org>\n"
 "Language-Team: Indonesian <gnome-l10n-id@googlegroups.com>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural= n!=1;\n"
-"X-Generator: Poedit 2.4.3\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.1.1\n"
 
 #: common/add-keyserver-dialog.vala:32
 msgid "Add Key Server"
@@ -67,13 +67,13 @@ msgstr "Pilih tanggal dari suatu kalender"
 #: pgp/seahorse-gpgme-revoke-dialog.ui:74 pgp/seahorse-keyserver-sync.ui:79
 #: pgp/seahorse-revoke.ui:73 pkcs11/pkcs11-request.vala:55
 #: pkcs11/pkcs11-request.vala:106 src/import-dialog.vala:34
-#: src/key-manager.vala:270
+#: src/key-manager.vala:270 ssh/seahorse-ssh-generate.ui:193
 msgid "_Cancel"
 msgstr "_Batal"
 
 #. Delete item
 #: common/delete-dialog.vala:91 pgp/seahorse-gpgme-photos.c:319
-#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:393
+#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:390
 msgid "_Delete"
 msgstr "_Hapus"
 
@@ -424,8 +424,10 @@ msgid "Height (in pixels) of the window."
 msgstr "Tinggi (dalam piksel) dari jendela."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:6
-msgid "Seahorse"
-msgstr "Seahorse"
+#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:174
+#: src/seahorse-key-manager.ui:291
+msgid "Passwords and Keys"
+msgstr "Kata Sandi dan Kunci"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:7
 #: data/org.gnome.seahorse.Application.desktop.in.in:4
@@ -433,39 +435,36 @@ msgid "Manage your passwords and encryption keys"
 msgstr "Kelola kata sandi dan kunci enkripsi Anda"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:9
-msgid "Seahorse is a GNOME application for managing encryption keys."
-msgstr "Seahorse adalah aplikasi GNOME untuk mengelola kunci enkripsi."
+msgid "Passwords and Keys is a GNOME application for managing encryption keys."
+msgstr ""
+"Kata Sandi dan Kunci adalah aplikasi GNOME untuk mengelola kunci enkripsi."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:12
 msgid ""
-"With seahorse you can create and manage PGP keys, create and manage SSH "
-"keys, publish and retrieve keys from key servers, cache your passphrase so "
-"you don’t have to keep typing it and backup your keys and keyring."
+"With Passwords and Keys you can create and manage PGP keys, create and "
+"manage SSH keys, publish and retrieve keys from key servers, cache your "
+"passphrase so you don’t have to keep typing it and backup your keys and "
+"keyring."
 msgstr ""
-"Dengan seahorse Anda dapat membuat dan mengelola kunci PGP, membuat dan "
-"mengelola kunci SSH, menerbitkan dan mengambil kunci dari peladen kunci, "
-"menyinggahkan frasa sandi Anda sehingga Anda tak perlu setiap kali "
-"mengetikkannya, dan membuat cadangan kunci dan ring kunci Anda."
+"Dengan Kata Sandi dan Kunci Anda dapat membuat dan mengelola kunci PGP, "
+"membuat dan mengelola kunci SSH, menerbitkan dan mengambil kunci dari "
+"peladen kunci, menyinggahkan frasa sandi Anda sehingga Anda tak perlu setiap "
+"kali mengetikkannya, dan membuat cadangan kunci dan ring kunci Anda."
 
-#: data/org.gnome.seahorse.Application.appdata.xml.in:171
+#: data/org.gnome.seahorse.Application.appdata.xml.in:220
 msgid "The GNOME Project"
 msgstr "Proyek GNOME"
 
-#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:171
-#: src/seahorse-key-manager.ui:291
-msgid "Passwords and Keys"
-msgstr "Kata Sandi dan Kunci"
-
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.seahorse.Application.desktop.in.in:6
-msgid "keyring;encryption;security;sign;ssh;"
-msgstr "ring kunci;enkripsi;keamanan;tanda tangan;ssh;"
+msgid "keyring;encryption;security;sign;ssh;gpg;pgp;"
+msgstr "ring kunci;enkripsi;keamanan;tanda tangan;ssh;gpg;pgp;"
 
 #: gkr/gkr-backend.vala:43
 msgid "Stored personal passwords, credentials and secrets"
 msgstr "Kata sandi, kredensial, dan rahasia pribadi yang tersimpan"
 
-#: gkr/gkr-item-add.vala:113 src/sidebar.vala:451
+#: gkr/gkr-item-add.vala:113 src/sidebar.vala:448
 msgid "Couldn’t unlock"
 msgstr "Tidak dapat membuka kunci"
 
@@ -589,7 +588,6 @@ msgstr "Anda yakin ingin menghapus kata sandi \"%s\"?"
 msgid "Are you sure you want to delete %d password?"
 msgid_plural "Are you sure you want to delete %d passwords?"
 msgstr[0] "Anda yakin ingin menghapus %d kata sandi?"
-msgstr[1] "Anda yakin ingin menghapus %d kata sandi?"
 
 #: gkr/gkr-keyring-add.vala:52
 msgid "Couldn’t add keyring"
@@ -826,7 +824,7 @@ msgstr "Buat ID pengguna baru"
 msgid "Decryption failed. You probably do not have the decryption key."
 msgstr "Dekripsi gagal. Anda barangkali tidak memiliki kunci dekripsi."
 
-#: pgp/seahorse-gpgme.c:73 pgp/seahorse-hkp-source.c:477
+#: pgp/seahorse-gpgme.c:73
 msgid "The operation was cancelled"
 msgstr "Operasi dibatalkan"
 
@@ -872,7 +870,7 @@ msgid "PGP keys"
 msgstr "Kunci PGP"
 
 #: pgp/seahorse-gpgme-generate-dialog.c:81 pkcs11/pkcs11-generate.vala:60
-#: ssh/seahorse-ssh-generate.ui:147
+#: ssh/seahorse-ssh-generate.ui:130
 msgid "RSA"
 msgstr "RSA"
 
@@ -935,11 +933,11 @@ msgstr "Opsi kunci tingk_at lanjut"
 msgid "_Comment"
 msgstr "_Komentar"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:127
+#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:110
 msgid "Encryption _Type"
 msgstr "_Tipe Enkripsi"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:164
+#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:147
 msgid "Key _Strength (bits)"
 msgstr "Kekuatan Kun_ci (bit)"
 
@@ -970,7 +968,6 @@ msgstr "Anda yakin ingin menghapus %s secara permanen?"
 msgid "Are you sure you want to permanently delete %d keys?"
 msgid_plural "Are you sure you want to permanently delete %d keys?"
 msgstr[0] "Anda yakin ingin menghapus %d kunci secara permanen?"
-msgstr[1] "Anda yakin ingin menghapus %d kunci secara permanen?"
 
 #: pgp/seahorse-gpgme-key-op.c:362
 msgid "Wrong password"
@@ -1013,7 +1010,6 @@ msgstr "Frasa Sandi"
 msgid "Loaded %d key"
 msgid_plural "Loaded %d keys"
 msgstr[0] "Termuat %d kunci"
-msgstr[1] "Termuat %d kunci"
 
 #: pgp/seahorse-gpgme-keyring.c:638
 msgid ""
@@ -1291,18 +1287,6 @@ msgstr "Tak diketahui"
 msgid "ElGamal"
 msgstr "ElGamal"
 
-#: pgp/seahorse-hkp-source.c:499
-#, c-format
-msgid "Search was not specific enough. Server “%s” found too many keys."
-msgstr ""
-"Pencarian tidak cukup spesifik. Peladen \"%s\" menemukan terlalu banyak "
-"kunci."
-
-#: pgp/seahorse-hkp-source.c:503
-#, c-format
-msgid "Couldn’t communicate with server “%s”: %s"
-msgstr "Tidak dapat berkomunikasi dengan peladen \"'%s\": %s"
-
 #: pgp/seahorse-keyserver-results.c:62
 #, c-format
 msgid "Couldn’t import key: %s"
@@ -1379,7 +1363,6 @@ msgstr "Tidak dapat mengambil kunci dari peladen: %s"
 msgid "<b>%d key is selected for synchronizing</b>"
 msgid_plural "<b>%d keys are selected for synchronizing</b>"
 msgstr[0] "<b>%d kunci dipilih untuk penyelarasan</b>"
-msgstr[1] "<b>%d kunci dipilih untuk penyelarasan</b>"
 
 #: pgp/seahorse-keyserver-sync.c:304
 msgid "Synchronizing keys…"
@@ -1456,7 +1439,6 @@ msgstr "Kunci PGP dipakai untuk mengenkripsi surel atau berkas"
 msgid "(and %d other)"
 msgid_plural "(and %d others)"
 msgstr[0] "(dan %d lainnya)"
-msgstr[1] "(dan %d lainnya)"
 
 #: pgp/seahorse-pgp-key.c:625
 msgid "Personal PGP key"
@@ -1851,7 +1833,6 @@ msgstr "Sertifikat pribadi"
 msgid "Are you sure you want to permanently delete %d certificate?"
 msgid_plural "Are you sure you want to permanently delete %d certificates?"
 msgstr[0] "Anda yakin ingin menghapus %d sertifikat secara permanen?"
-msgstr[1] "Anda yakin ingin menghapus %d sertifikat secara permanen?"
 
 #: pkcs11/pkcs11-generate.vala:229
 msgid "Couldn’t generate private key"
@@ -1877,7 +1858,7 @@ msgstr "Tanpa nama"
 msgid "Failed to export certificate"
 msgstr "Gagal mengekspor sertifikat"
 
-#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:467
+#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:464
 msgid "Couldn’t delete"
 msgstr "Tidak dapat menghapus"
 
@@ -1979,14 +1960,14 @@ msgstr "Kontribusi:"
 msgid "Version of this application"
 msgstr "Versi aplikasi ini"
 
-#: src/application.vala:173
+#: src/application.vala:176
 msgid "translator-credits"
 msgstr ""
 "Andika Triwidada <andika@gmail.com>, 2010-2014, 2016, 2021.\n"
 "Dirgita <dirgitadevina@yahoo.co.id>, 2011.\n"
-"Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2017-2021."
+"Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2017-2022."
 
-#: src/application.vala:176
+#: src/application.vala:179
 msgid "Seahorse Project Homepage"
 msgstr "Situs Web Proyek Seahorse"
 
@@ -1998,12 +1979,12 @@ msgstr "Data yang akan diimpor"
 msgid "_Import"
 msgstr "_Impor"
 
-#: src/import-dialog.vala:74
+#: src/import-dialog.vala:77
 msgid "Import failed"
 msgstr "Pengimporan gagal"
 
 #. The prompt
-#: src/key-manager.vala:268 ssh/operation.vala:324
+#: src/key-manager.vala:268 ssh/operation.vala:216
 msgid "Import Key"
 msgstr "Impor Kunci"
 
@@ -2136,11 +2117,15 @@ msgstr "Penyaring"
 msgid "This collection seems to be empty"
 msgstr "Koleksi ini tampaknya kosong"
 
-#: src/seahorse-key-manager.ui:525
+#: src/seahorse-key-manager.ui:521
+msgid "Add new items"
+msgstr "Tambah butir baru"
+
+#: src/seahorse-key-manager.ui:536
 msgid "Keyring is locked"
 msgstr "Ring kunci terkunci"
 
-#: src/seahorse-key-manager.ui:530
+#: src/seahorse-key-manager.ui:541
 msgid "Unlock"
 msgstr "Buka Kunci"
 
@@ -2162,20 +2147,20 @@ msgid "Configure Key for Secure Shell…"
 msgstr "Konfigurasikan Kunci bagi _Secure Shell…"
 
 #. Lock and unlock items
-#: src/sidebar.vala:380
+#: src/sidebar.vala:377
 msgid "_Lock"
 msgstr "_Mengunci"
 
-#: src/sidebar.vala:385
+#: src/sidebar.vala:382
 msgid "_Unlock"
 msgstr "B_uka kunci"
 
 #. Properties item
-#: src/sidebar.vala:402
+#: src/sidebar.vala:399
 msgid "_Properties"
 msgstr "_Properti"
 
-#: src/sidebar.vala:432
+#: src/sidebar.vala:429
 msgid "Couldn’t lock"
 msgstr "Tidak dapat mengunci"
 
@@ -2197,7 +2182,6 @@ msgstr "Anda yakin ingin menghapus kunci secure shell \"%s\"?"
 msgid "Are you sure you want to delete %u secure shell key?"
 msgid_plural "Are you sure you want to delete %u secure shell keys?"
 msgstr[0] "Anda yakin ingin menghapus %u kunci secure shell?"
-msgstr[1] "Anda yakin ingin menghapus %u kunci secure shell?"
 
 #: ssh/exporter.vala:52
 msgid "Secret SSH keys"
@@ -2215,17 +2199,17 @@ msgstr "Kunci SSH"
 msgid "No public key file is available for this key."
 msgstr "Tak tersedia berkas kunci publik bagi kunci ini."
 
-#: ssh/generate.vala:94
+#: ssh/generate.vala:85
+msgid "Creating Secure Shell Key"
+msgstr "Membuat Kunci Secure Shell"
+
+#: ssh/generate.vala:93
 msgid "Couldn’t load newly generated Secure Shell key"
 msgstr "Tidak dapat memuat kunci Secure Shell yang baru dibuat"
 
-#: ssh/generate.vala:98
+#: ssh/generate.vala:96
 msgid "Couldn’t generate Secure Shell key"
 msgstr "Tidak dapat membuat kunci Secure Shell"
-
-#: ssh/generate.vala:101
-msgid "Creating Secure Shell Key"
-msgstr "Membuat Kunci Secure Shell"
 
 #: ssh/key-length-chooser.vala:92
 msgid "1024 bits"
@@ -2277,26 +2261,26 @@ msgstr "(Kunci Secure Shell Tak Dapat Dibaca)"
 msgid "Secure Shell Key"
 msgstr "Kunci Secure Shell"
 
-#: ssh/operation.vala:219
+#: ssh/operation.vala:111
 msgid "Remote Host Password"
 msgstr "Kata Sandi Host Jauh"
 
-#: ssh/operation.vala:262
+#: ssh/operation.vala:154
 msgid "Enter Key Passphrase"
 msgstr "Masukkan Frasa Sandi Kunci"
 
-#: ssh/operation.vala:288
+#: ssh/operation.vala:180
 msgid "Passphrase for New Secure Shell Key"
 msgstr "Frasa Sandi bagi Kunci Secure Shell Baru"
 
 #. No filename specified, make one up
 #. Add the comment to the output
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 #, c-format
 msgid "Importing key: %s"
 msgstr "Mengimpor kunci: %s"
 
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 msgid "Importing key. Enter passphrase"
 msgstr "Mengimpor kunci. Masukkan frasa kunci"
 
@@ -2327,37 +2311,37 @@ msgstr "Masukkan frasa sandi baru bagi: %s"
 msgid "Enter the new passphrase again: %s"
 msgstr "Masukkan frasa sandi baru lagi: %s"
 
-#: ssh/seahorse-ssh-generate.ui:8
+#: ssh/seahorse-ssh-generate.ui:7
 msgid "New Secure Shell Key"
 msgstr "Kunci Secure Shell Baru"
 
-#: ssh/seahorse-ssh-generate.ui:55
+#: ssh/seahorse-ssh-generate.ui:38
 msgid "A Secure Shell (SSH) key lets you connect securely to other computers."
 msgstr ""
 "Suatu kunci Secure Shell (SSH) memungkinkan Anda menyambung secara aman ke "
 "komputer lain."
 
-#: ssh/seahorse-ssh-generate.ui:78
+#: ssh/seahorse-ssh-generate.ui:61
 msgid "_Description"
 msgstr "_Deskripsi"
 
-#: ssh/seahorse-ssh-generate.ui:111
+#: ssh/seahorse-ssh-generate.ui:94
 msgid "Your email address, or a reminder of what this key is for."
 msgstr "Alamat surel Anda, atau suatu pengingat tentang apa guna kunci ini."
 
-#: ssh/seahorse-ssh-generate.ui:148
+#: ssh/seahorse-ssh-generate.ui:131
 msgid "DSA"
 msgstr "DSA"
 
-#: ssh/seahorse-ssh-generate.ui:149
+#: ssh/seahorse-ssh-generate.ui:132
 msgid "ECDSA"
 msgstr "ECDSA"
 
-#: ssh/seahorse-ssh-generate.ui:150
+#: ssh/seahorse-ssh-generate.ui:133
 msgid "ED25519"
 msgstr "ED25519"
 
-#: ssh/seahorse-ssh-generate.ui:195
+#: ssh/seahorse-ssh-generate.ui:178
 msgid ""
 "If there is a computer you want to use this key with, you can set up that "
 "computer to recognize your new key."
@@ -2365,13 +2349,9 @@ msgstr ""
 "Bila sudah ada komputer yang ingin Anda pakaikan kunci ini, Anda dapat "
 "menyiapkan komputer tersebut untuk mengenal kunci Anda sekarang."
 
-#: ssh/seahorse-ssh-generate.ui:221
-msgid "_Just Create Key"
-msgstr "_Hanya Buat Kunci"
-
-#: ssh/seahorse-ssh-generate.ui:235
-msgid "_Create and Set Up"
-msgstr "_Buat dan Siapkan"
+#: ssh/seahorse-ssh-generate.ui:201
+msgid "_Generate"
+msgstr "_Jangkitkan"
 
 #: ssh/seahorse-ssh-key-properties.ui:11
 msgid "SSH Key Properties"
@@ -2476,3 +2456,20 @@ msgstr "Tidak dapat menata kunci Secure Shell pada komputer jauh."
 #: ssh/upload.vala:71
 msgid "Configuring Secure Shell Keys…"
 msgstr "Mengkonfigurasi Kunci Secure Shell…"
+
+#~ msgid "Search was not specific enough. Server “%s” found too many keys."
+#~ msgstr ""
+#~ "Pencarian tidak cukup spesifik. Peladen \"%s\" menemukan terlalu banyak "
+#~ "kunci."
+
+#~ msgid "Couldn’t communicate with server “%s”: %s"
+#~ msgstr "Tidak dapat berkomunikasi dengan peladen \"'%s\": %s"
+
+#~ msgid "_Just Create Key"
+#~ msgstr "_Hanya Buat Kunci"
+
+#~ msgid "_Create and Set Up"
+#~ msgstr "_Buat dan Siapkan"
+
+#~ msgid "Seahorse"
+#~ msgstr "Seahorse"

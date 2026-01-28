@@ -1,5 +1,5 @@
 # seahorse's Portuguese translation.
-# Copyright © 2003, 2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013 seahorse
+# Copyright © 2003-2022 seahorse
 # This file is distributed under the same license as the seahorse package.
 # Duarte Loreto <happyguy_pt@hotmail.com>, 2003, 2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013.
 # Tiago S. <almosthumane@portugalmail.pt>, 2015, 2016.
@@ -7,23 +7,29 @@
 # Sérgio Cardeira <cardeira.sergio@gmail.com>, 2016.
 # João Nuno Matos <joaonmatos@gmail.com>, 2019.
 # José Vieira <jvieira33@sapo.pt>, 2020.
-# Hugo Carvalho <hugokarvalho@hotmail.com>, 2020, 2021.
+# Hugo Carvalho <hugokarvalho@hotmail.com>, 2020, 2021, 2022.
+# Juliano de Souza Camargo <julianosc@protonmail.com>, 2021.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: 3.10\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues\n"
-"POT-Creation-Date: 2021-08-21 10:41+0000\n"
-"PO-Revision-Date: 2021-08-21 22:56+0100\n"
+"POT-Creation-Date: 2022-06-06 12:37+0000\n"
+"PO-Revision-Date: 2022-06-07 14:48+0100\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
-"Language-Team: Português <@>\n"
+"Language-Team: Portuguese < https://l10n.gnome.org/teams/pt/>\n"
 "Language: pt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-DamnedLies-Scope: partial\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.0.1\n"
+"X-DL-Team: pt\n"
+"X-DL-Module: seahorse\n"
+"X-DL-Branch: master\n"
+"X-DL-Domain: po\n"
+"X-DL-State: Translating\n"
 
 #: common/add-keyserver-dialog.vala:32
 msgid "Add Key Server"
@@ -72,13 +78,13 @@ msgstr "Selecionar a data num calendário"
 #: pgp/seahorse-gpgme-revoke-dialog.ui:74 pgp/seahorse-keyserver-sync.ui:79
 #: pgp/seahorse-revoke.ui:73 pkcs11/pkcs11-request.vala:55
 #: pkcs11/pkcs11-request.vala:106 src/import-dialog.vala:34
-#: src/key-manager.vala:270
+#: src/key-manager.vala:270 ssh/seahorse-ssh-generate.ui:193
 msgid "_Cancel"
 msgstr "_Cancelar"
 
 #. Delete item
 #: common/delete-dialog.vala:91 pgp/seahorse-gpgme-photos.c:319
-#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:393
+#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:390
 msgid "_Delete"
 msgstr "_Eliminar"
 
@@ -431,8 +437,10 @@ msgid "Height (in pixels) of the window."
 msgstr "Altura da janela (em píxeis)"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:6
-msgid "Seahorse"
-msgstr "Seahorse"
+#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:174
+#: src/seahorse-key-manager.ui:291
+msgid "Passwords and Keys"
+msgstr "Palavras-passe e chaves"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:7
 #: data/org.gnome.seahorse.Application.desktop.in.in:4
@@ -440,40 +448,37 @@ msgid "Manage your passwords and encryption keys"
 msgstr "Gerir palavras-passe e chaves de encriptação"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:9
-msgid "Seahorse is a GNOME application for managing encryption keys."
+msgid "Passwords and Keys is a GNOME application for managing encryption keys."
 msgstr ""
-"O Seahorse é uma aplicação do GNOME para gestão de chaves de encriptação."
+"Palavras-passe e Chaves é uma aplicação do GNOME para gestão de chaves de "
+"encriptação."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:12
 msgid ""
-"With seahorse you can create and manage PGP keys, create and manage SSH "
-"keys, publish and retrieve keys from key servers, cache your passphrase so "
-"you don’t have to keep typing it and backup your keys and keyring."
+"With Passwords and Keys you can create and manage PGP keys, create and "
+"manage SSH keys, publish and retrieve keys from key servers, cache your "
+"passphrase so you don’t have to keep typing it and backup your keys and "
+"keyring."
 msgstr ""
-"Com o Seahorse pode criar e gerir chaves PGP, criar e gerir chaves SSH, "
-"publicar e consultar chaves em servidores, armazenar as suas palavras-passe "
-"de forma a que não tenha de inseri-las continuamente e fazer cópias de "
-"segurança das suas chaves e chaveiros."
+"Com o Palavras-passe e Chaves pode criar e gerir chaves PGP, criar e gerir "
+"chaves SSH, publicar e consultar chaves em servidores, armazenar as suas "
+"palavras-passe de forma a que não tenha de inseri-las continuamente e fazer "
+"cópias de segurança das suas chaves e chaveiros."
 
-#: data/org.gnome.seahorse.Application.appdata.xml.in:171
+#: data/org.gnome.seahorse.Application.appdata.xml.in:220
 msgid "The GNOME Project"
 msgstr "Projeto GNOME"
 
-#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:171
-#: src/seahorse-key-manager.ui:291
-msgid "Passwords and Keys"
-msgstr "Palavras-passe e chaves"
-
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.seahorse.Application.desktop.in.in:6
-msgid "keyring;encryption;security;sign;ssh;"
-msgstr "chaveiro;encriptação;segurança;assinar;ssh;"
+msgid "keyring;encryption;security;sign;ssh;gpg;pgp;"
+msgstr "chaveiro;encriptação;segurança;assinar;ssh;gpg;pgp;"
 
 #: gkr/gkr-backend.vala:43
 msgid "Stored personal passwords, credentials and secrets"
 msgstr "Palavras-passe pessoais, segredos e credenciais armazenadas"
 
-#: gkr/gkr-item-add.vala:113 src/sidebar.vala:451
+#: gkr/gkr-item-add.vala:113 src/sidebar.vala:448
 msgid "Couldn’t unlock"
 msgstr "Não foi possível destrancar"
 
@@ -882,7 +887,7 @@ msgid "PGP keys"
 msgstr "Chaves PGP"
 
 #: pgp/seahorse-gpgme-generate-dialog.c:81 pkcs11/pkcs11-generate.vala:60
-#: ssh/seahorse-ssh-generate.ui:147
+#: ssh/seahorse-ssh-generate.ui:130
 msgid "RSA"
 msgstr "RSA"
 
@@ -944,11 +949,11 @@ msgstr "Opções _avançadas de chave"
 msgid "_Comment"
 msgstr "_Comentário"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:127
+#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:110
 msgid "Encryption _Type"
 msgstr "_Tipo de encriptação"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:164
+#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:147
 msgid "Key _Strength (bits)"
 msgstr "_Força da chave (bits):"
 
@@ -1890,7 +1895,7 @@ msgstr "Sem nome"
 msgid "Failed to export certificate"
 msgstr "Falha ao exportar o certificado"
 
-#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:467
+#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:464
 msgid "Couldn’t delete"
 msgstr "Não foi possível eliminar"
 
@@ -1991,7 +1996,7 @@ msgstr "Contribuições:"
 msgid "Version of this application"
 msgstr "Versão desta aplicação"
 
-#: src/application.vala:173
+#: src/application.vala:176
 msgid "translator-credits"
 msgstr ""
 "Duarte Loreto <happyguy_pt@hotmail.com>\n"
@@ -1999,24 +2004,24 @@ msgstr ""
 "João Nuno Matos <joaonmatos@gmail.com>\n"
 "Hugo Carvalho <hugokarvalho@hotmail.com>"
 
-#: src/application.vala:176
+#: src/application.vala:179
 msgid "Seahorse Project Homepage"
 msgstr "Página do projeto Seahorse"
 
 #: src/import-dialog.vala:30
 msgid "Data to be imported"
-msgstr "<b>Dados para serem importados:</b>"
+msgstr "Dados para serem importados"
 
 #: src/import-dialog.vala:38
 msgid "_Import"
 msgstr "_Importar"
 
-#: src/import-dialog.vala:74
+#: src/import-dialog.vala:77
 msgid "Import failed"
 msgstr "Falha ao importar"
 
 #. The prompt
-#: src/key-manager.vala:268 ssh/operation.vala:324
+#: src/key-manager.vala:268 ssh/operation.vala:216
 msgid "Import Key"
 msgstr "Importar chave"
 
@@ -2149,11 +2154,15 @@ msgstr "Filtro"
 msgid "This collection seems to be empty"
 msgstr "Parece que esta coleção está vazia"
 
-#: src/seahorse-key-manager.ui:525
+#: src/seahorse-key-manager.ui:521
+msgid "Add new items"
+msgstr "Adicionar novos itens"
+
+#: src/seahorse-key-manager.ui:536
 msgid "Keyring is locked"
 msgstr "O chaveiro está trancado"
 
-#: src/seahorse-key-manager.ui:530
+#: src/seahorse-key-manager.ui:541
 msgid "Unlock"
 msgstr "Destrancar"
 
@@ -2175,20 +2184,20 @@ msgid "Configure Key for Secure Shell…"
 msgstr "Configurar chave SSH…"
 
 #. Lock and unlock items
-#: src/sidebar.vala:380
+#: src/sidebar.vala:377
 msgid "_Lock"
 msgstr "_Trancar"
 
-#: src/sidebar.vala:385
+#: src/sidebar.vala:382
 msgid "_Unlock"
 msgstr "_Destrancar"
 
 #. Properties item
-#: src/sidebar.vala:402
+#: src/sidebar.vala:399
 msgid "_Properties"
 msgstr "_Propriedades"
 
-#: src/sidebar.vala:432
+#: src/sidebar.vala:429
 msgid "Couldn’t lock"
 msgstr "Não foi possível trancar"
 
@@ -2228,17 +2237,17 @@ msgstr "Chave SSH"
 msgid "No public key file is available for this key."
 msgstr "Não está disponível nenhuma chave pública para esta chave."
 
-#: ssh/generate.vala:94
+#: ssh/generate.vala:85
+msgid "Creating Secure Shell Key"
+msgstr "A criar a chave SSH"
+
+#: ssh/generate.vala:93
 msgid "Couldn’t load newly generated Secure Shell key"
 msgstr "Não foi possível gerar a chave SSH"
 
-#: ssh/generate.vala:98
+#: ssh/generate.vala:96
 msgid "Couldn’t generate Secure Shell key"
 msgstr "Não foi possível gerar a chave SSH"
-
-#: ssh/generate.vala:101
-msgid "Creating Secure Shell Key"
-msgstr "A criar a chave SSH"
 
 #: ssh/key-length-chooser.vala:92
 msgid "1024 bits"
@@ -2290,26 +2299,26 @@ msgstr "(chave SSH ilegível)"
 msgid "Secure Shell Key"
 msgstr "Chave SSH"
 
-#: ssh/operation.vala:219
+#: ssh/operation.vala:111
 msgid "Remote Host Password"
 msgstr "Palavra-passe da máquina remota"
 
-#: ssh/operation.vala:262
+#: ssh/operation.vala:154
 msgid "Enter Key Passphrase"
 msgstr "Insira a palavra-passe da chave"
 
-#: ssh/operation.vala:288
+#: ssh/operation.vala:180
 msgid "Passphrase for New Secure Shell Key"
 msgstr "Palavra-passe para a nova chave SSH"
 
 #. No filename specified, make one up
 #. Add the comment to the output
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 #, c-format
 msgid "Importing key: %s"
 msgstr "A importar a chave: %s"
 
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 msgid "Importing key. Enter passphrase"
 msgstr "A importar a chave. Inserir a palavra-passe"
 
@@ -2340,35 +2349,35 @@ msgstr "Insira a nova palavra-passe para: %s"
 msgid "Enter the new passphrase again: %s"
 msgstr "Insira novamente a nova palavra-passe: %s"
 
-#: ssh/seahorse-ssh-generate.ui:8
+#: ssh/seahorse-ssh-generate.ui:7
 msgid "New Secure Shell Key"
 msgstr "Nova chave SSH"
 
-#: ssh/seahorse-ssh-generate.ui:55
+#: ssh/seahorse-ssh-generate.ui:38
 msgid "A Secure Shell (SSH) key lets you connect securely to other computers."
 msgstr "Uma chave SSH permite ligar de forma segura a outros computadores."
 
-#: ssh/seahorse-ssh-generate.ui:78
+#: ssh/seahorse-ssh-generate.ui:61
 msgid "_Description"
 msgstr "_Descrição"
 
-#: ssh/seahorse-ssh-generate.ui:111
+#: ssh/seahorse-ssh-generate.ui:94
 msgid "Your email address, or a reminder of what this key is for."
 msgstr "O seu endereço de email ou um lembrete de a que se destina esta chave."
 
-#: ssh/seahorse-ssh-generate.ui:148
+#: ssh/seahorse-ssh-generate.ui:131
 msgid "DSA"
 msgstr "DSA"
 
-#: ssh/seahorse-ssh-generate.ui:149
+#: ssh/seahorse-ssh-generate.ui:132
 msgid "ECDSA"
 msgstr "ECDSA"
 
-#: ssh/seahorse-ssh-generate.ui:150
+#: ssh/seahorse-ssh-generate.ui:133
 msgid "ED25519"
 msgstr "ED25519"
 
-#: ssh/seahorse-ssh-generate.ui:195
+#: ssh/seahorse-ssh-generate.ui:178
 msgid ""
 "If there is a computer you want to use this key with, you can set up that "
 "computer to recognize your new key."
@@ -2376,13 +2385,9 @@ msgstr ""
 "Se existir um computador onde queira utilizar esta chave, pode configurar "
 "esse computador para reconhecer a sua nova chave."
 
-#: ssh/seahorse-ssh-generate.ui:221
-msgid "_Just Create Key"
-msgstr "_Apenas criar a chave"
-
-#: ssh/seahorse-ssh-generate.ui:235
-msgid "_Create and Set Up"
-msgstr "_Criar e configurar"
+#: ssh/seahorse-ssh-generate.ui:201
+msgid "_Generate"
+msgstr "Gerar"
 
 #: ssh/seahorse-ssh-key-properties.ui:11
 msgid "SSH Key Properties"
@@ -2487,6 +2492,15 @@ msgstr "Não foi possível configurar as chaves SSH no computador remoto."
 #: ssh/upload.vala:71
 msgid "Configuring Secure Shell Keys…"
 msgstr "A configurar chaves SSH…"
+
+#~ msgid "_Just Create Key"
+#~ msgstr "_Apenas criar a chave"
+
+#~ msgid "_Create and Set Up"
+#~ msgstr "_Criar e configurar"
+
+#~ msgid "Seahorse"
+#~ msgstr "Seahorse"
 
 #~ msgid "[Unknown]"
 #~ msgstr "[Desconhecido]"

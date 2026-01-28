@@ -1,25 +1,25 @@
 # Swedish messages for seahorse.
-# Copyright © 2001-2021 Free Software Foundation, Inc.
+# Copyright © 2001-2024 Free Software Foundation, Inc.
 # Christian Rose <menthos@menthos.com>, 2001, 2003, 2004.
 # Daniel Nylander <po@danielnylander.se>, 2006, 2007, 2008, 2009, 2010, 2011, 2012.
 # Mattias Eriksson <snaggen@gmail.com>, 2014.
-# Anders Jonsson <anders.jonsson@norsjovallen.se>, 2015, 2016, 2017, 2018, 2019, 2020, 2021.
-# Luna Jernberg <droidbittin@gmail.com>, 2021.
+# Anders Jonsson <anders.jonsson@norsjovallen.se>, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024.
+# Luna Jernberg <droidbittin@gmail.com>, 2021, 2022.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: seahorse\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues\n"
-"POT-Creation-Date: 2021-08-21 10:41+0000\n"
-"PO-Revision-Date: 2021-08-22 08:30+0200\n"
-"Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues/\n"
+"POT-Creation-Date: 2024-03-31 17:24+0000\n"
+"PO-Revision-Date: 2024-04-01 10:09+0200\n"
+"Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.4.2\n"
 
 #: common/add-keyserver-dialog.vala:32
 msgid "Add Key Server"
@@ -68,13 +68,13 @@ msgstr "Välj datumet från en kalender"
 #: pgp/seahorse-gpgme-revoke-dialog.ui:74 pgp/seahorse-keyserver-sync.ui:79
 #: pgp/seahorse-revoke.ui:73 pkcs11/pkcs11-request.vala:55
 #: pkcs11/pkcs11-request.vala:106 src/import-dialog.vala:34
-#: src/key-manager.vala:270
+#: src/key-manager.vala:270 ssh/seahorse-ssh-generate.ui:193
 msgid "_Cancel"
 msgstr "A_vbryt"
 
 #. Delete item
 #: common/delete-dialog.vala:91 pgp/seahorse-gpgme-photos.c:319
-#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:393
+#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:390
 msgid "_Delete"
 msgstr "_Ta bort"
 
@@ -108,7 +108,7 @@ msgstr "Lösenord"
 msgid "Keys"
 msgstr "Nycklar"
 
-#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:207
+#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:205
 msgid "Certificates"
 msgstr "Certifikat"
 
@@ -422,8 +422,10 @@ msgid "Height (in pixels) of the window."
 msgstr "Fönstrets höjd (i bildpunkter)."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:6
-msgid "Seahorse"
-msgstr "Seahorse"
+#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:174
+#: src/seahorse-key-manager.ui:291
+msgid "Passwords and Keys"
+msgstr "Lösenord och nycklar"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:7
 #: data/org.gnome.seahorse.Application.desktop.in.in:4
@@ -431,39 +433,37 @@ msgid "Manage your passwords and encryption keys"
 msgstr "Hantera dina lösenord och krypteringsnycklar"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:9
-msgid "Seahorse is a GNOME application for managing encryption keys."
-msgstr "Seahorse är ett GNOME-program för att hantera kryptonycklar."
+msgid "Passwords and Keys is a GNOME application for managing encryption keys."
+msgstr ""
+"Lösenord och nycklar är ett GNOME-program för att hantera kryptonycklar."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:12
 msgid ""
-"With seahorse you can create and manage PGP keys, create and manage SSH "
-"keys, publish and retrieve keys from key servers, cache your passphrase so "
-"you don’t have to keep typing it and backup your keys and keyring."
+"With Passwords and Keys you can create and manage PGP keys, create and "
+"manage SSH keys, publish and retrieve keys from key servers, cache your "
+"passphrase so you don’t have to keep typing it and backup your keys and "
+"keyring."
 msgstr ""
-"Med Seahorse kan du skapa och hantera PGP-nycklar, skapa och hantera SSH-"
-"nycklar, publicera och hämta nycklar från nyckelservrar, mellanlagra dina "
-"lösenfraser så du inte behöver ange dem och säkerhetskopiera dina nycklar "
-"och din nyckelring."
+"Med Lösenord och nycklar kan du skapa och hantera PGP-nycklar, skapa och "
+"hantera SSH-nycklar, publicera och hämta nycklar från nyckelservrar, "
+"mellanlagra dina lösenfraser så du inte behöver ange dem och "
+"säkerhetskopiera dina nycklar och din nyckelring."
 
-#: data/org.gnome.seahorse.Application.appdata.xml.in:171
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.seahorse.Application.appdata.xml.in:242
 msgid "The GNOME Project"
 msgstr "GNOME-projektet"
 
-#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:171
-#: src/seahorse-key-manager.ui:291
-msgid "Passwords and Keys"
-msgstr "Lösenord och nycklar"
-
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.seahorse.Application.desktop.in.in:6
-msgid "keyring;encryption;security;sign;ssh;"
-msgstr "nyckelring;kryptering;säkerhet;signera;ssh;"
+msgid "keyring;encryption;security;sign;ssh;gpg;pgp;seahorse;"
+msgstr "nyckelring;kryptering;säkerhet;signera;ssh;gpg;pgp;seahorse;"
 
 #: gkr/gkr-backend.vala:43
 msgid "Stored personal passwords, credentials and secrets"
 msgstr "Lagrade personliga lösenord, inloggningsuppgifter och hemligheter"
 
-#: gkr/gkr-item-add.vala:113 src/sidebar.vala:451
+#: gkr/gkr-item-add.vala:113 src/sidebar.vala:448
 msgid "Couldn’t unlock"
 msgstr "Kunde inte låsa upp"
 
@@ -824,7 +824,7 @@ msgstr "Skapa ny användaridentitet"
 msgid "Decryption failed. You probably do not have the decryption key."
 msgstr "Dekryptering misslyckades. Du kanske inte har dekrypteringsnyckeln."
 
-#: pgp/seahorse-gpgme.c:73 pgp/seahorse-hkp-source.c:477
+#: pgp/seahorse-gpgme.c:73
 msgid "The operation was cancelled"
 msgstr "Åtgärden avbröts"
 
@@ -870,7 +870,7 @@ msgid "PGP keys"
 msgstr "PGP-nycklar"
 
 #: pgp/seahorse-gpgme-generate-dialog.c:81 pkcs11/pkcs11-generate.vala:60
-#: ssh/seahorse-ssh-generate.ui:147
+#: ssh/seahorse-ssh-generate.ui:130
 msgid "RSA"
 msgstr "RSA"
 
@@ -931,11 +931,11 @@ msgstr "_Avancerade nyckelalternativ"
 msgid "_Comment"
 msgstr "_Kommentar"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:127
+#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:110
 msgid "Encryption _Type"
 msgstr "Krypterings_typ"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:164
+#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:147
 msgid "Key _Strength (bits)"
 msgstr "Nyckel_styrka (bitar)"
 
@@ -1285,18 +1285,6 @@ msgstr "Okänd"
 #: pgp/seahorse-gpgme-subkey.c:86
 msgid "ElGamal"
 msgstr "ElGamal"
-
-#: pgp/seahorse-hkp-source.c:499
-#, c-format
-msgid "Search was not specific enough. Server “%s” found too many keys."
-msgstr ""
-"Sökning var inte tillräckligt specifik. Servern ”%s” hittade för många "
-"nycklar."
-
-#: pgp/seahorse-hkp-source.c:503
-#, c-format
-msgid "Couldn’t communicate with server “%s”: %s"
-msgstr "Kunde inte kommunicera med servern ”%s”: %s"
 
 #: pgp/seahorse-keyserver-results.c:62
 #, c-format
@@ -1872,7 +1860,7 @@ msgstr "Namnlös"
 msgid "Failed to export certificate"
 msgstr "Misslyckades med att exportera certifikatet"
 
-#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:467
+#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:464
 msgid "Couldn’t delete"
 msgstr "Kunde inte ta bort"
 
@@ -1909,7 +1897,7 @@ msgctxt "Label"
 msgid "Unknown"
 msgstr "Okänd"
 
-#: pkcs11/seahorse-pkcs11-backend.c:213
+#: pkcs11/seahorse-pkcs11-backend.c:211
 msgid "X.509 certificates and related keys"
 msgstr "X.509-certifikat och relaterade nycklar"
 
@@ -1973,7 +1961,7 @@ msgstr "Bidrag:"
 msgid "Version of this application"
 msgstr "Versionsnummer för detta program"
 
-#: src/application.vala:173
+#: src/application.vala:176
 msgid "translator-credits"
 msgstr ""
 "Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
@@ -1984,7 +1972,7 @@ msgstr ""
 "Skicka synpunkter på översättningen till\n"
 "<tp-sv@listor.tp-sv.se>."
 
-#: src/application.vala:176
+#: src/application.vala:179
 msgid "Seahorse Project Homepage"
 msgstr "Seahorse-projektets webbplats"
 
@@ -1996,12 +1984,12 @@ msgstr "Data att importeras"
 msgid "_Import"
 msgstr "_Importera"
 
-#: src/import-dialog.vala:74
+#: src/import-dialog.vala:77
 msgid "Import failed"
 msgstr "Import misslyckades"
 
 #. The prompt
-#: src/key-manager.vala:268 ssh/operation.vala:324
+#: src/key-manager.vala:268 ssh/operation.vala:216
 msgid "Import Key"
 msgstr "Importera nyckel"
 
@@ -2134,11 +2122,15 @@ msgstr "Filter"
 msgid "This collection seems to be empty"
 msgstr "Denna samling verkar vara tom"
 
-#: src/seahorse-key-manager.ui:525
+#: src/seahorse-key-manager.ui:521
+msgid "Add new items"
+msgstr "Lägg till nya objekt"
+
+#: src/seahorse-key-manager.ui:536
 msgid "Keyring is locked"
 msgstr "Nyckelringen är låst"
 
-#: src/seahorse-key-manager.ui:530
+#: src/seahorse-key-manager.ui:541
 msgid "Unlock"
 msgstr "Lås upp"
 
@@ -2160,20 +2152,20 @@ msgid "Configure Key for Secure Shell…"
 msgstr "Konfigurera nyckel för Secure Shell…"
 
 #. Lock and unlock items
-#: src/sidebar.vala:380
+#: src/sidebar.vala:377
 msgid "_Lock"
 msgstr "_Lås"
 
-#: src/sidebar.vala:385
+#: src/sidebar.vala:382
 msgid "_Unlock"
 msgstr "Lås _upp"
 
 #. Properties item
-#: src/sidebar.vala:402
+#: src/sidebar.vala:399
 msgid "_Properties"
 msgstr "_Egenskaper"
 
-#: src/sidebar.vala:432
+#: src/sidebar.vala:429
 msgid "Couldn’t lock"
 msgstr "Kunde inte låsa"
 
@@ -2213,17 +2205,17 @@ msgstr "SSH-nyckel"
 msgid "No public key file is available for this key."
 msgstr "Ingen öppen nyckelfil finns tillgänglig för denna nyckel."
 
-#: ssh/generate.vala:94
+#: ssh/generate.vala:85
+msgid "Creating Secure Shell Key"
+msgstr "Skapar Secure Shell-nyckel"
+
+#: ssh/generate.vala:93
 msgid "Couldn’t load newly generated Secure Shell key"
 msgstr "Kunde inte läsa in nyligen genererad Secure Shell-nyckel"
 
-#: ssh/generate.vala:98
+#: ssh/generate.vala:96
 msgid "Couldn’t generate Secure Shell key"
 msgstr "Kunde inte generera Secure Shell-nyckel"
-
-#: ssh/generate.vala:101
-msgid "Creating Secure Shell Key"
-msgstr "Skapar Secure Shell-nyckel"
 
 #: ssh/key-length-chooser.vala:92
 msgid "1024 bits"
@@ -2275,26 +2267,26 @@ msgstr "(Oläsbar Secure Shell-nyckel)"
 msgid "Secure Shell Key"
 msgstr "Secure Shell-nyckel"
 
-#: ssh/operation.vala:219
+#: ssh/operation.vala:111
 msgid "Remote Host Password"
 msgstr "Lösenord för fjärrvärd"
 
-#: ssh/operation.vala:262
+#: ssh/operation.vala:154
 msgid "Enter Key Passphrase"
 msgstr "Ange lösenfras för nyckel"
 
-#: ssh/operation.vala:288
+#: ssh/operation.vala:180
 msgid "Passphrase for New Secure Shell Key"
 msgstr "Lösenfras för ny Secure Shell-nyckel"
 
 #. No filename specified, make one up
 #. Add the comment to the output
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 #, c-format
 msgid "Importing key: %s"
 msgstr "Importerar nyckel: %s"
 
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 msgid "Importing key. Enter passphrase"
 msgstr "Importerar nyckel. Ange lösenfras"
 
@@ -2325,37 +2317,37 @@ msgstr "Ange den nya lösenfrasen för: %s"
 msgid "Enter the new passphrase again: %s"
 msgstr "Ange den nya lösenfrasen igen: %s"
 
-#: ssh/seahorse-ssh-generate.ui:8
+#: ssh/seahorse-ssh-generate.ui:7
 msgid "New Secure Shell Key"
 msgstr "Ny Secure Shell-nyckel"
 
-#: ssh/seahorse-ssh-generate.ui:55
+#: ssh/seahorse-ssh-generate.ui:38
 msgid "A Secure Shell (SSH) key lets you connect securely to other computers."
 msgstr ""
 "En Secure Shell-nyckel (SSH) låter dig ansluta säkert till andra datorer."
 
-#: ssh/seahorse-ssh-generate.ui:78
+#: ssh/seahorse-ssh-generate.ui:61
 msgid "_Description"
 msgstr "_Beskrivning"
 
-#: ssh/seahorse-ssh-generate.ui:111
+#: ssh/seahorse-ssh-generate.ui:94
 msgid "Your email address, or a reminder of what this key is for."
 msgstr ""
 "Din e-postadress, eller en påminnelse om vad den här nyckeln är till för."
 
-#: ssh/seahorse-ssh-generate.ui:148
+#: ssh/seahorse-ssh-generate.ui:131
 msgid "DSA"
 msgstr "DSA"
 
-#: ssh/seahorse-ssh-generate.ui:149
+#: ssh/seahorse-ssh-generate.ui:132
 msgid "ECDSA"
 msgstr "ECDSA"
 
-#: ssh/seahorse-ssh-generate.ui:150
+#: ssh/seahorse-ssh-generate.ui:133
 msgid "ED25519"
 msgstr "ED25519"
 
-#: ssh/seahorse-ssh-generate.ui:195
+#: ssh/seahorse-ssh-generate.ui:178
 msgid ""
 "If there is a computer you want to use this key with, you can set up that "
 "computer to recognize your new key."
@@ -2363,13 +2355,9 @@ msgstr ""
 "Om det finns en dator som du vill använda den här nyckeln med så kan du "
 "konfigurera den datorn till att känna igen din nya nyckel."
 
-#: ssh/seahorse-ssh-generate.ui:221
-msgid "_Just Create Key"
-msgstr "_Skapa bara nyckel"
-
-#: ssh/seahorse-ssh-generate.ui:235
-msgid "_Create and Set Up"
-msgstr "_Skapa och konfigurera"
+#: ssh/seahorse-ssh-generate.ui:201
+msgid "_Generate"
+msgstr "_Generera"
 
 #: ssh/seahorse-ssh-key-properties.ui:11
 msgid "SSH Key Properties"
@@ -2474,6 +2462,25 @@ msgstr "Kunde inte konfigurera Secure Shell-nycklar på fjärrdator."
 #: ssh/upload.vala:71
 msgid "Configuring Secure Shell Keys…"
 msgstr "Konfigurerar Secure Shell-nycklar…"
+
+#, c-format
+#~ msgid "Search was not specific enough. Server “%s” found too many keys."
+#~ msgstr ""
+#~ "Sökning var inte tillräckligt specifik. Servern ”%s” hittade för många "
+#~ "nycklar."
+
+#, c-format
+#~ msgid "Couldn’t communicate with server “%s”: %s"
+#~ msgstr "Kunde inte kommunicera med servern ”%s”: %s"
+
+#~ msgid "_Just Create Key"
+#~ msgstr "_Skapa bara nyckel"
+
+#~ msgid "_Create and Set Up"
+#~ msgstr "_Skapa och konfigurera"
+
+#~ msgid "Seahorse"
+#~ msgstr "Seahorse"
 
 #~ msgid "[Unknown]"
 #~ msgstr "[Okänd]"

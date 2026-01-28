@@ -1,7 +1,7 @@
 project('seahorse', ['vala', 'c'],
-  version: '41.0',
-  meson_version: '>= 0.51',
-  license: 'GPL2+',
+  version: '47.0.1',
+  meson_version: '>= 0.59',
+  license: 'GPL-2.0-or-later',
 )
 
 gnome = import('gnome')
@@ -13,7 +13,7 @@ valac = meson.get_compiler('vala')
 buildtype = get_option('buildtype')
 
 seahorse_prefix = get_option('prefix')
-po_dir = meson.source_root() / 'po'
+po_dir = meson.current_source_dir() / 'po'
 libexecbindir = seahorse_prefix / get_option('libexecdir') / meson.project_name()
 
 # Application ID
@@ -26,7 +26,7 @@ endif
 # Dependencies
 min_glib_version = '2.66'
 min_gcr_version = '3.38'
-accepted_gpg_versions = [ '2.2.0', '2.3.0' ]
+accepted_gpg_versions = [ '2.2.0', '2.3.0', '2.4.0', '2.5.0' ]
 gpg_check_version = find_program('build-aux' / 'gpg_check_version.py')
 
 glib_deps = [
@@ -37,7 +37,7 @@ glib_deps = [
   dependency('gmodule-2.0', version: '>=' + min_glib_version),
 ]
 gtk = dependency('gtk+-3.0', version: '>= 3.24.0')
-libhandy_dep = dependency('libhandy-1', version: '>= 1.1.0')
+libhandy_dep = dependency('libhandy-1', version: '>= 1.6.0')
 gcr = dependency('gcr-3',       version: '>=' + min_gcr_version)
 gcr_ui = dependency('gcr-ui-3', version: '>=' + min_gcr_version)
 libsecret = dependency('libsecret-1', version: '>= 0.16')
@@ -49,8 +49,14 @@ gpg_bin = find_program('gpg2', 'gpg', required: get_option('pgp-support'))
 gpgme_dep = dependency('gpgme', version: '>= 1.14.0', required: get_option('pgp-support'))
 
 if get_option('pgp-support')
-  gpg_version_check = run_command([gpg_check_version, gpg_bin.path(), accepted_gpg_versions ])
-  gpg_version = gpg_version_check.stdout()
+  gpg_version_check = run_command(
+    [gpg_check_version, gpg_bin.full_path(), accepted_gpg_versions ],
+    check: true,
+  )
+  # GnuPG now outputs e.g. 2.3.4-unknown so we need to drop this extra cruft
+  gpg_version_raw = gpg_version_check.stdout()
+  gpg_version_raw_split = gpg_version_raw.split('-')
+  gpg_version = gpg_version_raw_split[0]
   message('GnuPG Version: @0@'.format(gpg_version))
   if get_option('check-compatible-gpg') and gpg_version_check.returncode() != 0
     error('Incompatible version of GnuPG. Accepted versions are: @0@'.format(accepted_gpg_versions))
@@ -72,9 +78,13 @@ endif
 if get_option('hkp-support')
   add_project_arguments('-D', 'WITH_HKP', language: 'vala')
 endif
-libsoup = dependency('libsoup-2.4', version: '>= 2.33.92', required: get_option('hkp-support'))
+libsoup = dependency('libsoup-3.0', required: get_option('hkp-support'))
 avahi_client = dependency('avahi-client', required: get_option('key-sharing'))
 avahi_glib = dependency('avahi-glib', version: '>= 0.6', required: get_option('key-sharing'))
+
+if get_option('key-sharing')
+  message('NOTE: key-sharing over DNS-SD will possibly be removed in the future')
+endif
 
 
 # Project-wide flags
@@ -120,10 +130,10 @@ conf.set('WITH_LDAP', get_option('ldap-support'))
 conf.set('WITH_HKP', get_option('hkp-support'))
 conf.set('WITH_KEYSERVER', get_option('keyservers-support'))
 conf.set('WITH_SHARING', get_option('key-sharing'))
-conf.set_quoted('SSH_KEYGEN_PATH', ssh_keygen.path())
-conf.set_quoted('SSH_PATH', ssh_bin.path())
+conf.set_quoted('SSH_KEYGEN_PATH', ssh_keygen.full_path())
+conf.set_quoted('SSH_PATH', ssh_bin.full_path())
 if get_option('pgp-support')
-  conf.set_quoted('GNUPG', gpg_bin.path())
+  conf.set_quoted('GNUPG', gpg_bin.full_path())
   gpg_version_split = gpg_version.split('.')
   conf.set('GPG_MAJOR', gpg_version_split[0])
   conf.set('GPG_MINOR', gpg_version_split[1])
@@ -146,13 +156,17 @@ config_file = configure_file(
 config = declare_dependency(
   sources: config_file,
   dependencies: [
-    valac.find_library('config', dirs: meson.source_root() / 'common'),
+    valac.find_library('config', dirs: meson.current_source_dir() / 'common'),
   ],
   include_directories: include_directories('.'),
 )
 
 # Post-install scripts
-meson.add_install_script('build-aux' / 'meson_post_install.py')
+gnome.post_install(
+  gtk_update_icon_cache: true,
+  glib_compile_schemas: true,
+  update_desktop_database: true,
+)
 
 # subdirs
 subdir('po')

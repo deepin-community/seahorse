@@ -217,86 +217,70 @@ public class Seahorse.Ssh.Key : Seahorse.Object, Seahorse.Exportable, Seahorse.D
         }
     }
 
+    public struct KeyParseResult {
+        public KeyData[] public_keys;
+        public SecData[] secret_keys;
+    }
+
     /**
-     * Parses a string into public/private keys.
+     * Parses an input stream into public/private keys.
      *
-     * @param data The string that needs to be parsed.
-     * @param pub_handler Will be called anytime a public key has been parsed.
-     *                    If null, nothing will be done if a public key is parsed.
-     * @param priv_handler Will be called anytime a private key has been parsed.
-     *                     If null, nothing will be done if a private key is parsed.
+     * @param input The input stream that needs to be parsed.
      * @param cancellable Can be used to cancel the parsing.
      */
-    public static async void parse(string data,
-                                   PubParsedHandler? pub_handler,
-                                   PrivParsedHandler? priv_handler = null,
-                                   Cancellable? cancellable = null) throws GLib.Error {
-        if (data == null || data == "")
-            return;
+    public static async KeyParseResult parse(GLib.InputStream input,
+                                             Cancellable? cancellable = null)
+                                             throws GLib.Error {
+        var pubkeys = new GenericArray<KeyData>();
+        var seckeys = new GenericArray<SecData>();
 
-        StringBuilder toParse = new StringBuilder(data.chug());
-        while (toParse.str.length > 0) {
+        // Fetch the data into a string
+        var data = new DataInputStream(input);
+
+        while (true) {
+            // Read the next line, and remove leading whitespace
+            var raw_line = yield data.read_line_utf8_async(Priority.DEFAULT, cancellable, null);
+            if (raw_line == null)
+                break;
+
+            string line = raw_line.chug();
+
+            // Ignore comments and empty lines (not a parse error, but no data)
+            if (line == "" || line.has_prefix("#"))
+                continue;
+
             // First of all, check for a private key, as it can span several lines
-            if (SecData.contains_private_key(toParse.str)) {
+            if (SecData.contains_private_key(line)) {
                 try {
-                    SecData secdata = SecData.parse_data(toParse);
-                    if (priv_handler != null)
-                        priv_handler(secdata);
+                    var secdata = SecData.parse_data(data, line);
+                    seckeys.add(secdata);
                     continue;
                 } catch (GLib.Error e) {
                     warning(e.message);
                 }
             }
 
-            // We're sure we'll have at least 1 element
-            string[] lines = toParse.str.split("\n", 2);
-            string line = lines[0];
-            toParse.erase(0, line.length);
-            if (lines.length == 2) // There was a \n, so don't forget to erase it as well
-                toParse.erase(0, 1);
-
-            // Comments and empty lines, not a parse error, but no data
-            if (line.strip() == "" || line.has_prefix("#"))
-                continue;
-
             // See if we have a public key
-            try {
-                KeyData keydata = KeyData.parse_line(line);
-                if (pub_handler != null)
-                    pub_handler(keydata);
-            } catch (GLib.Error e) {
-                warning(e.message);
-            }
+            var keydata = KeyData.parse_line(line);
+            pubkeys.add(keydata);
         }
+
+        var result = KeyParseResult();
+        result.public_keys = pubkeys.steal();
+        result.secret_keys = seckeys.steal();
+        return result;
     }
 
     /**
      * Parses the contents of the given file into public/private keys.
      *
      * @param data The file that will be parsed.
-     * @param pub_handler Will be called anytime a public key has been parsed.
-     *                    If null, nothing will be done if a public key is parsed.
-     * @param priv_handler Will be called anytime a private key has been parsed.
-     *                     If null, nothing will be done if a private key is parsed.
      * @param cancellable Can be used to cancel the parsing.
      */
-    public static async void parse_file(string filename,
-                                        PubParsedHandler? pub_handler,
-                                        PrivParsedHandler? priv_handler = null,
-                                        Cancellable? cancellable = null) throws GLib.Error {
-        string contents;
-        FileUtils.get_contents(filename, out contents);
-
-        yield parse(contents, pub_handler, priv_handler, cancellable);
+    public static async KeyParseResult parse_file(string filename,
+                                                  Cancellable? cancellable = null) throws GLib.Error {
+        var file = GLib.File.new_for_path(filename);
+        var file_stream = yield file.read_async();
+        return yield parse(file_stream, cancellable);
     }
-
-    /**
-     * Takes care of the public key that has been found in a string while parsing.
-     */
-    public delegate bool PubParsedHandler(KeyData data);
-
-    /**
-     * Takes care of the private key that has been found in a string while parsing.
-     */
-    public delegate bool PrivParsedHandler(SecData data);
 }

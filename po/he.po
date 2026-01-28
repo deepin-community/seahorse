@@ -2,23 +2,23 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # Yair Hershkovitz <yairhr@gmail.com>, 2007.
-# Yosef Or Boczko <yoseforb@gmail.com>, 2014-2021.
+# Yosef Or Boczko <yoseforb@gmail.com>, 2014-2022.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: seahorse\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues\n"
-"POT-Creation-Date: 2021-08-21 10:41+0000\n"
-"PO-Revision-Date: 2021-09-13 12:32+0300\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues/\n"
+"POT-Creation-Date: 2024-03-31 17:24+0000\n"
+"PO-Revision-Date: 2024-05-29 12:30+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: Hebrew <yoseforb@gmail.com>\n"
+"Language-Team: Hebrew <>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n==2 ? 1 : n>10 && n%10==0 ? "
 "2 : 3);\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.4.4\n"
 
 #: common/add-keyserver-dialog.vala:32
 msgid "Add Key Server"
@@ -67,13 +67,13 @@ msgstr "בחירת התאריך מיומן"
 #: pgp/seahorse-gpgme-revoke-dialog.ui:74 pgp/seahorse-keyserver-sync.ui:79
 #: pgp/seahorse-revoke.ui:73 pkcs11/pkcs11-request.vala:55
 #: pkcs11/pkcs11-request.vala:106 src/import-dialog.vala:34
-#: src/key-manager.vala:270
+#: src/key-manager.vala:270 ssh/seahorse-ssh-generate.ui:193
 msgid "_Cancel"
 msgstr "_ביטול"
 
 #. Delete item
 #: common/delete-dialog.vala:91 pgp/seahorse-gpgme-photos.c:319
-#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:393
+#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:390
 msgid "_Delete"
 msgstr "מ_חיקה"
 
@@ -84,7 +84,7 @@ msgstr "ייצוא"
 #: common/interaction.vala:63
 #, c-format
 msgid "Enter PIN or password for: %s"
-msgstr "נא למלא את ססמת ה־PIN עבור: %s"
+msgstr "נא למלא סיסמה או PIN עבור: %s"
 
 #. The second and main entry
 #: common/passphrase-prompt.vala:92
@@ -97,17 +97,17 @@ msgstr "_אישור"
 
 #: common/passphrase-prompt.vala:145 ssh/seahorse-ssh-askpass.c:117
 msgid "Password:"
-msgstr "ססמה:"
+msgstr "סיסמה:"
 
 #: common/place.vala:40 gkr/gkr-backend.vala:39
 msgid "Passwords"
-msgstr "ססמאות"
+msgstr "סיסמאות"
 
 #: common/place.vala:42
 msgid "Keys"
 msgstr "מפתחות"
 
-#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:207
+#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:205
 msgid "Certificates"
 msgstr "אישורים"
 
@@ -421,47 +421,48 @@ msgid "Height (in pixels) of the window."
 msgstr "Height (in pixels) of the window."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:6
-msgid "Seahorse"
-msgstr "Seahorse"
+#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:174
+#: src/seahorse-key-manager.ui:291
+msgid "Passwords and Keys"
+msgstr "סיסמאות ומפתחות"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:7
 #: data/org.gnome.seahorse.Application.desktop.in.in:4
 msgid "Manage your passwords and encryption keys"
-msgstr "ניהול הססמאות ומפתחות ההצפנה שלך"
+msgstr "ניהול הסיסמאות ומפתחות ההצפנה שלך"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:9
-msgid "Seahorse is a GNOME application for managing encryption keys."
-msgstr "‏Seahorse הוא יישום GNOME לניהול מפתחות מוצפנות."
+msgid "Passwords and Keys is a GNOME application for managing encryption keys."
+msgstr "‏סיסמאות ומפתחות הוא יישום GNOME לניהול מפתחות הצפנה."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:12
 msgid ""
-"With seahorse you can create and manage PGP keys, create and manage SSH "
-"keys, publish and retrieve keys from key servers, cache your passphrase so "
-"you don’t have to keep typing it and backup your keys and keyring."
+"With Passwords and Keys you can create and manage PGP keys, create and "
+"manage SSH keys, publish and retrieve keys from key servers, cache your "
+"passphrase so you don’t have to keep typing it and backup your keys and "
+"keyring."
 msgstr ""
-"עם Seahorse ניתן ליצור ולנהל מפתחות PGP, ליצור ולנהל מפתחות SSH, לפרסם ולקבל "
-"מפתחות משרתי מפתחות, לשמור את מילות הצופן שלך במטמון כדי שלא תצטרך להקליד "
-"אותן שוב ושוב ולגבות את המפתחות ואת קבוצות המפתחות שלך."
+"עם סיסמאות ומפתחות ניתן ליצור ולנהל מפתחות PGP, ליצור ולנהל מפתחות SSH, "
+"לפרסם ולקבל מפתחות משרתי מפתחות, לשמור את מילות הצופן שלך במטמון כדי שלא "
+"יהיה עליך להקליד אותן שוב ושוב ולגבות את המפתחות ואת קבוצות המפתחות שלך."
 
-#: data/org.gnome.seahorse.Application.appdata.xml.in:171
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.seahorse.Application.appdata.xml.in:242
 msgid "The GNOME Project"
 msgstr "מיזם GNOME"
 
-#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:171
-#: src/seahorse-key-manager.ui:291
-msgid "Passwords and Keys"
-msgstr "ססמאות ומפתחות"
-
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.seahorse.Application.desktop.in.in:6
-msgid "keyring;encryption;security;sign;ssh;"
-msgstr "קבוצת מפתחות;הצפנה;אבטחה;חתימה;חיבור מוצפן;"
+msgid "keyring;encryption;security;sign;ssh;gpg;pgp;seahorse;"
+msgstr ""
+"קבוצת מפתחות;הצפנה;אבטחה;חתימה;חיבור מוצפן;gpg;pgp;מחזיק מפתחות;סוס ים;סוסון "
+"ים;סוס־ים;סוסון־ים;"
 
 #: gkr/gkr-backend.vala:43
 msgid "Stored personal passwords, credentials and secrets"
-msgstr "ססמאות, פרטי גישה וסודות אישיים בלבד הנמצאים באחסון"
+msgstr "סיסמאות, פרטי גישה וסודות אישיים בלבד הנמצאים באחסון"
 
-#: gkr/gkr-item-add.vala:113 src/sidebar.vala:451
+#: gkr/gkr-item-add.vala:113 src/sidebar.vala:448
 msgid "Couldn’t unlock"
 msgstr "לא ניתן לשחרר"
 
@@ -471,7 +472,7 @@ msgstr "לא ניתן להוסיף פריט"
 
 #: gkr/gkr-item-info.vala:30
 msgid "Password or Secret"
-msgstr "ססמה או סוד"
+msgstr "סיסמה או סוד"
 
 #: gkr/gkr-item-info.vala:118
 msgid "Network connection secret"
@@ -479,36 +480,36 @@ msgstr "סוד חיבור הרשת"
 
 #: gkr/gkr-item-info.vala:127
 msgid "Wi-Fi password"
-msgstr "ססמת רשת אלחוטית"
+msgstr "סיסמת רשת אלחוטית"
 
 #: gkr/gkr-item-info.vala:144
 msgid "Network password"
-msgstr "ססמת רשת"
+msgstr "סיסמת רשת"
 
 #: gkr/gkr-item-info.vala:234
 msgid "GNOME Web password"
-msgstr "ססמת GNOME Web"
+msgstr "סיסמת GNOME Web"
 
 #: gkr/gkr-item-info.vala:253
 msgid "Google Chrome password"
-msgstr "הססמה של Google Chrome"
+msgstr "הסיסמה של Google Chrome"
 
 #: gkr/gkr-item-info.vala:286
 msgid "Instant messaging password"
-msgstr "ססמת המסרים המידיים"
+msgstr "סיסמת המסרים המידיים"
 
 #. Translators: This should be the same as the string in empathy
 #: gkr/gkr-item-info.vala:291
 msgid "IM account password for "
-msgstr "ססמת חשבון המסרים המידיים עבור "
+msgstr "סיסמת חשבון המסרים המידיים עבור "
 
 #: gkr/gkr-item-info.vala:323
 msgid "Telepathy password"
-msgstr "הססמה של Telepathy"
+msgstr "הסיסמה של Telepathy"
 
 #: gkr/gkr-item-info.vala:358
 msgid "GNOME Online Accounts password"
-msgstr "ססמת החשבונות המקוונים של GNOME"
+msgstr "סיסמת החשבונות המקוונים של GNOME"
 
 #: gkr/gkr-item-properties.vala:106
 msgid "Save changes for this item?"
@@ -532,7 +533,7 @@ msgstr "לשחרור מפתח SSH"
 
 #: gkr/gkr-item-properties.vala:135
 msgid "Saved password or login"
-msgstr "ססמה או נתוני כניסה שמורים"
+msgstr "סיסמה או נתוני כניסה שמורים"
 
 #: gkr/gkr-item-properties.vala:147
 msgid "Network Credentials"
@@ -541,11 +542,11 @@ msgstr "פרטי זיהוי ברשת"
 #: gkr/gkr-item-properties.vala:152 gkr/seahorse-gkr-item-properties.ui:68
 #: src/seahorse-key-manager.ui:193
 msgid "Password"
-msgstr "ססמה"
+msgstr "סיסמה"
 
 #: gkr/gkr-item-properties.vala:217
 msgid "Couldn’t change password."
-msgstr "לא ניתן לשנות ססמה."
+msgstr "לא ניתן לשנות סיסמה."
 
 #: gkr/gkr-item-properties.vala:241
 msgid "Couldn’t set description."
@@ -553,7 +554,7 @@ msgstr "לא ניתן לקבוע תיאור."
 
 #: gkr/gkr-item-properties.vala:268
 msgid "Error deleting the password."
-msgstr "ארעה שגיאה במחיקת הססמה."
+msgstr "ארעה שגיאה במחיקת הסיסמה."
 
 #: gkr/gkr-item.vala:165
 msgid "Stored note"
@@ -561,15 +562,15 @@ msgstr "הערה מאוחסנת"
 
 #: gkr/gkr-item.vala:167
 msgid "Keyring password"
-msgstr "ססמת קבוצת הססמאות"
+msgstr "סיסמת קבוצת הסיסמאות"
 
 #: gkr/gkr-item.vala:169
 msgid "Encryption key password"
-msgstr "ססמת מפתח ההצפנה"
+msgstr "סיסמת מפתח ההצפנה"
 
 #: gkr/gkr-item.vala:171
 msgid "Key storage password"
-msgstr "ססמת אחסון המפתחות"
+msgstr "סיסמת אחסון המפתחות"
 
 #: gkr/gkr-item.vala:173
 msgid "Network Manager secret"
@@ -578,16 +579,16 @@ msgstr "סוג מנהל חיבורי הרשת"
 #: gkr/gkr-item.vala:341
 #, c-format
 msgid "Are you sure you want to delete the password “%s”?"
-msgstr "האם אכן ברצונך למחוק את הססמה „%s”?"
+msgstr "למחוק את הסיסמה „%s”?"
 
 #: gkr/gkr-item.vala:343
 #, c-format
 msgid "Are you sure you want to delete %d password?"
 msgid_plural "Are you sure you want to delete %d passwords?"
-msgstr[0] "למחוק ססמה אחת?"
-msgstr[1] "למחוק שתי ססמאות?"
-msgstr[2] "למחוק %d ססמאות?"
-msgstr[3] "למחוק %d ססמאות?"
+msgstr[0] "למחוק סיסמה אחת?"
+msgstr[1] "למחוק שתי סיסמאות?"
+msgstr[2] "למחוק %d סיסמאות?"
+msgstr[3] "למחוק %d סיסמאות?"
 
 #: gkr/gkr-keyring-add.vala:52
 msgid "Couldn’t add keyring"
@@ -603,7 +604,7 @@ msgstr "קבוצת מפתחות שמשתחררת אוטומטית עם הכני�
 
 #: gkr/gkr-keyring.vala:35
 msgid "A keyring used to store passwords"
-msgstr "קבוצת מפתחות המשמשת לאחסון ססמאות"
+msgstr "קבוצת מפתחות המשמשת לאחסון סיסמאות"
 
 #: gkr/gkr-keyring.vala:200
 msgid "Couldn’t set default keyring"
@@ -611,7 +612,7 @@ msgstr "לא ניתן להגדיר את קבוצת המפתחות כבררת ה�
 
 #: gkr/gkr-keyring.vala:227 gkr/gkr-keyring.vala:232
 msgid "Couldn’t change keyring password"
-msgstr "לא ניתן לשנות את ססמת קבוצת הססמאות"
+msgstr "לא ניתן לשנות את סיסמת קבוצת הסיסמאות"
 
 #: gkr/gkr-keyring.vala:251
 msgid "_Set as default"
@@ -619,12 +620,12 @@ msgstr "ה_גדרה כבררת מחדל"
 
 #: gkr/gkr-keyring.vala:252
 msgid "Change _Password"
-msgstr "ה_חלפת ססמה"
+msgstr "ה_חלפת סיסמה"
 
 #: gkr/gkr-keyring.vala:263
 #, c-format
 msgid "Are you sure you want to delete the password keyring “%s”?"
-msgstr "האם אכן ברצונך למחוק את קבוצת הססמאות „%s”?"
+msgstr "למחוק את קבוצת הסיסמאות „%s”?"
 
 #: gkr/gkr-keyring.vala:266
 msgid "I understand that all items will be permanently deleted."
@@ -632,11 +633,11 @@ msgstr "מובן לי שכל הפריטים יימחקו לצמיתות."
 
 #: gkr/gkr-password-entry.vala:35
 msgid "Show/Hide password"
-msgstr "הצגת/הסתרת ססמה"
+msgstr "הצגת/הסתרת סיסמה"
 
 #: gkr/seahorse-gkr-add-item.ui:5
 msgid "Add Password"
-msgstr "הוספת ססמה"
+msgstr "הוספת סיסמה"
 
 #: gkr/seahorse-gkr-add-item.ui:24
 msgid "_Keyring:"
@@ -649,7 +650,7 @@ msgstr "_תיאור:"
 
 #: gkr/seahorse-gkr-add-item.ui:71
 msgid "_Password:"
-msgstr "_ססמה:"
+msgstr "_סיסמה:"
 
 #: gkr/seahorse-gkr-add-item.ui:139 gkr/seahorse-gkr-add-keyring.ui:89
 msgid "Add"
@@ -657,13 +658,13 @@ msgstr "הוספה"
 
 #: gkr/seahorse-gkr-add-keyring.ui:6
 msgid "Add password keyring"
-msgstr "הוספת קבוצת ססמאות"
+msgstr "הוספת קבוצת סיסמאות"
 
 #: gkr/seahorse-gkr-add-keyring.ui:24
 msgid ""
 "Please choose a name for the new keyring. You will be prompted for an unlock "
 "password."
-msgstr "נא לבחור שם עבור קבוצת המפתחות החדשה. תוצג בפניך שאלה לססמת השחרור."
+msgstr "נא לבחור שם עבור קבוצת המפתחות החדשה. תוצג בפניך שאלה לסיסמת השחרור."
 
 #: gkr/seahorse-gkr-add-keyring.ui:42
 msgid "New Keyring Name:"
@@ -705,7 +706,7 @@ msgstr "פרטים"
 
 #: gkr/seahorse-gkr-item-properties.ui:171
 msgid "Delete Password"
-msgstr "מחיקת הססמה"
+msgstr "מחיקת הסיסמה"
 
 #: gkr/seahorse-gkr-keyring.ui:9
 msgid "Keyring properties"
@@ -721,7 +722,7 @@ msgstr "נוצר"
 
 #: gkr/seahorse-gkr-keyring.ui:110
 msgid "Change password"
-msgstr "שינוי ססמה"
+msgstr "שינוי סיסמה"
 
 #: gkr/seahorse-gkr-keyring.ui:117
 msgid "Set as default"
@@ -822,7 +823,7 @@ msgstr "יצירת מזהה משתמש חדש"
 msgid "Decryption failed. You probably do not have the decryption key."
 msgstr "הפענוח נכשל. כנראה שמפתח הפענוח לא קיים."
 
-#: pgp/seahorse-gpgme.c:73 pgp/seahorse-hkp-source.c:477
+#: pgp/seahorse-gpgme.c:73
 msgid "The operation was cancelled"
 msgstr "הפעולה בוטלה"
 
@@ -868,7 +869,7 @@ msgid "PGP keys"
 msgstr "מפתחות PGP"
 
 #: pgp/seahorse-gpgme-generate-dialog.c:81 pkcs11/pkcs11-generate.vala:60
-#: ssh/seahorse-ssh-generate.ui:147
+#: ssh/seahorse-ssh-generate.ui:130
 msgid "RSA"
 msgstr "RSA"
 
@@ -897,11 +898,15 @@ msgid ""
 "the keyboard, moving the mouse, using applications.\n"
 "This gives the system the random data that it needs."
 msgstr ""
-"בעת יצירת מפתח חדש עלינו לייצר הרבה מידע אקראי\n"
-"ולכן אנו זקוקים לעזרתך. כדאי מאוד לבצע כל מיני\n"
-"פעולות כגון הקלדה על המקלדת, הזזת העכבר, שימוש\n"
-"ביישומים. פעולות אלו מייצרות למערכת את הנתונים\n"
-"האקראיים להם היא זקוקה."
+"בעת יצירת מפתח חדש יש לייצר הרבה מידע אקראי\n"
+"‬\n"
+"‫ולכן אנו זקוקים לעזרתך. כדאי מאוד לבצע כל מיני\n"
+"‬\n"
+"‫פעולות כגון הקלדה על המקלדת, הזזת העכבר, שימוש\n"
+"‬\n"
+"‫ביישומים. פעולות אלו מייצרות למערכת את הנתונים\n"
+"‬\n"
+"‫האקראיים להם היא זקוקה."
 
 #: pgp/seahorse-gpgme-generate-dialog.c:155 pkcs11/pkcs11-generate.vala:216
 msgid "Generating key"
@@ -928,11 +933,11 @@ msgstr "_אפשרויות מפתח מתקדמות"
 msgid "_Comment"
 msgstr "_הערה"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:127
+#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:110
 msgid "Encryption _Type"
 msgstr "_סוג הצפנה"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:164
+#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:147
 msgid "Key _Strength (bits)"
 msgstr "_חוזק מפתח (סיביות)"
 
@@ -950,13 +955,13 @@ msgstr "י_צירה"
 
 #: pgp/seahorse-gpgme-generate-dialog.ui:303
 msgid "Generate a new key"
-msgstr "יצר מפתח חדש"
+msgstr "יצירת מפתח חדש"
 
 #: pgp/seahorse-gpgme-key-deleter.c:76 pgp/seahorse-gpgme-secret-deleter.c:59
 #: pkcs11/pkcs11-deleter.vala:35 pkcs11/pkcs11-key-deleter.vala:33
 #, c-format
 msgid "Are you sure you want to permanently delete %s?"
-msgstr "האם למחוק את %s?"
+msgstr "למחוק את %s לצמיתות?"
 
 #: pgp/seahorse-gpgme-key-deleter.c:79
 #, c-format
@@ -969,11 +974,11 @@ msgstr[3] "למחוק %d מפתחות לצמיתות?"
 
 #: pgp/seahorse-gpgme-key-op.c:362
 msgid "Wrong password"
-msgstr "ססמה שגויה"
+msgstr "סיסמה שגויה"
 
 #: pgp/seahorse-gpgme-key-op.c:362
 msgid "This was the third time you entered a wrong password. Please try again."
-msgstr "זוהי הפעם השלישית שהוקלדה ססמה שגויה. נא לנסות שוב."
+msgstr "זוהי הפעם השלישית שהוקלדה סיסמה שגויה. נא לנסות שוב."
 
 #: pgp/seahorse-gpgme-keyring.c:113
 #, c-format
@@ -1277,16 +1282,6 @@ msgstr "לא ידוע"
 msgid "ElGamal"
 msgstr "אל־גמאל"
 
-#: pgp/seahorse-hkp-source.c:499
-#, c-format
-msgid "Search was not specific enough. Server “%s” found too many keys."
-msgstr "החיפוש לא היה מספיק מדויק. השרת „%s” מצא יותר מדי מפתחות."
-
-#: pgp/seahorse-hkp-source.c:503
-#, c-format
-msgid "Couldn’t communicate with server “%s”: %s"
-msgstr "לא ניתן לתקשר עם השרת „%s”: ‏%s"
-
 #: pgp/seahorse-keyserver-results.c:62
 #, c-format
 msgid "Couldn’t import key: %s"
@@ -1458,7 +1453,7 @@ msgstr "לא ניתן לשנות את התמונה הראשית"
 
 #: pgp/seahorse-pgp-key-properties.c:385
 msgid "Error changing password"
-msgstr "אירעה שגיאה בשינוי הססמה"
+msgstr "אירעה שגיאה בשינוי הסיסמה"
 
 #. Translators: the 1st part of the title is the owner's name
 #: pgp/seahorse-pgp-key-properties.c:430
@@ -1865,7 +1860,7 @@ msgstr "ללא שם"
 msgid "Failed to export certificate"
 msgstr "ייצוא האישור נכשל"
 
-#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:467
+#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:464
 msgid "Couldn’t delete"
 msgstr "לא ניתן למחוק"
 
@@ -1902,7 +1897,7 @@ msgctxt "Label"
 msgid "Unknown"
 msgstr "לא ידועה"
 
-#: pkcs11/seahorse-pkcs11-backend.c:213
+#: pkcs11/seahorse-pkcs11-backend.c:211
 msgid "X.509 certificates and related keys"
 msgstr "אישורי X.509 וכאלה שקשורים אליהם"
 
@@ -1966,7 +1961,7 @@ msgstr "תורמים:"
 msgid "Version of this application"
 msgstr "גרסת יישום זה"
 
-#: src/application.vala:173
+#: src/application.vala:176
 msgid "translator-credits"
 msgstr ""
 "ירון שהרבני <sh.yaron@gmail.com>\n"
@@ -1975,7 +1970,7 @@ msgstr ""
 "\n"
 "<a href=\"https://l10n.gnome.org/teams/he/\">מיזם תרגום GNOME לעברית</a>"
 
-#: src/application.vala:176
+#: src/application.vala:179
 msgid "Seahorse Project Homepage"
 msgstr "דף הבית של מיזם Seahorse"
 
@@ -1987,12 +1982,12 @@ msgstr "נתונים לייבוא"
 msgid "_Import"
 msgstr "יי_בוא"
 
-#: src/import-dialog.vala:74
+#: src/import-dialog.vala:77
 msgid "Import failed"
 msgstr "הייבוא נכשל"
 
 #. The prompt
-#: src/key-manager.vala:268 ssh/operation.vala:324
+#: src/key-manager.vala:268 ssh/operation.vala:216
 msgid "Import Key"
 msgstr "ייבוא מפתח"
 
@@ -2051,7 +2046,7 @@ msgstr "_צירופי מקשים"
 
 #: src/seahorse-key-manager.ui:32
 msgid "_About Passwords and Keys"
-msgstr "_על ססמאות ומפתחות"
+msgstr "_על סיסמאות ומפתחות"
 
 #: src/seahorse-key-manager.ui:40
 msgid "Filter items:"
@@ -2087,15 +2082,15 @@ msgstr "משמש להצפנת דוא״ל וקבצים"
 
 #: src/seahorse-key-manager.ui:159
 msgid "Password keyring"
-msgstr "קבוצת ססמאות"
+msgstr "קבוצת סיסמאות"
 
 #: src/seahorse-key-manager.ui:166
 msgid "Used to store application and network passwords"
-msgstr "בשימוש לצורך אחסון ססמאות ליישומים ולרשת"
+msgstr "בשימוש לצורך אחסון סיסמאות ליישומים ולרשת"
 
 #: src/seahorse-key-manager.ui:200
 msgid "Safely store a password or secret"
-msgstr "אחסון בטוח של ססמה או סוד"
+msgstr "אחסון בטוח של סיסמה או סוד"
 
 #: src/seahorse-key-manager.ui:234
 msgid "Used to request a certificate"
@@ -2115,7 +2110,7 @@ msgstr "חזרה"
 
 #: src/seahorse-key-manager.ui:402
 msgid "Search for a key or password"
-msgstr "חיפוש מפתח או ססמה"
+msgstr "חיפוש מפתח או סיסמה"
 
 #: src/seahorse-key-manager.ui:466
 msgid "Filter"
@@ -2125,11 +2120,15 @@ msgstr "מסנן"
 msgid "This collection seems to be empty"
 msgstr "נראה כי אוסף זה ריק"
 
-#: src/seahorse-key-manager.ui:525
+#: src/seahorse-key-manager.ui:521
+msgid "Add new items"
+msgstr "הוספת פריטים חדשים"
+
+#: src/seahorse-key-manager.ui:536
 msgid "Keyring is locked"
 msgstr "קבוצת המפתחות נעולה"
 
-#: src/seahorse-key-manager.ui:530
+#: src/seahorse-key-manager.ui:541
 msgid "Unlock"
 msgstr "שחרור"
 
@@ -2151,20 +2150,20 @@ msgid "Configure Key for Secure Shell…"
 msgstr "הגדרת מ_פתח עבור SSH…"
 
 #. Lock and unlock items
-#: src/sidebar.vala:380
+#: src/sidebar.vala:377
 msgid "_Lock"
 msgstr "_נעילה"
 
-#: src/sidebar.vala:385
+#: src/sidebar.vala:382
 msgid "_Unlock"
 msgstr "_שחרור"
 
 #. Properties item
-#: src/sidebar.vala:402
+#: src/sidebar.vala:399
 msgid "_Properties"
 msgstr "מ_אפיינים"
 
-#: src/sidebar.vala:432
+#: src/sidebar.vala:429
 msgid "Couldn’t lock"
 msgstr "לא ניתן לנעול"
 
@@ -2206,17 +2205,17 @@ msgstr "מפתח SSH"
 msgid "No public key file is available for this key."
 msgstr "אין קובץ מפתח ציבורי הזמין לטובת מפתח זה."
 
-#: ssh/generate.vala:94
+#: ssh/generate.vala:85
+msgid "Creating Secure Shell Key"
+msgstr "נוצר מפתח SSH"
+
+#: ssh/generate.vala:93
 msgid "Couldn’t load newly generated Secure Shell key"
 msgstr "לא ניתן לטעון מפתח SSH חדש שנוצר"
 
-#: ssh/generate.vala:98
+#: ssh/generate.vala:96
 msgid "Couldn’t generate Secure Shell key"
 msgstr "לא ניתן ליצור מפתח SSH"
-
-#: ssh/generate.vala:101
-msgid "Creating Secure Shell Key"
-msgstr "נוצר מפתח SSH"
 
 #: ssh/key-length-chooser.vala:92
 msgid "1024 bits"
@@ -2268,26 +2267,26 @@ msgstr "(מפתח SSH לא קריא)"
 msgid "Secure Shell Key"
 msgstr "מפתח SSH"
 
-#: ssh/operation.vala:219
+#: ssh/operation.vala:111
 msgid "Remote Host Password"
-msgstr "ססמת המארח המרוחק"
+msgstr "סיסמת המארח המרוחק"
 
-#: ssh/operation.vala:262
+#: ssh/operation.vala:154
 msgid "Enter Key Passphrase"
 msgstr "נא להזין מילת צופן למפתח"
 
-#: ssh/operation.vala:288
+#: ssh/operation.vala:180
 msgid "Passphrase for New Secure Shell Key"
 msgstr "מילת צופן עבור מפתח Secure Shell חדש"
 
 #. No filename specified, make one up
 #. Add the comment to the output
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 #, c-format
 msgid "Importing key: %s"
 msgstr "מפתח מיובא: %s"
 
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 msgid "Importing key. Enter passphrase"
 msgstr "המפתח מיובא. נא להזין מילת צופן"
 
@@ -2318,35 +2317,35 @@ msgstr "נא להזין מילת צופן חדש עבור: %s"
 msgid "Enter the new passphrase again: %s"
 msgstr "נא להזין את מילת הצופן החדשה שוב: %s"
 
-#: ssh/seahorse-ssh-generate.ui:8
+#: ssh/seahorse-ssh-generate.ui:7
 msgid "New Secure Shell Key"
 msgstr "מפתח SSH חדש"
 
-#: ssh/seahorse-ssh-generate.ui:55
+#: ssh/seahorse-ssh-generate.ui:38
 msgid "A Secure Shell (SSH) key lets you connect securely to other computers."
 msgstr "מפתח Secure Shell‏ (SSH) מאפשר לך להתחבר באופן מאובטח למחשבים אחרים."
 
-#: ssh/seahorse-ssh-generate.ui:78
+#: ssh/seahorse-ssh-generate.ui:61
 msgid "_Description"
 msgstr "_תיאור"
 
-#: ssh/seahorse-ssh-generate.ui:111
+#: ssh/seahorse-ssh-generate.ui:94
 msgid "Your email address, or a reminder of what this key is for."
 msgstr "כתובת הדוא״ל שלך או תזכורת למה מיועד המפתח הזה."
 
-#: ssh/seahorse-ssh-generate.ui:148
+#: ssh/seahorse-ssh-generate.ui:131
 msgid "DSA"
 msgstr "DSA"
 
-#: ssh/seahorse-ssh-generate.ui:149
+#: ssh/seahorse-ssh-generate.ui:132
 msgid "ECDSA"
 msgstr "ECDSA"
 
-#: ssh/seahorse-ssh-generate.ui:150
+#: ssh/seahorse-ssh-generate.ui:133
 msgid "ED25519"
 msgstr "ED25519"
 
-#: ssh/seahorse-ssh-generate.ui:195
+#: ssh/seahorse-ssh-generate.ui:178
 msgid ""
 "If there is a computer you want to use this key with, you can set up that "
 "computer to recognize your new key."
@@ -2354,13 +2353,9 @@ msgstr ""
 "אם ישנו מחשב מולו ברצונך להשתמש במפתח זה, ניתן להגדיר שמחשב זה יזהה את המפתח "
 "החדש שלך."
 
-#: ssh/seahorse-ssh-generate.ui:221
-msgid "_Just Create Key"
-msgstr "יצירת מפתח _בלבד"
-
-#: ssh/seahorse-ssh-generate.ui:235
-msgid "_Create and Set Up"
-msgstr "י_צירה והגדרה"
+#: ssh/seahorse-ssh-generate.ui:201
+msgid "_Generate"
+msgstr "י_צירה"
 
 #: ssh/seahorse-ssh-key-properties.ui:11
 msgid "SSH Key Properties"
@@ -2465,6 +2460,23 @@ msgstr "לא ניתן להגדיר מפתחות SSH על המחשב המרוחק
 #: ssh/upload.vala:71
 msgid "Configuring Secure Shell Keys…"
 msgstr "מפתחות SSH מוגדרים…"
+
+#, c-format
+#~ msgid "Search was not specific enough. Server “%s” found too many keys."
+#~ msgstr "החיפוש לא היה מספיק מדויק. השרת „%s” מצא יותר מדי מפתחות."
+
+#, c-format
+#~ msgid "Couldn’t communicate with server “%s”: %s"
+#~ msgstr "לא ניתן לתקשר עם השרת „%s”: ‏%s"
+
+#~ msgid "_Just Create Key"
+#~ msgstr "יצירת מפתח _בלבד"
+
+#~ msgid "_Create and Set Up"
+#~ msgstr "י_צירה והגדרה"
+
+#~ msgid "Seahorse"
+#~ msgstr "Seahorse"
 
 #~ msgid "[Unknown]"
 #~ msgstr "[לא ידוע]"
