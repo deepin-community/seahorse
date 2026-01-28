@@ -1,3 +1,78 @@
+seahorse (47.0.1-3) unstable; urgency=medium
+
+  * Cherry-pick patch to fix build with gpgme 2 (Closes: #1117233)
+  * Remove direct Depends: gnupg (Closes: #561954)
+  * Bump Standards Version to 4.7.2
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Tue, 11 Nov 2025 09:29:10 -0500
+
+seahorse (47.0.1-2) unstable; urgency=medium
+
+  * Clean up Uploaders field
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Fri, 18 Apr 2025 15:08:28 -0400
+
+seahorse (47.0.1-1) unstable; urgency=medium
+
+  * New upstream release
+  * Remove all patches: applied in new release
+  * Bump Standards Version to 4.7.0
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Wed, 18 Sep 2024 08:39:46 -0400
+
+seahorse (43.0-4) unstable; urgency=medium
+
+  * Backport patches for building with gcc-14 (Closes: #1075500)
+
+ -- Alessandro Astone <alessandro.astone@canonical.com>  Wed, 21 Aug 2024 08:34:04 -0400
+
+seahorse (43.0-3) unstable; urgency=medium
+
+  * Cherry-pick patch to fix build with gnupg2 2.4
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Wed, 20 Mar 2024 20:29:14 -0400
+
+seahorse (43.0-2) unstable; urgency=medium
+
+  * Cherry-pick patch to fix implicit function declaration (Closes: #1067346)
+  * Stop using debian/control.in and dh_gnome_clean
+  * Update standards version to 4.6.2, no changes needed
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Wed, 20 Mar 2024 17:38:39 -0400
+
+seahorse (43.0-1) unstable; urgency=medium
+
+  * New upstream release
+  * Drop libsoup3 patch: applied in new release
+  * debian/control.in: Build-Depend on desktop-file-utils
+  * debian/control.in: Bump minimum libhandy & meson
+  * debian/control.in: Bump Standards-Version to 4.6.1
+  * debian/control.in: Set Rules-Requires-Root: no
+  * debian/docs: Drop no longer provided AUTHORS
+
+ -- Jeremy Bicha <jbicha@ubuntu.com>  Tue, 18 Oct 2022 13:35:01 -0400
+
+seahorse (42.0-2) unstable; urgency=medium
+
+  * Cherry-pick patch to switch to libsoup3
+
+ -- Jeremy Bicha <jbicha@ubuntu.com>  Sat, 30 Jul 2022 18:21:15 -0400
+
+seahorse (42.0-1) unstable; urgency=medium
+
+  * New upstream release
+    - Add gpg & pgp to .desktop Keywords (LP: #1958398)
+  * Drop patch: applied in new release
+
+ -- Jeremy Bicha <jbicha@ubuntu.com>  Tue, 24 May 2022 10:56:47 -0400
+
+seahorse (41.0-2) unstable; urgency=medium
+
+  * Cherry-pick patch to support GNOME 42 dark theme preference
+  * Bump minimum libhandy to 1.5.90
+
+ -- Jeremy Bicha <jeremy.bicha@canonical.com>  Wed, 16 Feb 2022 15:06:07 -0500
+
 seahorse (41.0-1) unstable; urgency=medium
 
   * New upstream release
@@ -78,7 +153,7 @@ seahorse (3.32.2-1) unstable; urgency=medium
 seahorse (3.32-1) experimental; urgency=medium
 
   * New upstream release
-    - Fix crash when changing login password (LP: #1818053) 
+    - Fix crash when changing login password (LP: #1818053)
 
  -- Jeremy Bicha <jbicha@debian.org>  Sat, 16 Mar 2019 08:24:50 -0400
 

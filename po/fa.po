@@ -1,14 +1,14 @@
 # Persian translation for seahorse.
 # Copyright (C) 2019 seahorse's COPYRIGHT HOLDER
 # This file is distributed under the same license as the seahorse package.
-# Danial Behzadi <dani.behzi@ubuntu.com>, 2020-2021.
+# Danial Behzadi <dani.behzi@ubuntu.com>, 2020-2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: seahorse master\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues\n"
-"POT-Creation-Date: 2021-08-21 10:41+0000\n"
-"PO-Revision-Date: 2021-09-01 15:03+0430\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues/\n"
+"POT-Creation-Date: 2024-03-31 17:24+0000\n"
+"PO-Revision-Date: 2024-09-07 13:53+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 2.4.2\n"
+"X-Generator: Poedit 3.4.4\n"
 "X-DamnedLies-Scope: partial\n"
 "X-Poedit-Bookmarks: -1,38,-1,-1,-1,-1,-1,-1,-1,-1\n"
 
@@ -67,13 +67,13 @@ msgstr "انتخاب تاریخ از تقویم"
 #: pgp/seahorse-gpgme-revoke-dialog.ui:74 pgp/seahorse-keyserver-sync.ui:79
 #: pgp/seahorse-revoke.ui:73 pkcs11/pkcs11-request.vala:55
 #: pkcs11/pkcs11-request.vala:106 src/import-dialog.vala:34
-#: src/key-manager.vala:270
+#: src/key-manager.vala:270 ssh/seahorse-ssh-generate.ui:193
 msgid "_Cancel"
 msgstr "_لغو"
 
 #. Delete item
 #: common/delete-dialog.vala:91 pgp/seahorse-gpgme-photos.c:319
-#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:393
+#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:390
 msgid "_Delete"
 msgstr "_حذف"
 
@@ -107,7 +107,7 @@ msgstr "گذرواژه‌ها"
 msgid "Keys"
 msgstr "کلید‌ها"
 
-#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:207
+#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:205
 msgid "Certificates"
 msgstr "گواهینامه‌ها"
 
@@ -179,7 +179,7 @@ msgstr "کارساز کلید HTTP"
 
 #: common/server-category.vala:67
 msgid "HTTPS Key Server"
-msgstr "کارساز کلید HTTP"
+msgstr "کارساز کلید HTTPS"
 
 #: common/validity.vala:38 pgp/seahorse-pgp-private-key-properties.ui:11
 #: pgp/seahorse-pgp-public-key-properties.ui:11
@@ -417,8 +417,10 @@ msgid "Height (in pixels) of the window."
 msgstr "بلندای پنجره (به پیکسل)."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:6
-msgid "Seahorse"
-msgstr "اسب‌دریایی"
+#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:174
+#: src/seahorse-key-manager.ui:291
+msgid "Passwords and Keys"
+msgstr "گذرواژه‌ها و کلیدها"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:7
 #: data/org.gnome.seahorse.Application.desktop.in.in:4
@@ -426,39 +428,36 @@ msgid "Manage your passwords and encryption keys"
 msgstr "مدیریت گذرواژه‌ها و کلیدهای رمزنگاریتان"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:9
-msgid "Seahorse is a GNOME application for managing encryption keys."
-msgstr "اسب‌دریایی برنامهٔ گنوم برای مدیریت کلیدهای رمزنگاری است."
+msgid "Passwords and Keys is a GNOME application for managing encryption keys."
+msgstr "گذرواژه‌ها و کلیدها، برنامهٔ گنوم برای مدیریت کلیدهای رمزنگاری است."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:12
 msgid ""
-"With seahorse you can create and manage PGP keys, create and manage SSH keys, "
-"publish and retrieve keys from key servers, cache your passphrase so you don’t "
-"have to keep typing it and backup your keys and keyring."
+"With Passwords and Keys you can create and manage PGP keys, create and manage "
+"SSH keys, publish and retrieve keys from key servers, cache your passphrase so "
+"you don’t have to keep typing it and backup your keys and keyring."
 msgstr ""
-"با اسب‌دریایی می‌توانید کلیدهای PGP و SSH ایجاد و آن‌ها را مدیریت کنید؛ کلیدهای را "
-"از کارسازهای کلید گرفته و رویشان منتشر کنید؛ عبارت عبورتان را انبار کرده تا دیگر "
-"نیازی به نوشتنش نباشد و از کلیدها و دسته‌کلیدتان، پشتیبان بگیرید."
+"با گذرواژه‌ها و کلیدها می‌توانید کلیدهای PGP و SSH ایجاد و آن‌ها را مدیریت کنید؛ "
+"کلیدهای را از کارسازهای کلید گرفته و رویشان منتشر کنید؛ عبارت عبورتان را انبار "
+"کرده تا دیگر نیازی به نوشتنش نباشد و از کلیدها و دسته‌کلیدتان، پشتیبان بگیرید."
 
-#: data/org.gnome.seahorse.Application.appdata.xml.in:171
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.seahorse.Application.appdata.xml.in:242
 msgid "The GNOME Project"
 msgstr "پروژهٔ گنوم"
 
-#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:171
-#: src/seahorse-key-manager.ui:291
-msgid "Passwords and Keys"
-msgstr "گذرواژه‌ها و کلیدها"
-
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.seahorse.Application.desktop.in.in:6
-msgid "keyring;encryption;security;sign;ssh;"
+msgid "keyring;encryption;security;sign;ssh;gpg;pgp;seahorse;"
 msgstr ""
-"keyring;encryption;security;sign;ssh;کلید;رمز;رمزنگاری;امنیت;امضا;دسته‌کلید;"
+"keyring;encryption;security;sign;ssh;gpg;pgp;seahorse;کلید;رمز;رمزنگاری;امنیت;"
+"امضا;دسته‌کلید;اسب آبی;"
 
 #: gkr/gkr-backend.vala:43
 msgid "Stored personal passwords, credentials and secrets"
 msgstr "گذرواژه‌ها، گواهینامه‌ها و رمزهای ذخیره‌شده"
 
-#: gkr/gkr-item-add.vala:113 src/sidebar.vala:451
+#: gkr/gkr-item-add.vala:113 src/sidebar.vala:448
 msgid "Couldn’t unlock"
 msgstr "نتوانست قفل‌گشایی کند"
 
@@ -817,7 +816,7 @@ msgstr "ایجاد شناسهٔ کاربریِ جدید"
 msgid "Decryption failed. You probably do not have the decryption key."
 msgstr "رمزگشایی شکست خورد. احتمالاً کلید رمزگشایی را ندارید."
 
-#: pgp/seahorse-gpgme.c:73 pgp/seahorse-hkp-source.c:477
+#: pgp/seahorse-gpgme.c:73
 msgid "The operation was cancelled"
 msgstr "عملیات لغو شد"
 
@@ -863,7 +862,7 @@ msgid "PGP keys"
 msgstr "کلیدهای PGP"
 
 #: pgp/seahorse-gpgme-generate-dialog.c:81 pkcs11/pkcs11-generate.vala:60
-#: ssh/seahorse-ssh-generate.ui:147
+#: ssh/seahorse-ssh-generate.ui:130
 msgid "RSA"
 msgstr "RSA"
 
@@ -896,7 +895,7 @@ msgstr ""
 "ایجاد کنیم و نیاز به کمکتان داریم. خوب است برخی\n"
 "کارهای دیگر مثل نوشتن با صفحه‌کلید، جابه‌جایی\n"
 "موشی و استفاده از برنامه‌ها را انجام دهید. این\n"
-"کارها داده‌ّای کاتوره‌ای مورد نیاز سامانه را ایجاد می‌کنند."
+"کارها داده‌های کاتوره‌ای مورد نیاز سامانه را ایجاد می‌کنند."
 
 #: pgp/seahorse-gpgme-generate-dialog.c:155 pkcs11/pkcs11-generate.vala:216
 msgid "Generating key"
@@ -922,11 +921,11 @@ msgstr "گزینه‌های _پیش‌رفتهٔ کلید"
 msgid "_Comment"
 msgstr "_نظر"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:127
+#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:110
 msgid "Encryption _Type"
 msgstr "_گونهٔ رمزنگاری"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:164
+#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:147
 msgid "Key _Strength (bits)"
 msgstr "_قدرت کلید (بیت)"
 
@@ -1268,16 +1267,6 @@ msgstr "ناشناخته"
 #: pgp/seahorse-gpgme-subkey.c:86
 msgid "ElGamal"
 msgstr "ElGamal"
-
-#: pgp/seahorse-hkp-source.c:499
-#, c-format
-msgid "Search was not specific enough. Server “%s” found too many keys."
-msgstr "جست‌وجو به قدر کافی خاص نبود. کارساز %s بیش از حد کلید یافت."
-
-#: pgp/seahorse-hkp-source.c:503
-#, c-format
-msgid "Couldn’t communicate with server “%s”: %s"
-msgstr "نمی‌توان با کارساز %s در ارتباط بود: %s"
 
 #: pgp/seahorse-keyserver-results.c:62
 #, c-format
@@ -1847,7 +1836,7 @@ msgstr "بی‌نام"
 msgid "Failed to export certificate"
 msgstr "شکست در برون‌ریزی گواهینامه"
 
-#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:467
+#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:464
 msgid "Couldn’t delete"
 msgstr "نتوانست حذف کند"
 
@@ -1884,7 +1873,7 @@ msgctxt "Label"
 msgid "Unknown"
 msgstr "ناشناس"
 
-#: pkcs11/seahorse-pkcs11-backend.c:213
+#: pkcs11/seahorse-pkcs11-backend.c:211
 msgid "X.509 certificates and related keys"
 msgstr "گواهینامه‌های X.509 و کلیدهای وابسته"
 
@@ -1948,11 +1937,11 @@ msgstr "مشارکت‌ها:"
 msgid "Version of this application"
 msgstr "نگارش این برنامه"
 
-#: src/application.vala:173
+#: src/application.vala:176
 msgid "translator-credits"
 msgstr "دانیال بهزادی <dani.behzi@ubuntu.com>"
 
-#: src/application.vala:176
+#: src/application.vala:179
 msgid "Seahorse Project Homepage"
 msgstr "صفحهٔ خانگی پروژهٔ اسب‌دریایی"
 
@@ -1964,12 +1953,12 @@ msgstr "داده‌ها برای درون‌ریزی"
 msgid "_Import"
 msgstr "_درون‌ریزی"
 
-#: src/import-dialog.vala:74
+#: src/import-dialog.vala:77
 msgid "Import failed"
 msgstr "درون‌ریزی شکست خورد"
 
 #. The prompt
-#: src/key-manager.vala:268 ssh/operation.vala:324
+#: src/key-manager.vala:268 ssh/operation.vala:216
 msgid "Import Key"
 msgstr "درون‌ریزی کلید"
 
@@ -2012,7 +2001,7 @@ msgstr "_یافتن کلیدهای دوردست…"
 
 #: src/seahorse-key-manager.ui:12
 msgid "_Sync and publish keys…"
-msgstr "همگام‌ئازی و انتشار کلیدها…"
+msgstr "همگام سازی و انتشار کلیدها…"
 
 #: src/seahorse-key-manager.ui:19
 msgid "_Preferences"
@@ -2102,11 +2091,15 @@ msgstr "پالایش"
 msgid "This collection seems to be empty"
 msgstr "به نظر این مجموعه خالی است"
 
-#: src/seahorse-key-manager.ui:525
+#: src/seahorse-key-manager.ui:521
+msgid "Add new items"
+msgstr "افزودن موردهای جدید"
+
+#: src/seahorse-key-manager.ui:536
 msgid "Keyring is locked"
 msgstr "دسته‌کلید قفل‌شده است"
 
-#: src/seahorse-key-manager.ui:530
+#: src/seahorse-key-manager.ui:541
 msgid "Unlock"
 msgstr "قفل گشایی"
 
@@ -2128,20 +2121,20 @@ msgid "Configure Key for Secure Shell…"
 msgstr "پیکربندی کلید برای پوستهٔ امن…"
 
 #. Lock and unlock items
-#: src/sidebar.vala:380
+#: src/sidebar.vala:377
 msgid "_Lock"
 msgstr "_قفل"
 
-#: src/sidebar.vala:385
+#: src/sidebar.vala:382
 msgid "_Unlock"
 msgstr "قفل‌_گشایی"
 
 #. Properties item
-#: src/sidebar.vala:402
+#: src/sidebar.vala:399
 msgid "_Properties"
 msgstr "_ترجیحات"
 
-#: src/sidebar.vala:432
+#: src/sidebar.vala:429
 msgid "Couldn’t lock"
 msgstr "نتوانست قفل کند"
 
@@ -2180,17 +2173,17 @@ msgstr "کلید SSH"
 msgid "No public key file is available for this key."
 msgstr "هیچ کلید عمومی‌ای برای این کلید موجود نیست."
 
-#: ssh/generate.vala:94
+#: ssh/generate.vala:85
+msgid "Creating Secure Shell Key"
+msgstr "ایجاد کلید پوستهٔ امن"
+
+#: ssh/generate.vala:93
 msgid "Couldn’t load newly generated Secure Shell key"
 msgstr "نتوانست کلید پوستهٔ امن تازه ایجادشده را بار کند"
 
-#: ssh/generate.vala:98
+#: ssh/generate.vala:96
 msgid "Couldn’t generate Secure Shell key"
 msgstr "نتوانست کلید پوستهٔ امن ایجاد کند"
-
-#: ssh/generate.vala:101
-msgid "Creating Secure Shell Key"
-msgstr "ایجاد کلید پوستهٔ امن"
 
 #: ssh/key-length-chooser.vala:92
 msgid "1024 bits"
@@ -2242,26 +2235,26 @@ msgstr "(کلید پوستهٔ امن ناخوانا)"
 msgid "Secure Shell Key"
 msgstr "کلید پوستهٔ امن"
 
-#: ssh/operation.vala:219
+#: ssh/operation.vala:111
 msgid "Remote Host Password"
 msgstr "گذرواژهٔ میزبان دوردست"
 
-#: ssh/operation.vala:262
+#: ssh/operation.vala:154
 msgid "Enter Key Passphrase"
 msgstr "ورود عبارت عبور کلید"
 
-#: ssh/operation.vala:288
+#: ssh/operation.vala:180
 msgid "Passphrase for New Secure Shell Key"
 msgstr "عبارت عبور برای کلید پوستهٔ امن جدید"
 
 #. No filename specified, make one up
 #. Add the comment to the output
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 #, c-format
 msgid "Importing key: %s"
 msgstr "در حال درون‌ریزی کلید: %s"
 
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 msgid "Importing key. Enter passphrase"
 msgstr "در حال درون‌ریزی کلید. عبارت عبور را وارد کنید"
 
@@ -2292,49 +2285,45 @@ msgstr "عبارت عبور جدید را برای %s وارد کنید"
 msgid "Enter the new passphrase again: %s"
 msgstr "دوباره عبارت عبور جدید را برای %s وارد کنید"
 
-#: ssh/seahorse-ssh-generate.ui:8
+#: ssh/seahorse-ssh-generate.ui:7
 msgid "New Secure Shell Key"
 msgstr "کلید پوستهٔ امن جدید"
 
-#: ssh/seahorse-ssh-generate.ui:55
+#: ssh/seahorse-ssh-generate.ui:38
 msgid "A Secure Shell (SSH) key lets you connect securely to other computers."
 msgstr "یک کلید پوستهٔ امن (SSH) می‌گذارد به صورت امن به دیگر رایانه‌ها وصل شوید."
 
-#: ssh/seahorse-ssh-generate.ui:78
+#: ssh/seahorse-ssh-generate.ui:61
 msgid "_Description"
 msgstr "_توضیح"
 
-#: ssh/seahorse-ssh-generate.ui:111
+#: ssh/seahorse-ssh-generate.ui:94
 msgid "Your email address, or a reminder of what this key is for."
 msgstr "نشانی رایانامه‌تان، یا یادآوری برای چیستی کلید."
 
-#: ssh/seahorse-ssh-generate.ui:148
+#: ssh/seahorse-ssh-generate.ui:131
 msgid "DSA"
 msgstr "DSA"
 
-#: ssh/seahorse-ssh-generate.ui:149
+#: ssh/seahorse-ssh-generate.ui:132
 msgid "ECDSA"
 msgstr "ECDSA"
 
-#: ssh/seahorse-ssh-generate.ui:150
+#: ssh/seahorse-ssh-generate.ui:133
 msgid "ED25519"
 msgstr "ED25519"
 
-#: ssh/seahorse-ssh-generate.ui:195
+#: ssh/seahorse-ssh-generate.ui:178
 msgid ""
 "If there is a computer you want to use this key with, you can set up that "
 "computer to recognize your new key."
 msgstr ""
-"اگر رایانه‌ای هست که می‌خواهید این کلید را با آن استفاده کنید،‌می‌ةوانید آن رایانه "
+"اگر رایانه‌ای هست که می‌خواهید این کلید را با آن استفاده کنید، می‌توانید آن رایانه "
 "را برای شناختن کلید جدیدتان برپا کنید."
 
-#: ssh/seahorse-ssh-generate.ui:221
-msgid "_Just Create Key"
-msgstr "_فقط ایجاد کلید"
-
-#: ssh/seahorse-ssh-generate.ui:235
-msgid "_Create and Set Up"
-msgstr "_ایجاد و برپاسازی"
+#: ssh/seahorse-ssh-generate.ui:201
+msgid "_Generate"
+msgstr "_ایجاد"
 
 #: ssh/seahorse-ssh-key-properties.ui:11
 msgid "SSH Key Properties"
@@ -2439,6 +2428,23 @@ msgstr "نتوانست کلیدهای پوستهٔ امن را روی رایان
 #: ssh/upload.vala:71
 msgid "Configuring Secure Shell Keys…"
 msgstr "در حال پیکربندی کلیدهای پوستهٔ امن…"
+
+#, c-format
+#~ msgid "Search was not specific enough. Server “%s” found too many keys."
+#~ msgstr "جست‌وجو به قدر کافی خاص نبود. کارساز %s بیش از حد کلید یافت."
+
+#, c-format
+#~ msgid "Couldn’t communicate with server “%s”: %s"
+#~ msgstr "نمی‌توان با کارساز %s در ارتباط بود: %s"
+
+#~ msgid "_Just Create Key"
+#~ msgstr "_فقط ایجاد کلید"
+
+#~ msgid "_Create and Set Up"
+#~ msgstr "_ایجاد و برپاسازی"
+
+#~ msgid "Seahorse"
+#~ msgstr "اسب‌دریایی"
 
 #~ msgid "[Unknown]"
 #~ msgstr "[ناشناخته]"

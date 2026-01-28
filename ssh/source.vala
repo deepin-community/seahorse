@@ -229,10 +229,10 @@ public class Seahorse.Ssh.Source : GLib.Object, Gcr.Collection, Seahorse.Place {
                 && FileUtils.test(pubfile, FileTest.EXISTS)
                 && check_file_for_ssh(privfile)) {
             try {
-                yield Key.parse_file(pubfile, (keydata) => {
+                var result = yield Key.parse_file(pubfile);
+                foreach (unowned var keydata in result.public_keys) {
                     key = Source.add_key_from_parsed_data(this, keydata, pubfile, false, false, privfile);
-                    return true;
-                });
+                }
             } catch (GLib.Error e) {
                 throw new Error.GENERAL("Couldn't read SSH file: %s (%s)".printf(pubfile, e.message));
             }
@@ -278,19 +278,23 @@ public class Seahorse.Ssh.Source : GLib.Object, Gcr.Collection, Seahorse.Place {
             load_key_for_private_file.begin(privfile);
         }
 
-        // Now load the authorized keys
+        // Now load the authorized keys (if it exists)
         string pubfile = authorized_keys_path();
-        Key.parse_file.begin(pubfile, (keydata) => {
-            Source.add_key_from_parsed_data(this, keydata, pubfile, true, true, null);
-            return true;
-        });
+        if (FileUtils.test(pubfile, FileTest.IS_REGULAR)) {
+            var result = yield Key.parse_file(pubfile);
+            foreach (unowned var keydata in result.public_keys) {
+                Source.add_key_from_parsed_data(this, keydata, pubfile, true, true, null);
+            }
+        }
 
         // Load the "other keys" (public keys without authorization)
         pubfile = other_keys_path();
-        Key.parse_file.begin(pubfile, (keydata) => {
-            Source.add_key_from_parsed_data(this, keydata, pubfile, true, false, null);
-            return true;
-        });
+        if (FileUtils.test(pubfile, FileTest.IS_REGULAR)) {
+            var result = yield Key.parse_file(pubfile);
+            foreach (unowned var keydata in result.public_keys) {
+                Source.add_key_from_parsed_data(this, keydata, pubfile, true, false, null);
+            }
+        }
 
         return true;
     }
@@ -300,8 +304,7 @@ public class Seahorse.Ssh.Source : GLib.Object, Gcr.Collection, Seahorse.Place {
                                                 string pubfile,
                                                 bool partial,
                                                 bool authorized,
-                                                string? privfile = null,
-                                                GLib.GenericArray<string>? checks = null) {
+                                                string? privfile = null) {
         return_val_if_fail (keydata != null && keydata.is_valid(), null);
 
         keydata.pubfile = pubfile;
@@ -309,10 +312,6 @@ public class Seahorse.Ssh.Source : GLib.Object, Gcr.Collection, Seahorse.Place {
         keydata.authorized = authorized;
         if (privfile != null)
             keydata.privfile = privfile;
-
-        // Mark src key as seen
-        if (checks != null)
-            checks.remove(keydata.fingerprint);
 
         // Does src key exist in the context?
         Key? prev = src.find_key_by_fingerprint(keydata.fingerprint);
@@ -331,28 +330,22 @@ public class Seahorse.Ssh.Source : GLib.Object, Gcr.Collection, Seahorse.Place {
         return key;
     }
 
-
     /**
      * Parse an inputstream into a list of keys and import those keys.
      */
-    public async List<Key>? import_async(InputStream input, Gtk.Window transient_for,
+    public async List<Key>? import_async(InputStream input,
+                                         Gtk.Window? transient_for,
                                          Cancellable? cancellable = null) throws GLib.Error {
-        uint8[] buffer = new uint8[4096];
-        size_t bytes_read;
-        input.read_all(buffer, out bytes_read, cancellable);
+        var result = yield Key.parse(input, cancellable);
 
         string fullpath = other_keys_path();
-        Source src = this;
-
-        Key.parse.begin((string) buffer,
-                        (keydata) => {
-                            import_public_async.begin(keydata, fullpath, cancellable);
-                            return true;
-                        },
-                        (secdata) => {
-                            new PrivateImportOperation().import_private_async.begin(src, secdata, null, cancellable);
-                            return true;
-                        });
+        foreach (unowned var keydata in result.public_keys) {
+            yield import_public_async(keydata, fullpath, cancellable);
+        }
+        foreach (unowned var secdata in result.secret_keys) {
+            var op = new PrivateImportOperation();
+            yield op.import_private_async(this, secdata, null, cancellable);
+        }
 
         // TODO: The list of keys imported?
         return null;

@@ -3,15 +3,15 @@
 # This file is distributed under the same license as the seahorse package.
 #
 # Andraž Tori <andraz.tori1@guest.arnes.si>, 2000.
-# Matej Urbančič <mateju@src.gnome.org>, 2007–2021.
+# Matej Urbančič <mateju@src.gnome.org>, 2007–2022.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: seahorse\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues\n"
-"POT-Creation-Date: 2021-08-31 11:54+0000\n"
-"PO-Revision-Date: 2021-08-31 14:30+0200\n"
-"Last-Translator: Matej Urbančič <mateju@src.gnome.org>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues/\n"
+"POT-Creation-Date: 2024-03-31 17:24+0000\n"
+"PO-Revision-Date: 2024-04-01 13:05+0200\n"
+"Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "X-Poedit-SourceCharset: utf-8\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 2.2.1\n"
 
 #: common/add-keyserver-dialog.vala:32
 msgid "Add Key Server"
@@ -69,13 +69,13 @@ msgstr "Izbor datuma iz koledarja"
 #: pgp/seahorse-gpgme-revoke-dialog.ui:74 pgp/seahorse-keyserver-sync.ui:79
 #: pgp/seahorse-revoke.ui:73 pkcs11/pkcs11-request.vala:55
 #: pkcs11/pkcs11-request.vala:106 src/import-dialog.vala:34
-#: src/key-manager.vala:270
+#: src/key-manager.vala:270 ssh/seahorse-ssh-generate.ui:193
 msgid "_Cancel"
 msgstr "_Prekliči"
 
 #. Delete item
 #: common/delete-dialog.vala:91 pgp/seahorse-gpgme-photos.c:319
-#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:393
+#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:390
 msgid "_Delete"
 msgstr "_Izbriši"
 
@@ -109,7 +109,7 @@ msgstr "Gesla"
 msgid "Keys"
 msgstr "Ključi"
 
-#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:207
+#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:205
 msgid "Certificates"
 msgstr "Potrdila"
 
@@ -278,12 +278,12 @@ msgstr "Izbere naslednjo zbirko ključev"
 #: data/gtk/help-overlay.ui:83
 msgctxt "shortcut window"
 msgid "Show sidebar (on small screens)"
-msgstr "Pokaži stransko okno (na manjših zaslonih)"
+msgstr "Pokaže stransko okno (na manjših zaslonih)"
 
 #: data/gtk/help-overlay.ui:90
 msgctxt "shortcut window"
 msgid "Show keyring contents (on small screens)"
-msgstr "Pokaži vsebino zbirke ključev (na manjših zaslonih)"
+msgstr "Pokaže vsebino zbirke ključev (na manjših zaslonih)"
 
 #: data/org.gnome.seahorse.gschema.xml:5
 msgid "Auto retrieve keys"
@@ -425,8 +425,10 @@ msgid "Height (in pixels) of the window."
 msgstr "Višina okna v točkah."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:6
-msgid "Seahorse"
-msgstr "Seahorse"
+#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:174
+#: src/seahorse-key-manager.ui:291
+msgid "Passwords and Keys"
+msgstr "Gesla in ključi"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:7
 #: data/org.gnome.seahorse.Application.desktop.in.in:4
@@ -434,39 +436,38 @@ msgid "Manage your passwords and encryption keys"
 msgstr "Upravljanje z gesli in šifrirnimi ključi"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:9
-msgid "Seahorse is a GNOME application for managing encryption keys."
-msgstr "Seahorse je program za upravljanje s šifrirnimi ključi."
+msgid "Passwords and Keys is a GNOME application for managing encryption keys."
+msgstr "Gesla in Ključi je program GNOME za upravljanje s šifrirnimi ključi."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:12
 msgid ""
-"With seahorse you can create and manage PGP keys, create and manage SSH "
-"keys, publish and retrieve keys from key servers, cache your passphrase so "
-"you don’t have to keep typing it and backup your keys and keyring."
+"With Passwords and Keys you can create and manage PGP keys, create and "
+"manage SSH keys, publish and retrieve keys from key servers, cache your "
+"passphrase so you don’t have to keep typing it and backup your keys and "
+"keyring."
 msgstr ""
 "S programom je mogoče ustvarjati in urejati ključe PGP in SSH, jih "
 "objavljati in pridobivati iz stražnikov ključev. Podpira tudi predpomnjenje "
-"šifrirnih fraz, kar olajša delo znotraj zagnane seje. Omogoča ustvarjanje "
-"varnostnih kopij ključev in celotnih zbirk ključev."
+"šifrirnih fraz, kar olajša vnos ob zahtevi. Omogoča ustvarjanje varnostnih "
+"kopij ključev in celotnih zbirk ključev."
 
-#: data/org.gnome.seahorse.Application.appdata.xml.in:173
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.seahorse.Application.appdata.xml.in:242
 msgid "The GNOME Project"
 msgstr "Projekt GNOME"
 
-#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:171
-#: src/seahorse-key-manager.ui:291
-msgid "Passwords and Keys"
-msgstr "Gesla in ključi"
-
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.seahorse.Application.desktop.in.in:6
-msgid "keyring;encryption;security;sign;ssh;"
-msgstr "zbirka ključev;šifriranje;varnost;podpisovanje;ssh;gesla;"
+msgid "keyring;encryption;security;sign;ssh;gpg;pgp;seahorse;"
+msgstr ""
+"zbirka ključev;šifriranje;varnost;podpisovanje;ssh;gesla;gpg;pgp;enkripcija;"
+"zbirka;ključev;ključi;ključ;"
 
 #: gkr/gkr-backend.vala:43
 msgid "Stored personal passwords, credentials and secrets"
 msgstr "Shranjena osebna gesla, poverilnice in skrivne kode"
 
-#: gkr/gkr-item-add.vala:113 src/sidebar.vala:451
+#: gkr/gkr-item-add.vala:113 src/sidebar.vala:448
 msgid "Couldn’t unlock"
 msgstr "Ni mogoče odkleniti zbirke"
 
@@ -829,7 +830,7 @@ msgstr "Ustvari nov ID uporabnika"
 msgid "Decryption failed. You probably do not have the decryption key."
 msgstr "Odšifriranje ni uspelo. Najverjetneje manjka odšifrirni ključ."
 
-#: pgp/seahorse-gpgme.c:73 pgp/seahorse-hkp-source.c:477
+#: pgp/seahorse-gpgme.c:73
 msgid "The operation was cancelled"
 msgstr "Opravilo je bilo preklicano."
 
@@ -875,7 +876,7 @@ msgid "PGP keys"
 msgstr "Ključi PGP"
 
 #: pgp/seahorse-gpgme-generate-dialog.c:81 pkcs11/pkcs11-generate.vala:60
-#: ssh/seahorse-ssh-generate.ui:147
+#: ssh/seahorse-ssh-generate.ui:130
 msgid "RSA"
 msgstr "RSA"
 
@@ -935,11 +936,11 @@ msgstr "_Napredne možnosti ključa"
 msgid "_Comment"
 msgstr "_Opomba"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:127
+#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:110
 msgid "Encryption _Type"
 msgstr "Vrsta _šifriranja"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:164
+#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:147
 msgid "Key _Strength (bits)"
 msgstr "_Moč ključa (v bitih):"
 
@@ -1288,17 +1289,6 @@ msgstr "Neznano"
 #: pgp/seahorse-gpgme-subkey.c:86
 msgid "ElGamal"
 msgstr "ElGamal"
-
-#: pgp/seahorse-hkp-source.c:499
-#, c-format
-msgid "Search was not specific enough. Server “%s” found too many keys."
-msgstr ""
-"Iskanje ni bilo dovolj podrobno. Strežnik »%s« je našel preveč ključev."
-
-#: pgp/seahorse-hkp-source.c:503
-#, c-format
-msgid "Couldn’t communicate with server “%s”: %s"
-msgstr "Ni se mogoče povezati s strežnikom »%s«: %s"
 
 #: pgp/seahorse-keyserver-results.c:62
 #, c-format
@@ -1881,7 +1871,7 @@ msgstr "Neimenovano"
 msgid "Failed to export certificate"
 msgstr "Izvoz potrdila je spodletel"
 
-#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:467
+#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:464
 msgid "Couldn’t delete"
 msgstr "Ni mogoče izbrisati"
 
@@ -1918,7 +1908,7 @@ msgctxt "Label"
 msgid "Unknown"
 msgstr "Neznano"
 
-#: pkcs11/seahorse-pkcs11-backend.c:213
+#: pkcs11/seahorse-pkcs11-backend.c:211
 msgid "X.509 certificates and related keys"
 msgstr "Potrdila X.509 in pripadajoči ključi"
 
@@ -1982,11 +1972,11 @@ msgstr "Podpora:"
 msgid "Version of this application"
 msgstr "Različica programa"
 
-#: src/application.vala:173
+#: src/application.vala:176
 msgid "translator-credits"
 msgstr "Matej Urbančič <mateju@src.gnome.org>"
 
-#: src/application.vala:176
+#: src/application.vala:179
 msgid "Seahorse Project Homepage"
 msgstr "Spletna stran projekta Seahorse"
 
@@ -1998,12 +1988,12 @@ msgstr "Podatki za uvoz"
 msgid "_Import"
 msgstr "_Uvozi"
 
-#: src/import-dialog.vala:74
+#: src/import-dialog.vala:77
 msgid "Import failed"
 msgstr "Uvoz je spodletel"
 
 #. The prompt
-#: src/key-manager.vala:268 ssh/operation.vala:324
+#: src/key-manager.vala:268 ssh/operation.vala:216
 msgid "Import Key"
 msgstr "Uvozi ključ"
 
@@ -2136,11 +2126,15 @@ msgstr "Filter"
 msgid "This collection seems to be empty"
 msgstr "Kaže, da je zbirka prazna"
 
-#: src/seahorse-key-manager.ui:525
+#: src/seahorse-key-manager.ui:521
+msgid "Add new items"
+msgstr "Dodaj nove predmete"
+
+#: src/seahorse-key-manager.ui:536
 msgid "Keyring is locked"
 msgstr "Zbirka ključev je zaklenjena"
 
-#: src/seahorse-key-manager.ui:530
+#: src/seahorse-key-manager.ui:541
 msgid "Unlock"
 msgstr "Odkleni"
 
@@ -2162,20 +2156,20 @@ msgid "Configure Key for Secure Shell…"
 msgstr "Nastavitev ključa za novo varno lupino …"
 
 #. Lock and unlock items
-#: src/sidebar.vala:380
+#: src/sidebar.vala:377
 msgid "_Lock"
 msgstr "_Zakleni"
 
-#: src/sidebar.vala:385
+#: src/sidebar.vala:382
 msgid "_Unlock"
 msgstr "_Odkleni"
 
 #. Properties item
-#: src/sidebar.vala:402
+#: src/sidebar.vala:399
 msgid "_Properties"
 msgstr "_Lastnosti"
 
-#: src/sidebar.vala:432
+#: src/sidebar.vala:429
 msgid "Couldn’t lock"
 msgstr "Ni mogoče zakleniti zbirke"
 
@@ -2217,17 +2211,17 @@ msgstr "Ključ SSH"
 msgid "No public key file is available for this key."
 msgstr "Za ta ključ ni na voljo nobenega javnega ključa."
 
-#: ssh/generate.vala:94
+#: ssh/generate.vala:85
+msgid "Creating Secure Shell Key"
+msgstr "Ustvarjanje ključa varne lupine"
+
+#: ssh/generate.vala:93
 msgid "Couldn’t load newly generated Secure Shell key"
 msgstr "Ni mogoče naložiti na novo ustvarjenega ključa varne lupine"
 
-#: ssh/generate.vala:98
+#: ssh/generate.vala:96
 msgid "Couldn’t generate Secure Shell key"
 msgstr "Ni mogoče ustvariti ključa varne lupine"
-
-#: ssh/generate.vala:101
-msgid "Creating Secure Shell Key"
-msgstr "Ustvarjanje ključa varne lupine"
 
 #: ssh/key-length-chooser.vala:92
 msgid "1024 bits"
@@ -2279,26 +2273,26 @@ msgstr "(Neprepoznaven ključ varne lupine)"
 msgid "Secure Shell Key"
 msgstr "Ključ varne lupine"
 
-#: ssh/operation.vala:219
+#: ssh/operation.vala:111
 msgid "Remote Host Password"
 msgstr "Geslo oddaljenega gostitelja"
 
-#: ssh/operation.vala:262
+#: ssh/operation.vala:154
 msgid "Enter Key Passphrase"
 msgstr "Vnesite šifrirno geslo ključa"
 
-#: ssh/operation.vala:288
+#: ssh/operation.vala:180
 msgid "Passphrase for New Secure Shell Key"
 msgstr "Šifrirno geslo za ključ nove varne lupine"
 
 #. No filename specified, make one up
 #. Add the comment to the output
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 #, c-format
 msgid "Importing key: %s"
 msgstr "Uvažanje ključa: %s"
 
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 msgid "Importing key. Enter passphrase"
 msgstr "Uvažanje ključa. Vnesite šifrirno geslo"
 
@@ -2329,36 +2323,36 @@ msgstr "Vnesite novo šifrirno geslo za: %s"
 msgid "Enter the new passphrase again: %s"
 msgstr "Ponovno vnesite novo šifrirno geslo: %s"
 
-#: ssh/seahorse-ssh-generate.ui:8
+#: ssh/seahorse-ssh-generate.ui:7
 msgid "New Secure Shell Key"
 msgstr "Nov ključ varne lupine"
 
-#: ssh/seahorse-ssh-generate.ui:55
+#: ssh/seahorse-ssh-generate.ui:38
 msgid "A Secure Shell (SSH) key lets you connect securely to other computers."
 msgstr ""
 "Ključ za varno lupino (SSH) omogoča varno povezovanje z drugimi računalniki."
 
-#: ssh/seahorse-ssh-generate.ui:78
+#: ssh/seahorse-ssh-generate.ui:61
 msgid "_Description"
 msgstr "_Opis"
 
-#: ssh/seahorse-ssh-generate.ui:111
+#: ssh/seahorse-ssh-generate.ui:94
 msgid "Your email address, or a reminder of what this key is for."
 msgstr "Elektronski naslov ali pa opomnik namena izbranega ključa."
 
-#: ssh/seahorse-ssh-generate.ui:148
+#: ssh/seahorse-ssh-generate.ui:131
 msgid "DSA"
 msgstr "DSA"
 
-#: ssh/seahorse-ssh-generate.ui:149
+#: ssh/seahorse-ssh-generate.ui:132
 msgid "ECDSA"
 msgstr "ECDSA"
 
-#: ssh/seahorse-ssh-generate.ui:150
+#: ssh/seahorse-ssh-generate.ui:133
 msgid "ED25519"
 msgstr "ED25519"
 
-#: ssh/seahorse-ssh-generate.ui:195
+#: ssh/seahorse-ssh-generate.ui:178
 msgid ""
 "If there is a computer you want to use this key with, you can set up that "
 "computer to recognize your new key."
@@ -2366,13 +2360,9 @@ msgstr ""
 "V kolikor računalnik, s katerim naj se uporabi ta ključ, že obstaja, je "
 "mogoče nastaviti računalnik, da ključ prepozna."
 
-#: ssh/seahorse-ssh-generate.ui:221
-msgid "_Just Create Key"
-msgstr "_Ustvari ključ"
-
-#: ssh/seahorse-ssh-generate.ui:235
-msgid "_Create and Set Up"
-msgstr "_Ustvarjanje in nastavitve"
+#: ssh/seahorse-ssh-generate.ui:201
+msgid "_Generate"
+msgstr "_Ustvari"
 
 #: ssh/seahorse-ssh-key-properties.ui:11
 msgid "SSH Key Properties"
@@ -2478,680 +2468,3 @@ msgstr "Ni mogoče nastaviti ključa varne lupine na oddaljenem računalniku."
 #: ssh/upload.vala:71
 msgid "Configuring Secure Shell Keys…"
 msgstr "Poteka nastavljanje ključev varne lupine …"
-
-#~ msgid "[Unknown]"
-#~ msgstr "[neznano]"
-
-#~ msgid "Name/Email"
-#~ msgstr "Ime/Elektronski naslov"
-
-#, c-format
-#~ msgid ""
-#~ "If you believe that the person that owns this key is “%s”, <i>sign</i> "
-#~ "this key:"
-#~ msgstr ""
-#~ "Če ste prepričani, da je lastnik ključa »%s«, <i>podpišite</i> ključ:"
-
-#~ msgid "This key has been revoked"
-#~ msgstr "Ključ je bil preklican"
-
-#~ msgid "This key has expired"
-#~ msgstr "Ključ je pretekel"
-
-#~ msgid "Key Names and Signatures"
-#~ msgstr "Imena ključev in podpisi"
-
-#~ msgid "_Add Name"
-#~ msgstr "_Dodaj ime"
-
-#~ msgid "Names and Signatures"
-#~ msgstr "Imena in podpisi"
-
-#~ msgid "Key ID:"
-#~ msgstr "ID ključa:"
-
-#~ msgid "Type:"
-#~ msgstr "Vrsta:"
-
-#~ msgid "Strength:"
-#~ msgstr "Jakost:"
-
-#~ msgid "Technical Details"
-#~ msgstr "Tehnične podrobnosti"
-
-#~ msgid "Created:"
-#~ msgstr "Ustvarjeno:"
-
-#~ msgid "Expires:"
-#~ msgstr "Preteče dne:"
-
-#~ msgid "Dates"
-#~ msgstr "Datumi"
-
-#~ msgid "_Export to file"
-#~ msgstr "_Izvozi v datoteko"
-
-#~ msgid "Actions"
-#~ msgstr "Dejanja"
-
-#~ msgid "_Other Names:"
-#~ msgstr "_Ostala imena:"
-
-#~ msgid "Your trust is manually specified on the <i>Details</i> tab."
-#~ msgstr "Zaupanje je posamično določena med <i>Podrobnostmi</i>."
-
-#~ msgid "_Sign this Key"
-#~ msgstr "_Podpis ključa"
-
-#~ msgid "_People who have signed this key:"
-#~ msgstr "_Podpisniki tega ključa:"
-
-#~ msgid "Technical Details:"
-#~ msgstr "Tehnične podrobnosti:"
-
-#~ msgid "Fingerprint:"
-#~ msgstr "Prstni odtis:"
-
-#~ msgid "Dates:"
-#~ msgstr "Datumi:"
-
-#~ msgid "Indicate trust:"
-#~ msgstr "Določi zaupanje:"
-
-#~ msgid "You _trust the owner:"
-#~ msgstr "_Zaupate lastniku:"
-
-#~ msgid "ID"
-#~ msgstr "ID"
-
-#~ msgid "Status"
-#~ msgstr "Stanje"
-
-#~ msgid "Strength"
-#~ msgstr "Jakost"
-
-#~ msgid "Revoked"
-#~ msgstr "Preklicano"
-
-#~ msgid "Expired"
-#~ msgstr "Pretečeno"
-
-#~ msgid "Disabled"
-#~ msgstr "Onemogočeno"
-
-#~ msgid "Good"
-#~ msgstr "Dobro"
-
-#~ msgid "Expire"
-#~ msgstr "Pretečen"
-
-#~ msgid "Display flags"
-#~ msgstr "Pokaži zastavice"
-
-#~ msgid "Displayed date and/or time properties"
-#~ msgstr "Prikazane lastnosti datuma in časa"
-
-#~ msgid "Lazy mode"
-#~ msgstr "Leni način"
-
-#~ msgid "Lazy mode doesn’t normalize entered date and time values"
-#~ msgstr "Leni način ne normalizira vnesenih vrednosti datuma in časa"
-
-#~ msgid "Year"
-#~ msgstr "Leto"
-
-#~ msgid "Displayed year"
-#~ msgstr "Prikazano leto"
-
-#~ msgid "Month"
-#~ msgstr "Mesec"
-
-#~ msgid "Displayed month"
-#~ msgstr "Prikazan mesec"
-
-#~ msgid "Day"
-#~ msgstr "Dan"
-
-#~ msgid "Displayed day of month"
-#~ msgstr "Prikazan dan v mesecu"
-
-#~ msgid "Hour"
-#~ msgstr "Ura"
-
-#~ msgid "Displayed hour"
-#~ msgstr "Prikazana ura"
-
-#~ msgid "Minute"
-#~ msgstr "Minuta"
-
-#~ msgid "Displayed minute"
-#~ msgstr "Prikazana minuta"
-
-#~ msgid "Second"
-#~ msgstr "Sekunda"
-
-#~ msgid "Displayed second"
-#~ msgstr "Prikazana sekunda"
-
-#~ msgid "Lower limit year"
-#~ msgstr "Spodnja meja leta"
-
-#~ msgid "Year part of the lower date limit"
-#~ msgstr "Leto kot spodnja omejitev"
-
-#~ msgid "Upper limit year"
-#~ msgstr "Zgornja meja leta"
-
-#~ msgid "Year part of the upper date limit"
-#~ msgstr "Leto kot zgornja omejitev"
-
-#~ msgid "Lower limit month"
-#~ msgstr "Spodnja meja meseca"
-
-#~ msgid "Month part of the lower date limit"
-#~ msgstr "Mesec kot spodnja omejitev"
-
-#~ msgid "Upper limit month"
-#~ msgstr "Zgornja meja meseca"
-
-#~ msgid "Month part of the upper date limit"
-#~ msgstr "Mesec kot zgornja omejitev"
-
-#~ msgid "Lower limit day"
-#~ msgstr "Spodnja meja dneva"
-
-#~ msgid "Day of month part of the lower date limit"
-#~ msgstr "Dan meseca kot spodnja omejitev"
-
-#~ msgid "Upper limit day"
-#~ msgstr "Zgornja meja dneva"
-
-#~ msgid "Day of month part of the upper date limit"
-#~ msgstr "Dan meseca kot zgornja omejitev"
-
-#~ msgid "Lower limit hour"
-#~ msgstr "Spodnja meja ure"
-
-#~ msgid "Hour part of the lower time limit"
-#~ msgstr "Ura kot spodnja omejitev časa"
-
-#~ msgid "Upper limit hour"
-#~ msgstr "Zgornja meja ure"
-
-#~ msgid "Hour part of the upper time limit"
-#~ msgstr "Ura kot zgornja omejitev časa"
-
-#~ msgid "Lower limit minute"
-#~ msgstr "Spodnja meja minute"
-
-#~ msgid "Minute part of the lower time limit"
-#~ msgstr "Minuta kot spodnja omejitev"
-
-#~ msgid "Upper limit minute"
-#~ msgstr "Zgornja meja minute"
-
-#~ msgid "Minute part of the upper time limit"
-#~ msgstr "Minuta kot zgornja omejitev"
-
-#~ msgid "Lower limit second"
-#~ msgstr "Spodnja meja sekunde"
-
-#~ msgid "Second part of the lower time limit"
-#~ msgstr "Sekunda kot spodnja omejitev"
-
-#~ msgid "Upper limit second"
-#~ msgstr "Zgornja meja sekunde"
-
-#~ msgid "Second part of the upper time limit"
-#~ msgstr "Sekunda kot zgornja omejitev"
-
-#~ msgid "calendar:week_start:0"
-#~ msgstr "calendar:week_start:1"
-
-#~ msgid "Date"
-#~ msgstr "Datum"
-
-#~ msgid "Select Date"
-#~ msgstr "Izbor datuma"
-
-#~ msgid "Time"
-#~ msgstr "Čas"
-
-#~ msgid "Enter the time directly"
-#~ msgstr "Neposreden vnos časa"
-
-#~ msgid "Select Time"
-#~ msgstr "Izbor časa"
-
-#~ msgid "Select the time from a list"
-#~ msgstr "Izbor časa iz seznama"
-
-#~ msgid "24hr: no"
-#~ msgstr "24hr: da"
-
-#~ msgid "AM"
-#~ msgstr "dop"
-
-#~ msgid "PM"
-#~ msgstr "pop"
-
-#, c-format
-#~ msgid "%02d:%02d:%02d %s"
-#~ msgstr "%02d:%02d:%02d %s"
-
-#, c-format
-#~ msgid "%02d:%02d %s"
-#~ msgstr "%02d:%02d %s"
-
-#, c-format
-#~ msgid "%02d:%02d:%02d"
-#~ msgstr "%02d:%02d:%02d"
-
-#, c-format
-#~ msgid "%02d:%02d"
-#~ msgstr "%02d:%02d"
-
-#, c-format
-#~ msgid "%04d-%02d-%02d"
-#~ msgstr "%04d-%02d-%02d"
-
-#, c-format
-#~ msgid "%u:%u:%u"
-#~ msgstr "%u:%u:%u"
-
-#, c-format
-#~ msgid "Could not display help: %s"
-#~ msgstr "Pomoči ni mogoče prikazati: %s"
-
-#, c-format
-#~ msgid ""
-#~ "You are about to add %s as a revoker for %s. This operation cannot be "
-#~ "undone! Are you sure you want to continue?"
-#~ msgstr ""
-#~ "Dodali boste %s kot preklicnika %s. Postopka ni mogoče povrniti. Ali "
-#~ "zares želite nadaljevati?"
-
-#~ msgid "Couldn’t add revoker"
-#~ msgstr "Ni mogoče dodati preklicnika"
-
-#~ msgid "Key Servers:"
-#~ msgstr "Strežniki ključev:"
-
-#~ msgid "Shared Keys Near Me:"
-#~ msgstr "Dostopni ključi:"
-
-#~ msgid ""
-#~ "You have no personal PGP keys that can be used to sign a document or "
-#~ "message."
-#~ msgstr ""
-#~ "Ni določenega osebnega ključa PGP za podpisovanje dokumentov in sporočil."
-
-#~ msgid "Choose Signing Key"
-#~ msgstr "Izbor ključa za podpis"
-
-#~ msgid "_Sign message with key:"
-#~ msgstr "_Podpis sporočila s ključem:"
-
-#~ msgid "Add a new keyserver"
-#~ msgstr "Dodaj nov strežnik ključev"
-
-#~ msgid "Not a valid Key Server address."
-#~ msgstr "Neveljaven naslov strežnika ključev."
-
-#~ msgid ""
-#~ "For help contact your system administrator or the administrator of the "
-#~ "key server."
-#~ msgstr ""
-#~ "Za pomoč se obrnite na skrbnika sistema ali skrbnika strežnika ključev."
-
-#~ msgid "URL"
-#~ msgstr "Naslov URL"
-
-#~ msgid "_Find keys via:"
-#~ msgstr "_Poišči ključe na:"
-
-#~ msgid ""
-#~ "Seahorse is a GNOME application for managing encryption keys. It also "
-#~ "integrates with nautilus, gedit and other places for encryption "
-#~ "operations."
-#~ msgstr ""
-#~ "Seahorse je program, ki omogoča šifriranje ključev v okolju GNOME. "
-#~ "Delovanje je vgrajeno v programe nautilus, gedit in v drugih, ki "
-#~ "zahtevajo podporo šifriranja."
-
-#~ msgid "Keyring is unlocked"
-#~ msgstr "Zbirka ključev je odklenjena"
-
-#~ msgid "Lock"
-#~ msgstr "Zakleni"
-
-#~ msgid "Couldn’t add subkey"
-#~ msgstr "Ni mogoče dodati podključa"
-
-#~ msgid "_Combine all keyrings"
-#~ msgstr "_Združi vse zbirke ključev"
-
-#~ msgid "Encryption _Type:"
-#~ msgstr "_Vrsta šifriranja:"
-
-#~ msgid "OK"
-#~ msgstr "V redu"
-
-#~ msgid "Full _Name:"
-#~ msgstr "Polno _Ime:"
-
-#~ msgid "_Email Address:"
-#~ msgstr "_Elektronski naslov:"
-
-#~ msgid "org.gnome.seahorse.Application"
-#~ msgstr "org.gnome.seahorse.Application"
-
-#~ msgid "_File"
-#~ msgstr "_Datoteka"
-
-#~ msgid "_Edit"
-#~ msgstr "_Uredi"
-
-#~ msgid "Delete selected items"
-#~ msgstr "Izbriši izbrane predmete"
-
-#~ msgid "Show the properties of this item"
-#~ msgstr "Pokaži lastnosti tega predmeta"
-
-#~ msgid "Show the properties of this keyring"
-#~ msgstr "Pokaži lastnosti te zbirke ključev"
-
-#~ msgid "Prefere_nces"
-#~ msgstr "_Lastnosti"
-
-#~ msgid "Change preferences for this program"
-#~ msgstr "Spremeni možnosti programa"
-
-#~ msgid "_View"
-#~ msgstr "_Pogled"
-
-#~ msgid "_About"
-#~ msgstr "_O programu"
-
-#~ msgid "About this program"
-#~ msgstr "O programu"
-
-#~ msgid "_Contents"
-#~ msgstr "_Vsebina"
-
-#~ msgid "Show Seahorse help"
-#~ msgstr "Pokaži pomoč programa"
-
-#~ msgid "seahorse"
-#~ msgstr "seahorse"
-
-#~ msgid "New password keyring"
-#~ msgstr "Nova zbirka ključev gesel"
-
-#~ msgid "New password…"
-#~ msgstr "Novo geslo ..."
-
-#~ msgid "Stored Password"
-#~ msgstr "Shranjeno geslo"
-
-#~ msgid "Applications usually store new passwords in the default keyring."
-#~ msgstr ""
-#~ "Gesla namenjena uporabi različnih programov, so običajno shranjena v "
-#~ "privzeti zbirki ključev."
-
-#~ msgid "Change the unlock password of the password storage keyring"
-#~ msgstr "Spremeni geslo za odklepanje zbirke ključev za gesla"
-
-#~ msgid "_Show Password"
-#~ msgstr "Pokaži _geslo"
-
-#~ msgid "Use:"
-#~ msgstr "Uporabi:"
-
-#~ msgid "PGP Key"
-#~ msgstr "Ključ PGP"
-
-#~ msgid "Importing keys from key servers"
-#~ msgstr "Uvoz ključev s strežnikov"
-
-#~ msgid "_Remote"
-#~ msgstr "_Oddaljeno"
-
-#~ msgid "Close this window"
-#~ msgstr "Zapri to okno"
-
-#~ msgid "_Find Remote Keys…"
-#~ msgstr "_Poišči oddaljene ključe ..."
-
-#~ msgid "Import selected keys to local key ring"
-#~ msgstr "Uvozi izbrane ključe v osebno zbirko ključev"
-
-#~ msgid "Publish and/or synchronize your keys with those online."
-#~ msgstr "Objavljanje in usklajevanje ključev s ključi v omrežju."
-
-#~ msgid "Marginal"
-#~ msgstr "Obrobno"
-
-#~ msgid "Full"
-#~ msgstr "Polno"
-
-#~ msgid "Ultimate"
-#~ msgstr "Popolno"
-
-#~ msgid "Key Properties"
-#~ msgstr "Lastnosti ključa"
-
-#~ msgid "Photo "
-#~ msgstr "Fotografija"
-
-#~ msgctxt "name-of-key"
-#~ msgid "Name:"
-#~ msgstr "Ime:"
-
-#~ msgid "Email:"
-#~ msgstr "Elektronska pošta:"
-
-#~ msgid "Comment:"
-#~ msgstr "Opomba:"
-
-#~ msgid "Decrypt files and email sent to you."
-#~ msgstr "Odšifriranje datotek in elektronske pošte."
-
-#~ msgid "Private PGP Key"
-#~ msgstr "Osebni ključ PGP"
-
-#~ msgid "Encrypt files and email to the key’s owner"
-#~ msgstr "Šifrira datoteke in sporočila za lastnika ključa"
-
-#~ msgid "- System Settings"
-#~ msgstr "- sistemske nastavitve"
-
-#~ msgid "Don't display a window"
-#~ msgstr "Ne pokaži okna"
-
-#~ msgid "_New"
-#~ msgstr "_Novo"
-
-#~ msgid "Close this program"
-#~ msgstr "Izhod iz programa"
-
-#~ msgid "_New…"
-#~ msgstr "_Novo ..."
-
-#~ msgid "_Import…"
-#~ msgstr "_Uvozi ..."
-
-#~ msgid "_Paste"
-#~ msgstr "_Prilepi"
-
-#~ msgid "Import from the clipboard"
-#~ msgstr "Uvozi iz odložišča"
-
-#~ msgid "By _Keyring"
-#~ msgstr "Po _zbirki ključev"
-
-#~ msgid "Only show personal keys, certificates and passwords"
-#~ msgstr "Pokaži le osebne ključe, potrdila in gesla"
-
-#~ msgid "Only show trusted keys, certificates and passwords"
-#~ msgstr "Pokaži le zaupanja vredne ključe, potrdila in gesla"
-
-#~ msgid "Show all keys, certificates and passwords"
-#~ msgstr "Pokaži vse ključe, potrdila in gesla"
-
-#~ msgid "New item"
-#~ msgstr "Nov predmet"
-
-#~ msgid "_Select the type of item to create:"
-#~ msgstr "_Izbor vrste predmeta za ustvarjanje:"
-
-#~ msgid "Continue"
-#~ msgstr "Nadaljuj"
-
-#~ msgid "First time options:"
-#~ msgstr "Možnosti ob prvem zagonu:"
-
-#~ msgid "To get started with encryption you will need keys."
-#~ msgstr "Za šifriranje je treba imeti ustrezne šifrirne ključe."
-
-#~ msgid "Import existing keys from a file:"
-#~ msgstr "Uvozi obstoječe ključe iz datoteke:"
-
-#~ msgid "Generate a new key of your own: "
-#~ msgstr "Ustvari nov lastni ključ :"
-
-#~ msgid ""
-#~ "Send public Secure Shell key to another machine, and enable logins using "
-#~ "that key."
-#~ msgstr ""
-#~ "Pošljite javne ključe varne lupine na drugi računalnik in omogočite "
-#~ "prijavo z uporabo ključev."
-
-#~ msgid "Used to access other computers (eg: via a terminal)"
-#~ msgstr "Uporabno pri dostopu do drugih računalnikov (npr.: prek terminala)"
-
-#~ msgctxt "name-of-ssh-key"
-#~ msgid "Name:"
-#~ msgstr "Ime:"
-
-#~ msgid "Identifier:"
-#~ msgstr "Določilo:"
-
-#~ msgid "The owner of this key is _authorized to connect to this computer"
-#~ msgstr "Lastnik tega ključa je _pooblaščen za povezavo s tem računalnikom"
-
-#~ msgid "This only applies to the <i>%s</i> account."
-#~ msgstr "To je v povezavi le z računom <i>%s</i>."
-
-#~ msgid "Key length:"
-#~ msgstr "Dolžina ključa:"
-
-#~ msgid "The search provider is not loaded yet"
-#~ msgstr "Ponudnik iskalnika še ni naložen"
-
-#~ msgid "E_xport..."
-#~ msgstr "_Izvozi ..."
-
-#~ msgid "Name:"
-#~ msgstr "Ime:"
-
-#~ msgid "Keyring"
-#~ msgstr "Zbirka ključev"
-
-#~ msgid "_Find Remote Keys..."
-#~ msgstr "_Poišči oddaljene ključe ..."
-
-#~ msgid "_New..."
-#~ msgstr "_Novo ..."
-
-#~ msgid "_Import..."
-#~ msgstr "_Uvozi ..."
-
-#~ msgid "The SSH command was terminated unexpectedly."
-#~ msgstr "Ukaz ssh je bil nepričakovano zaključen."
-
-#~ msgid "The SSH command failed."
-#~ msgstr "Ukaz ssh je spodletel."
-
-#~ msgid "Ssh Key"
-#~ msgstr "Ključ SSH"
-
-#~ msgid "Updating password"
-#~ msgstr "Posodabljanje gesla"
-
-#~ msgid "%Y-%m-%d"
-#~ msgstr "%d.%m.%Y"
-
-#~ msgid "_Computer Name:"
-#~ msgstr "Ime _računalnika:"
-
-#~ msgid "<b>Password:</b>"
-#~ msgstr "<b>Geslo:</b>"
-
-#~ msgid "<b>Key Servers:</b>"
-#~ msgstr "<b>Strežniki ključev:</b>"
-
-#~ msgid "Never"
-#~ msgstr "Nikoli"
-
-#~ msgid "<b>Key ID:</b>"
-#~ msgstr "<b>ID ključa:</b>"
-
-#~ msgctxt "name-of-key"
-#~ msgid "<b>Name:</b>"
-#~ msgstr "<b>Ime:</b>"
-
-#~ msgid "<b>Comment:</b>"
-#~ msgstr "<b>Opomba:</b>"
-
-#~ msgid "<b>Use:</b>"
-#~ msgstr "<b>Uporabi:</b>"
-
-#~ msgid "<b>Type:</b>"
-#~ msgstr "<b>Vrsta:</b>"
-
-#~ msgid "<b>Key Names and Signatures</b>"
-#~ msgstr "<b>Imena ključev in podpisi</b>"
-
-#~ msgid "<b>Dates</b>"
-#~ msgstr "<b>Datumi</b>"
-
-#~ msgid "<b>Dates:</b>"
-#~ msgstr "<b>Datumi:</b>"
-
-#~ msgctxt "name-of-ssh-key"
-#~ msgid "<b>Name:</b>"
-#~ msgstr "<b>Ime:</b>"
-
-#~ msgid "<b>Trust</b>"
-#~ msgstr "<b>Zaupanje</b>"
-
-#~ msgid "<b>Strength:</b>"
-#~ msgstr "<b>Moč:</b>"
-
-#~ msgid "Access to the key ring was denied"
-#~ msgstr "Dostop do zbirke ključev je zavrnjen"
-
-#~ msgid "The gnome-keyring daemon is not running"
-#~ msgstr "GNOME ozadnji program zbirke ključev ni zagnan"
-
-#~ msgid "The key ring has already been unlocked"
-#~ msgstr "Zbirka ključev je že odklenjena"
-
-#~ msgid "No such key ring exists"
-#~ msgstr "Taka zbirka ključev ne obstaja"
-
-#~ msgid "Couldn't communicate with key ring daemon"
-#~ msgstr "Ni mogoča povezava z ozadnjim programom zbirke ključev"
-
-#~ msgid "The item already exists"
-#~ msgstr "Predmet že obstaja"
-
-#~ msgid "Internal error accessing gnome-keyring"
-#~ msgstr "Napaka med dostopu do GNOME zbirke ključev"
-
-#~ msgid "Are you sure you want to delete %d secure shell keys?"
-#~ msgstr "Ali zares želite trajno izbrisati %d ključev seje varne lupine?"
-
-#~ msgid "Algorithms here"
-#~ msgstr "Algoritmi"

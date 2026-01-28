@@ -11,14 +11,20 @@ install_data(gsettings_files,
 )
 
 # Resources
-resources_xml = meson.source_root() / 'data' / 'seahorse.gresource.xml'
+resources_xml = meson.project_source_root() / 'data' / 'seahorse.gresource.xml'
 resources_src = gnome.compile_resources('seahorse-resources',
   resources_xml,
 )
 
 # The appdata file
 appdata_file = i18n.merge_file(
-  input: 'org.gnome.seahorse.Application.appdata.xml.in',
+  input: configure_file(
+    input: 'org.gnome.seahorse.Application.appdata.xml.in.in',
+    output: '@BASENAME@',
+    configuration: {
+      'appid': application_id,
+    },
+  ),
   output: '@0@.appdata.xml'.format(application_id),
   type: 'xml',
   po_dir: po_dir,
@@ -26,12 +32,12 @@ appdata_file = i18n.merge_file(
   install_dir: get_option('datadir') / 'metainfo',
 )
 
-appstream_util = find_program('appstream-util', required: false)
-if appstream_util.found()
-  test('validate-appdata', appstream_util,
+appstreamcli = find_program('appstreamcli', required: false)
+if appstreamcli.found()
+  test('validate-appdata', appstreamcli,
     suite: 'data',
     args: [
-      'validate-relax', '--nonet', appdata_file.full_path()
+      'validate', '--no-net', '--explain', appdata_file
     ],
     depends: [
       appdata_file,

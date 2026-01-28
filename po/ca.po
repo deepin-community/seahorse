@@ -11,16 +11,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: seahorse\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues\n"
-"POT-Creation-Date: 2021-08-21 10:41+0000\n"
-"PO-Revision-Date: 2020-07-22 23:45+0200\n"
-"Last-Translator: Gil Forcada <gilforcada@guifi.net>\n"
+"POT-Creation-Date: 2022-07-12 10:41+0000\n"
+"PO-Revision-Date: 2022-07-31 18:22+0100\n"
+"Last-Translator: Jordi Mas i Hernàndez <jmas@softcatala.org>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Gtranslator 3.36.0\n"
+"X-Generator: Poedit 3.0\n"
 
 #: common/add-keyserver-dialog.vala:32
 msgid "Add Key Server"
@@ -69,13 +69,13 @@ msgstr "Seleccioneu la data en un calendari"
 #: pgp/seahorse-gpgme-revoke-dialog.ui:74 pgp/seahorse-keyserver-sync.ui:79
 #: pgp/seahorse-revoke.ui:73 pkcs11/pkcs11-request.vala:55
 #: pkcs11/pkcs11-request.vala:106 src/import-dialog.vala:34
-#: src/key-manager.vala:270
+#: src/key-manager.vala:270 ssh/seahorse-ssh-generate.ui:193
 msgid "_Cancel"
 msgstr "_Cancel·la"
 
 #. Delete item
 #: common/delete-dialog.vala:91 pgp/seahorse-gpgme-photos.c:319
-#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:393
+#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:390
 msgid "_Delete"
 msgstr "_Suprimeix"
 
@@ -146,8 +146,7 @@ msgstr ":"
 msgid "The port to access the server on."
 msgstr "El port des d'on accedir al servidor."
 
-#: common/seahorse-prefs-keyservers.ui:6
-#: common/seahorse-prefs-keyservers.ui:10
+#: common/seahorse-prefs-keyservers.ui:6 common/seahorse-prefs-keyservers.ui:10
 msgid "Keyservers"
 msgstr "Servidors de claus"
 
@@ -292,8 +291,7 @@ msgid "Auto retrieve keys"
 msgstr "Recupera automàticament les claus"
 
 #: data/org.gnome.seahorse.gschema.xml:6
-msgid ""
-"Whether or not keys should be automatically retrieved from key servers."
+msgid "Whether or not keys should be automatically retrieved from key servers."
 msgstr ""
 "Si les claus s'han de recuperar automàticament dels servidors de claus."
 
@@ -386,8 +384,8 @@ msgid ""
 msgstr ""
 "Especifiqueu la columna per la qual ordenar la finestra principal del "
 "Seahorse. Les columnes són: «name», «id», «validity», «expires», «trust» i "
-"«type». Afegiu un «-» davant del nom de la columna per a ordenar-ho en ordre"
-" descendent."
+"«type». Afegiu un «-» davant del nom de la columna per a ordenar-ho en ordre "
+"descendent."
 
 #: data/org.gnome.seahorse.manager.gschema.xml:34
 msgid "Show validity column"
@@ -429,8 +427,10 @@ msgid "Height (in pixels) of the window."
 msgstr "Alçada (en píxels) de la finestra."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:6
-msgid "Seahorse"
-msgstr "Seahorse"
+#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:174
+#: src/seahorse-key-manager.ui:291
+msgid "Passwords and Keys"
+msgstr "Contrasenyes i claus"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:7
 #: data/org.gnome.seahorse.Application.desktop.in.in:4
@@ -438,42 +438,37 @@ msgid "Manage your passwords and encryption keys"
 msgstr "Gestioneu les contrasenyes i claus d'encriptació"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:9
-msgid "Seahorse is a GNOME application for managing encryption keys."
+msgid "Passwords and Keys is a GNOME application for managing encryption keys."
 msgstr ""
-"El Seahorse és una aplicació del GNOME per a gestionar les claus "
+"Contrasenyes i claus és una aplicació del GNOME per a gestionar les claus "
 "d'encriptació."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:12
 msgid ""
-"With seahorse you can create and manage PGP keys, create and manage SSH "
-"keys, publish and retrieve keys from key servers, cache your passphrase so "
-"you don’t have to keep typing it and backup your keys and keyring."
+"With Passwords and Keys you can create and manage PGP keys, create and "
+"manage SSH keys, publish and retrieve keys from key servers, cache your "
+"passphrase so you don’t have to keep typing it and backup your keys and "
+"keyring."
 msgstr ""
-"Amb el Seahorse podeu crear i gestionar claus PGP i SSH, publicar i "
-"recuperar claus des de servidors, desar en la memòria cau la contrasenya per"
-" no haver-la d'introduir i també per a crear una còpia de seguretat de les "
-"vostres claus i anell de claus."
+"Amb Contrasenyes i claus podeu crear i gestionar claus PGP i SSH, publicar i "
+"recuperar claus des de servidors, desar en la memòria cau la contrasenya per "
+"no haver-la d'introduir i també per a crear una còpia de seguretat de les "
+"vostres claus i clauers."
 
-#: data/org.gnome.seahorse.Application.appdata.xml.in:171
+#: data/org.gnome.seahorse.Application.appdata.xml.in:220
 msgid "The GNOME Project"
 msgstr "El projecte GNOME"
 
-#: data/org.gnome.seahorse.Application.desktop.in.in:3
-#: src/application.vala:171 src/seahorse-key-manager.ui:291
-msgid "Passwords and Keys"
-msgstr "Contrasenyes i claus"
-
-#. Translators: Search terms to find this application. Do NOT translate or
-#. localize the semicolons! The list MUST also end with a semicolon!
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.seahorse.Application.desktop.in.in:6
-msgid "keyring;encryption;security;sign;ssh;"
-msgstr "anell de claus;encriptació;seguretat;signatura;ssh;"
+msgid "keyring;encryption;security;sign;ssh;gpg;pgp;"
+msgstr "anell de claus;encriptació;seguretat;signatura;ssh;gpg;pgp;"
 
 #: gkr/gkr-backend.vala:43
 msgid "Stored personal passwords, credentials and secrets"
 msgstr "Contrasenyes, credencials i secrets personals emmagatzemats"
 
-#: gkr/gkr-item-add.vala:113 src/sidebar.vala:451
+#: gkr/gkr-item-add.vala:113 src/sidebar.vala:448
 msgid "Couldn’t unlock"
 msgstr "No s'ha pogut desblocar"
 
@@ -673,8 +668,8 @@ msgstr "Afegeix un anell de claus de contrasenyes"
 
 #: gkr/seahorse-gkr-add-keyring.ui:24
 msgid ""
-"Please choose a name for the new keyring. You will be prompted for an unlock"
-" password."
+"Please choose a name for the new keyring. You will be prompted for an unlock "
+"password."
 msgstr ""
 "Trieu un nom per a l'anell de claus nou. Se us demanarà una contrasenya per "
 "a desblocar-lo."
@@ -837,7 +832,7 @@ msgid "Decryption failed. You probably do not have the decryption key."
 msgstr ""
 "No s'ha pogut desencriptar. Possiblement no teniu la clau de desencriptació."
 
-#: pgp/seahorse-gpgme.c:73 pgp/seahorse-hkp-source.c:477
+#: pgp/seahorse-gpgme.c:73
 msgid "The operation was cancelled"
 msgstr "S'ha cancel·lat l'operació"
 
@@ -883,7 +878,7 @@ msgid "PGP keys"
 msgstr "Claus PGP"
 
 #: pgp/seahorse-gpgme-generate-dialog.c:81 pkcs11/pkcs11-generate.vala:60
-#: ssh/seahorse-ssh-generate.ui:147
+#: ssh/seahorse-ssh-generate.ui:130
 msgid "RSA"
 msgstr "RSA"
 
@@ -946,11 +941,11 @@ msgstr "Opcions _avançades de la clau"
 msgid "_Comment"
 msgstr "_Comenta"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:127
+#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:110
 msgid "Encryption _Type"
 msgstr "Tipus d'_encriptació"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:164
+#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:147
 msgid "Key _Strength (bits)"
 msgstr "_Fortalesa de la clau (en bits)"
 
@@ -988,11 +983,9 @@ msgid "Wrong password"
 msgstr "La contrasenya és incorrecta"
 
 #: pgp/seahorse-gpgme-key-op.c:362
-msgid ""
-"This was the third time you entered a wrong password. Please try again."
+msgid "This was the third time you entered a wrong password. Please try again."
 msgstr ""
-"Heu introduït malament la contrasenya per tercera vegada, torneu-ho a "
-"provar."
+"Heu introduït malament la contrasenya per tercera vegada, torneu-ho a provar."
 
 #: pgp/seahorse-gpgme-keyring.c:113
 #, c-format
@@ -1251,8 +1244,8 @@ msgstr ""
 
 #: pgp/seahorse-gpgme-sign-dialog.ui:161
 msgid ""
-"<i>Very Carefully:</i> Select this only if you are absolutely sure that this"
-" key is genuine."
+"<i>Very Carefully:</i> Select this only if you are absolutely sure that this "
+"key is genuine."
 msgstr ""
 "<i>Amb molt deteniment:</i> seleccioneu aquesta opció només si esteu "
 "absolutament segur que aquesta clau és genuïna."
@@ -1265,8 +1258,8 @@ msgid ""
 msgstr ""
 "Podríeu emprar una fotografia que sigui difícil de falsificar (com ara un "
 "passaport) per a verificar personalment que el nom a la clau és correcte. "
-"També hauríeu d'haver emprat el correu per a verificar que l'adreça pertany al"
-" seu propietari."
+"També hauríeu d'haver emprat el correu per a verificar que l'adreça pertany "
+"al seu propietari."
 
 #: pgp/seahorse-gpgme-sign-dialog.ui:206
 msgid "How others will see this signature:"
@@ -1302,18 +1295,6 @@ msgstr "Desconegut"
 msgid "ElGamal"
 msgstr "ElGamal"
 
-#: pgp/seahorse-hkp-source.c:499
-#, c-format
-msgid "Search was not specific enough. Server “%s” found too many keys."
-msgstr ""
-"La cerca no ha estat prou específica. El servidor «%s» ha trobat massa "
-"claus."
-
-#: pgp/seahorse-hkp-source.c:503
-#, c-format
-msgid "Couldn’t communicate with server “%s”: %s"
-msgstr "No s'ha pogut comunicar amb el servidor «%s»: %s"
-
 #: pgp/seahorse-keyserver-results.c:62
 #, c-format
 msgid "Couldn’t import key: %s"
@@ -1346,8 +1327,8 @@ msgstr "Ha fallat la cerca de claus."
 
 #: pgp/seahorse-keyserver-results.ui:16
 msgid ""
-"Double click on a key to inspect it, or click the import button to import it"
-" into your local keyring."
+"Double click on a key to inspect it, or click the import button to import it "
+"into your local keyring."
 msgstr ""
 "Feu doble clic en la clau a inspeccionar, o en el botó a importar per a "
 "importar-la a l'anell de claus local."
@@ -1413,8 +1394,8 @@ msgstr ""
 #: pgp/seahorse-keyserver-sync.ui:45
 msgid ""
 "This will retrieve any changes others have made since you received their "
-"keys. No key server has been chosen for publishing, so your keys will not be"
-" made available to others."
+"keys. No key server has been chosen for publishing, so your keys will not be "
+"made available to others."
 msgstr ""
 "Això recuperarà els canvis que d'altres hagin fet des de la darrera vegada "
 "que veu rebre les seves claus. Atès que no s'ha seleccionat cap servidor on "
@@ -1545,8 +1526,7 @@ msgstr "_Exporta la clau secreta"
 #: pgp/seahorse-pgp-private-key-properties.ui:60
 #: pgp/seahorse-pgp-public-key-properties.ui:42
 msgid "The owner of the key revoked the key. It should no longer be used."
-msgstr ""
-"El propietari de la clau l'ha revocada. No s'hauria de fer servir més."
+msgstr "El propietari de la clau l'ha revocada. No s'hauria de fer servir més."
 
 #: pgp/seahorse-pgp-private-key-properties.ui:140
 msgid "Add a photo to this key"
@@ -1776,8 +1756,7 @@ msgstr "Canvia la data de venciment"
 msgid "Revoke"
 msgstr "Revoca"
 
-#. Translators: This text refers to deleting an item from its type's backing
-#. store
+#. Translators: This text refers to deleting an item from its type's backing store
 #: pgp/seahorse-pgp-subkey-list-box-row.ui:163
 #: pkcs11/seahorse-pkcs11-properties.ui:22
 #: src/seahorse-key-manager-widgets.ui:18
@@ -1805,7 +1784,7 @@ msgstr "(desconegut)"
 # La clau o la foto (josep)
 #: pgp/seahorse-pgp-uid-list-box-row.ui:7
 msgid "Make _primary"
-msgstr "Fes-la primària"
+msgstr "Fes-la _primària"
 
 #: pgp/seahorse-pgp-uid-list-box-row.ui:64
 msgid "Signatures"
@@ -1891,7 +1870,7 @@ msgstr "Sense nom"
 msgid "Failed to export certificate"
 msgstr "No s'ha pogut exportar el certificat"
 
-#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:467
+#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:464
 msgid "Couldn’t delete"
 msgstr "No s'ha pogut suprimir"
 
@@ -1992,13 +1971,13 @@ msgstr "Col·laboracions:"
 msgid "Version of this application"
 msgstr "Versió de l'aplicació"
 
-#: src/application.vala:173
+#: src/application.vala:176
 msgid "translator-credits"
 msgstr ""
 "Josep Monés i Teixidor <jmones@puntbarra.com>\n"
 "Josep Puigdemont i Casamajó <josep.puigdemont@gmail.com>"
 
-#: src/application.vala:176
+#: src/application.vala:179
 msgid "Seahorse Project Homepage"
 msgstr "Pàgina inicial del projecte Seahorse"
 
@@ -2010,12 +1989,12 @@ msgstr "Dades a importar"
 msgid "_Import"
 msgstr "_Importa"
 
-#: src/import-dialog.vala:74
+#: src/import-dialog.vala:77
 msgid "Import failed"
 msgstr "Ha fallat la importació"
 
 #. The prompt
-#: src/key-manager.vala:268 ssh/operation.vala:324
+#: src/key-manager.vala:268 ssh/operation.vala:216
 msgid "Import Key"
 msgstr "Importa clau"
 
@@ -2110,12 +2089,11 @@ msgstr "Emprades per l'encriptació de correus i de fitxers"
 
 #: src/seahorse-key-manager.ui:159
 msgid "Password keyring"
-msgstr "Contrasenya de l'anell de claus"
+msgstr "Anell de claus de contrasenyes"
 
 #: src/seahorse-key-manager.ui:166
 msgid "Used to store application and network passwords"
-msgstr ""
-"Emprades per a emmagatzemar les contrasenyes d'aplicacions i de xarxes"
+msgstr "Emprades per a emmagatzemar les contrasenyes d'aplicacions i de xarxes"
 
 #: src/seahorse-key-manager.ui:200
 msgid "Safely store a password or secret"
@@ -2149,11 +2127,15 @@ msgstr "Filtre"
 msgid "This collection seems to be empty"
 msgstr "Aquesta col·lecció sembla que és buida"
 
-#: src/seahorse-key-manager.ui:525
+#: src/seahorse-key-manager.ui:521
+msgid "Add new items"
+msgstr "Afegeix un element nou"
+
+#: src/seahorse-key-manager.ui:536
 msgid "Keyring is locked"
 msgstr "L'anell de claus està bloquejat"
 
-#: src/seahorse-key-manager.ui:530
+#: src/seahorse-key-manager.ui:541
 msgid "Unlock"
 msgstr "Desbloca"
 
@@ -2175,20 +2157,20 @@ msgid "Configure Key for Secure Shell…"
 msgstr "Configura la clau per a l'intèrpret d'ordres segur..."
 
 #. Lock and unlock items
-#: src/sidebar.vala:380
+#: src/sidebar.vala:377
 msgid "_Lock"
 msgstr "_Bloca"
 
-#: src/sidebar.vala:385
+#: src/sidebar.vala:382
 msgid "_Unlock"
 msgstr "_Desbloca"
 
 #. Properties item
-#: src/sidebar.vala:402
+#: src/sidebar.vala:399
 msgid "_Properties"
 msgstr "_Propietats"
 
-#: src/sidebar.vala:432
+#: src/sidebar.vala:429
 msgid "Couldn’t lock"
 msgstr "No s'ha pogut blocar"
 
@@ -2229,17 +2211,17 @@ msgstr "Clau SSH"
 msgid "No public key file is available for this key."
 msgstr "No hi ha disponible cap fitxer de clau pública per aquesta clau."
 
-#: ssh/generate.vala:94
+#: ssh/generate.vala:85
+msgid "Creating Secure Shell Key"
+msgstr "S'està creant la clau per a l'intèrpret d'ordres segur"
+
+#: ssh/generate.vala:93
 msgid "Couldn’t load newly generated Secure Shell key"
 msgstr "No s'ha pogut carregar la clau nova per a l'intèrpret d'ordres segur"
 
-#: ssh/generate.vala:98
+#: ssh/generate.vala:96
 msgid "Couldn’t generate Secure Shell key"
 msgstr "No s'ha pogut generar la clau per a l'intèrpret d'ordres segur"
-
-#: ssh/generate.vala:101
-msgid "Creating Secure Shell Key"
-msgstr "S'està creant la clau per a l'intèrpret d'ordres segur"
 
 #: ssh/key-length-chooser.vala:92
 msgid "1024 bits"
@@ -2291,26 +2273,26 @@ msgstr "(No és possible llegir la clau de l'intèrpret d'ordres segur)"
 msgid "Secure Shell Key"
 msgstr "Clau d'intèrpret d'ordres segur"
 
-#: ssh/operation.vala:219
+#: ssh/operation.vala:111
 msgid "Remote Host Password"
 msgstr "Contrasenya de l'ordinador remot"
 
-#: ssh/operation.vala:262
+#: ssh/operation.vala:154
 msgid "Enter Key Passphrase"
 msgstr "Introduïu la contrasenya de la clau"
 
-#: ssh/operation.vala:288
+#: ssh/operation.vala:180
 msgid "Passphrase for New Secure Shell Key"
 msgstr "Contrasenya per a la clau nova de l'intèrpret d'ordres segur"
 
 #. No filename specified, make one up
 #. Add the comment to the output
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 #, c-format
 msgid "Importing key: %s"
 msgstr "S'està important la clau: %s"
 
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 msgid "Importing key. Enter passphrase"
 msgstr "S'està important la clau. Introduïu la contrasenya"
 
@@ -2341,39 +2323,39 @@ msgstr "Introduïu una contrasenya nova de: %s"
 msgid "Enter the new passphrase again: %s"
 msgstr "Introduïu un altre cop la contrasenya nova de: %s"
 
-#: ssh/seahorse-ssh-generate.ui:8
+#: ssh/seahorse-ssh-generate.ui:7
 msgid "New Secure Shell Key"
 msgstr "Clau nova d'intèrpret d'ordres segur"
 
-#: ssh/seahorse-ssh-generate.ui:55
+#: ssh/seahorse-ssh-generate.ui:38
 msgid "A Secure Shell (SSH) key lets you connect securely to other computers."
 msgstr ""
 "Una clau d'intèrpret d'ordres segur (SSH) us permet connectar de manera "
 "segura a altres ordinadors."
 
-#: ssh/seahorse-ssh-generate.ui:78
+#: ssh/seahorse-ssh-generate.ui:61
 msgid "_Description"
 msgstr "_Descripció"
 
-#: ssh/seahorse-ssh-generate.ui:111
+#: ssh/seahorse-ssh-generate.ui:94
 msgid "Your email address, or a reminder of what this key is for."
 msgstr ""
-"La vostra adreça electrònica o qualsevol altre text que us recordi per a què"
-" és aquesta clau."
+"La vostra adreça electrònica o qualsevol altre text que us recordi per a què "
+"és aquesta clau."
 
-#: ssh/seahorse-ssh-generate.ui:148
+#: ssh/seahorse-ssh-generate.ui:131
 msgid "DSA"
 msgstr "DSA"
 
-#: ssh/seahorse-ssh-generate.ui:149
+#: ssh/seahorse-ssh-generate.ui:132
 msgid "ECDSA"
 msgstr "ECDSA"
 
-#: ssh/seahorse-ssh-generate.ui:150
+#: ssh/seahorse-ssh-generate.ui:133
 msgid "ED25519"
 msgstr "ED25519"
 
-#: ssh/seahorse-ssh-generate.ui:195
+#: ssh/seahorse-ssh-generate.ui:178
 msgid ""
 "If there is a computer you want to use this key with, you can set up that "
 "computer to recognize your new key."
@@ -2381,13 +2363,9 @@ msgstr ""
 "Si ja sabeu algun ordinador amb el qual vulgueu emprar aquesta clau, podeu "
 "configurar-lo per tal que reconegui la clau nova."
 
-#: ssh/seahorse-ssh-generate.ui:221
-msgid "_Just Create Key"
-msgstr "_Només crea la clau"
-
-#: ssh/seahorse-ssh-generate.ui:235
-msgid "_Create and Set Up"
-msgstr "_Crea i configura"
+#: ssh/seahorse-ssh-generate.ui:201
+msgid "_Generate"
+msgstr "_Genera"
 
 #: ssh/seahorse-ssh-key-properties.ui:11
 msgid "SSH Key Properties"
@@ -2448,8 +2426,8 @@ msgid ""
 "To use your Secure Shell key with another computer that uses SSH, you must "
 "already have a login account on that computer."
 msgstr ""
-"Per a utilitzar la clau d'intèrpret d'ordres segur en un altre ordinador que"
-" faci servir l'SSH cal que tingueu un compte d'usuari en aquell ordinador."
+"Per a utilitzar la clau d'intèrpret d'ordres segur en un altre ordinador que "
+"faci servir l'SSH cal que tingueu un compte d'usuari en aquell ordinador."
 
 #: ssh/seahorse-ssh-upload.ui:48
 msgid "_Server address:"
@@ -2496,6 +2474,25 @@ msgstr ""
 msgid "Configuring Secure Shell Keys…"
 msgstr "S'estan configurant les claus de l'intèrpret d'ordres segur..."
 
+#, c-format
+#~ msgid "Search was not specific enough. Server “%s” found too many keys."
+#~ msgstr ""
+#~ "La cerca no ha estat prou específica. El servidor «%s» ha trobat massa "
+#~ "claus."
+
+#, c-format
+#~ msgid "Couldn’t communicate with server “%s”: %s"
+#~ msgstr "No s'ha pogut comunicar amb el servidor «%s»: %s"
+
+#~ msgid "_Just Create Key"
+#~ msgstr "_Només crea la clau"
+
+#~ msgid "_Create and Set Up"
+#~ msgstr "_Crea i configura"
+
+#~ msgid "Seahorse"
+#~ msgstr "Seahorse"
+
 #~ msgid "[Unknown]"
 #~ msgstr "[Desconegut]"
 
@@ -2503,9 +2500,10 @@ msgstr "S'estan configurant les claus de l'intèrpret d'ordres segur..."
 #~ msgstr "Nom/adreça electrònica"
 
 #~ msgid ""
-#~ "If you believe that the person that owns this key is “%s”, <i>sign</i> this "
-#~ "key:"
-#~ msgstr "Si creieu que el propietari d'aquesta clau és «%s», <i>signeu-la</i>:"
+#~ "If you believe that the person that owns this key is “%s”, <i>sign</i> "
+#~ "this key:"
+#~ msgstr ""
+#~ "Si creieu que el propietari d'aquesta clau és «%s», <i>signeu-la</i>:"
 
 #~ msgid "This key has been revoked"
 #~ msgstr "Aquesta clau ha estat revocada"

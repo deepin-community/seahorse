@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop">
-  <id>org.gnome.seahorse.Application</id>
+  <id>@appid@</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-2.0+ and LGPL-2.0+</project_license>
-  <name>Seahorse</name>
+  <name>Passwords and Keys</name>
   <summary>Manage your passwords and encryption keys</summary>
   <description>
     <p>
-      Seahorse is a GNOME application for managing encryption keys.
+      Passwords and Keys is a GNOME application for managing encryption keys.
     </p>
     <p>
-      With seahorse you can create and manage PGP keys, create and manage SSH keys,
+      With Passwords and Keys you can create and manage PGP keys, create and manage SSH keys,
       publish and retrieve keys from key servers, cache your passphrase so you
       don’t have to keep typing it and backup your keys and keyring.
     </p>
@@ -18,11 +18,71 @@
 
   <screenshots>
     <screenshot type="default">
-      <image width="1024" height="576">https://gitlab.gnome.org/GNOME/seahorse/raw/master/data/screenshot-default.png</image>
+      <image width="1024" height="576">https://gitlab.gnome.org/GNOME/seahorse/raw/main/data/screenshot-default.png</image>
     </screenshot>
   </screenshots>
 
   <releases>
+    <release date="2024-09-18" version="47.0">
+      <description>
+        <p>
+          Version 47 is the next stable release after version 43.0, with the
+          following major changes:
+        </p>
+        <ul>
+          <li>
+            Do a better job of passing on the app icon to the window manager,
+            so it appropriately shows up when one of its windows is focused
+          </li>
+          <li>Add support for GnuPG 2.4 and 2.5</li>
+          <li>
+            Try to show a bit more info when showing a password from some apps,
+            like Evolution and Remmina
+          </li>
+          <li>Several build fixes</li>
+        </ul>
+        <p>This release also updates translations in several languages.</p>
+      </description>
+    </release>
+    <release date="2022-10-14" version="43.0">
+      <description>
+        <p>
+          Version 43 is the next stable release after version 42, with the
+          following major changes:
+        </p>
+        <ul>
+          <li>
+            When showing an empty page, there's now a button to add a new
+            item directly
+          </li>
+          <li>
+            Fixed some warnings related to .authorized_keys or .other_keys not
+            existing on the system
+          </li>
+          <li>Keysharing over DNS-SD is now disabled by default</li>
+          <li>The code has been ported over to libsoup3</li>
+        </ul>
+        <p>This release also updates translations in several languages.</p>
+      </description>
+    </release>
+    <release date="2022-05-21" version="42.0">
+      <description>
+        <p>
+          Version 42 is the next stable release after version 41, with the
+          following major improvements:
+        </p>
+        <ul>
+          <li>The UI will now follow your preferred color scheme</li>
+          <li>
+            Make sure the application shows up when searching for gpg or pgp in
+            GNOME Shell
+          </li>
+          <li>Several fixes searching from GNOME Shell</li>
+          <li>Announce supported mime types</li>
+        </ul>
+        <p>This release also updates translations in several languages.</p>
+      </description>
+    </release>
     <release date="2021-09-29" version="41.0">
       <description>
         <p>
@@ -195,16 +255,20 @@
 
   <url type="homepage">https://wiki.gnome.org/Apps/Seahorse</url>
   <url type="bugtracker">https://gitlab.gnome.org/GNOME/seahorse/issues</url>
-  <url type="donation">http://www.gnome.org/friends/</url>
+  <url type="donation">https://www.gnome.org/donate/</url>
   <url type="help">https://help.gnome.org/users/seahorse/stable/</url>
   <update_contact>nielsdegraef@gmail.com</update_contact>
   <project_group>GNOME</project_group>
+  <!-- developer_name tag deprecated with Appstream 1.0 -->
   <developer_name>The GNOME Project</developer_name>
+  <developer id="gnome.org">
+    <name>The GNOME Project</name>
+  </developer>
 
   <provides>
     <binary>seahorse</binary>
   </provides>
-  <launchable type="desktop-id">org.gnome.seahorse.Application.desktop</launchable>
+  <launchable type="desktop-id">@appid@.desktop</launchable>
   <translation type="gettext">seahorse</translation>
   <content_rating type="oars-1.1">
     <content_attribute id="social-contacts">intense</content_attribute>

@@ -1,26 +1,27 @@
-# Copyright (C) 2000 Free Software Foundation, Inc.
-# Yuri Syrota <rasta@renome.rovno.ua>, 2000.
-# Maxim Dziumanenko <dziumanenko@gmail.com>, 2004-2010.
-# wanderlust <wanderlust@ukr.net>, 2009.
-# Mykola Tkach <Stuartlittle1970@gmail.com>, 2013.
-# Daniel Korostil <ted.korostiled@gmail.com>, 2014, 2015, 2016.
-# Yuri Chornoivan <yurchor@ukr.net>, 2020, 2021.
+#
+#  <>, 2020-2024.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: seahorse\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues\n"
-"POT-Creation-Date: 2021-08-21 10:41+0000\n"
-"PO-Revision-Date: 2021-08-21 22:43+0300\n"
-"Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
-"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues/\n"
+"POT-Creation-Date: 2024-03-31 18:45+0000\n"
+"PO-Revision-Date: 2024-06-09 14:43+0000\n"
+"Last-Translator: two <two@envs.net>\n"
+"Language-Team: Ukrainian\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<"
-"=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Lokalize 20.12.0\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Gtranslator 46.1\n"
 "X-Project-Style: gnome\n"
+"X-DL-Lang: uk\n"
+"X-DL-Module: seahorse\n"
+"X-DL-Branch: main\n"
+"X-DL-Domain: po\n"
+"X-DL-State: None\n"
 
 #: common/add-keyserver-dialog.vala:32
 msgid "Add Key Server"
@@ -69,13 +70,13 @@ msgstr "Виберіть дату за допомогою календаря"
 #: pgp/seahorse-gpgme-revoke-dialog.ui:74 pgp/seahorse-keyserver-sync.ui:79
 #: pgp/seahorse-revoke.ui:73 pkcs11/pkcs11-request.vala:55
 #: pkcs11/pkcs11-request.vala:106 src/import-dialog.vala:34
-#: src/key-manager.vala:270
+#: src/key-manager.vala:270 ssh/seahorse-ssh-generate.ui:193
 msgid "_Cancel"
 msgstr "_Скасувати"
 
 #. Delete item
 #: common/delete-dialog.vala:91 pgp/seahorse-gpgme-photos.c:319
-#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:393
+#: pgp/seahorse-pgp-uid-list-box-row.ui:15 src/sidebar.vala:390
 msgid "_Delete"
 msgstr "_Вилучити"
 
@@ -107,9 +108,9 @@ msgstr "Паролі"
 
 #: common/place.vala:42
 msgid "Keys"
-msgstr "Клавіші"
+msgstr "Ключі"
 
-#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:207
+#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:205
 msgid "Certificates"
 msgstr "Сертифікати"
 
@@ -424,8 +425,10 @@ msgid "Height (in pixels) of the window."
 msgstr "Висота вікна у пікселях."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:6
-msgid "Seahorse"
-msgstr "Seahorse"
+#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:174
+#: src/seahorse-key-manager.ui:291
+msgid "Passwords and Keys"
+msgstr "Паролі й ключі"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:7
 #: data/org.gnome.seahorse.Application.desktop.in.in:4
@@ -433,38 +436,37 @@ msgid "Manage your passwords and encryption keys"
 msgstr "Керування паролями та ключами шифрування"
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:9
-msgid "Seahorse is a GNOME application for managing encryption keys."
-msgstr "Seahorse — програма GNOME для керування ключами шифрування."
+msgid "Passwords and Keys is a GNOME application for managing encryption keys."
+msgstr "«Паролі і ключі» — програма GNOME для керування ключами шифрування."
 
 #: data/org.gnome.seahorse.Application.appdata.xml.in:12
 msgid ""
-"With seahorse you can create and manage PGP keys, create and manage SSH "
-"keys, publish and retrieve keys from key servers, cache your passphrase so "
-"you don’t have to keep typing it and backup your keys and keyring."
+"With Passwords and Keys you can create and manage PGP keys, create and "
+"manage SSH keys, publish and retrieve keys from key servers, cache your "
+"passphrase so you don’t have to keep typing it and backup your keys and "
+"keyring."
 msgstr ""
-"За допомогою цієї програми можете створювати і керувати ключами PGP, SSH "
-"тощо, оприлюднювати та одержувати ключі з сервера, кешувати паролі, щоб "
-"набирати їх кожного разу й не робити резервні копії."
+"За допомогою «Паролів і ключів» ви можете створювати ключі PGP, SSH тощо та "
+"керувати ними, оприлюднювати та одержувати ключі з сервера, кешувати паролі, "
+"щоб не набирати їх кожного разу, й робити резервні копії."
 
-#: data/org.gnome.seahorse.Application.appdata.xml.in:171
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.seahorse.Application.appdata.xml.in:242
 msgid "The GNOME Project"
 msgstr "Проєкт GNOME"
 
-#: data/org.gnome.seahorse.Application.desktop.in.in:3 src/application.vala:171
-#: src/seahorse-key-manager.ui:291
-msgid "Passwords and Keys"
-msgstr "Паролі й ключі"
-
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.seahorse.Application.desktop.in.in:6
-msgid "keyring;encryption;security;sign;ssh;"
-msgstr "в’язка;шифрування;безпека;підпис;ssh;"
+msgid "keyring;encryption;security;sign;ssh;gpg;pgp;seahorse;"
+msgstr ""
+"в’язка;шифрування;безпека;підпис;ссх;жпж;пжп;сіхорс;keyring;encryption;"
+"security;sign;ssh;gpg;pgp;seahorse;"
 
 #: gkr/gkr-backend.vala:43
 msgid "Stored personal passwords, credentials and secrets"
 msgstr "Збережені особисті паролі, реєстраційні дані та таємниці"
 
-#: gkr/gkr-item-add.vala:113 src/sidebar.vala:451
+#: gkr/gkr-item-add.vala:113 src/sidebar.vala:448
 msgid "Couldn’t unlock"
 msgstr "Не вдалося розблокувати"
 
@@ -828,7 +830,7 @@ msgstr ""
 "Не вдалося розшифрувати. Можливо, відсутній потрібний ключ для "
 "розшифровування."
 
-#: pgp/seahorse-gpgme.c:73 pgp/seahorse-hkp-source.c:477
+#: pgp/seahorse-gpgme.c:73
 msgid "The operation was cancelled"
 msgstr "Операцію скасовано"
 
@@ -874,7 +876,7 @@ msgid "PGP keys"
 msgstr "Ключ PGP"
 
 #: pgp/seahorse-gpgme-generate-dialog.c:81 pkcs11/pkcs11-generate.vala:60
-#: ssh/seahorse-ssh-generate.ui:147
+#: ssh/seahorse-ssh-generate.ui:130
 msgid "RSA"
 msgstr "RSA"
 
@@ -934,11 +936,11 @@ msgstr "_Додаткові параметри ключа"
 msgid "_Comment"
 msgstr "_Коментар"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:127
+#: pgp/seahorse-gpgme-generate-dialog.ui:169 ssh/seahorse-ssh-generate.ui:110
 msgid "Encryption _Type"
 msgstr "_Тип шифрування"
 
-#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:164
+#: pgp/seahorse-gpgme-generate-dialog.ui:199 ssh/seahorse-ssh-generate.ui:147
 msgid "Key _Strength (bits)"
 msgstr "_Міцність ключа (біти):"
 
@@ -1290,18 +1292,6 @@ msgstr "Невідомо"
 #: pgp/seahorse-gpgme-subkey.c:86
 msgid "ElGamal"
 msgstr "ElGamal"
-
-#: pgp/seahorse-hkp-source.c:499
-#, c-format
-msgid "Search was not specific enough. Server “%s” found too many keys."
-msgstr ""
-"Параметри пошуку були недостатньо визначеними. Сервер «%s» видав надто "
-"багато ключів."
-
-#: pgp/seahorse-hkp-source.c:503
-#, c-format
-msgid "Couldn’t communicate with server “%s”: %s"
-msgstr "Не вдалося зв'язатись з сервером «%s»: %s"
 
 #: pgp/seahorse-keyserver-results.c:62
 #, c-format
@@ -1789,28 +1779,23 @@ msgstr "Не вдалося змінити головний ідентифіка
 
 #. Translators: (Unknown) signature name
 #: pgp/seahorse-pgp-uid-list-box.c:372
-#| msgid "(unknown)"
 msgid "(Unknown)"
 msgstr "(невідома)"
 
 #: pgp/seahorse-pgp-uid-list-box-row.ui:7
-#| msgid "Primary"
 msgid "Make _primary"
 msgstr "Зробити _основним"
 
 #: pgp/seahorse-pgp-uid-list-box-row.ui:64
-#| msgid "Signature trust"
 msgid "Signatures"
 msgstr "Підписи"
 
 #: pgp/seahorse-pgp-uid-list-box-row.ui:77
 #: pgp/seahorse-pgp-uid-list-box-row.ui:88
-#| msgid "_Only display the signatures of people I trust"
 msgid "Only display the signatures of people I trust"
 msgstr "Показувати _лише підписи людей, яким я довіряю"
 
 #: pgp/seahorse-pgp-uid-list-box-row.ui:87
-#| msgid "Owner trust"
 msgid "Only trusted"
 msgstr "Лише довірені"
 
@@ -1886,7 +1871,7 @@ msgstr "Без назви"
 msgid "Failed to export certificate"
 msgstr "Не вдалось експортувати сертифікат"
 
-#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:467
+#: pkcs11/pkcs11-properties.vala:154 src/sidebar.vala:464
 msgid "Couldn’t delete"
 msgstr "Не вдалося вилучити"
 
@@ -1923,7 +1908,7 @@ msgctxt "Label"
 msgid "Unknown"
 msgstr "Невідомо"
 
-#: pkcs11/seahorse-pkcs11-backend.c:213
+#: pkcs11/seahorse-pkcs11-backend.c:211
 msgid "X.509 certificates and related keys"
 msgstr "Сертифікати X.509 і пов'язані ключі"
 
@@ -1987,7 +1972,7 @@ msgstr "Підтримка:"
 msgid "Version of this application"
 msgstr "Версія програми"
 
-#: src/application.vala:173
+#: src/application.vala:176
 msgid "translator-credits"
 msgstr ""
 "Юрій Сирота <yuriy@beer.com>\n"
@@ -1996,7 +1981,7 @@ msgstr ""
 "Korostil Daniel <ted.korostiled@gmail.com>\n"
 "Mykola Tkach <Stuartlittle1970@gmail.com>"
 
-#: src/application.vala:176
+#: src/application.vala:179
 msgid "Seahorse Project Homepage"
 msgstr "Домашня сторінка проекту Seahorse"
 
@@ -2008,12 +1993,12 @@ msgstr "Дані, які слід імпортувати"
 msgid "_Import"
 msgstr "_Імпорт"
 
-#: src/import-dialog.vala:74
+#: src/import-dialog.vala:77
 msgid "Import failed"
 msgstr "Не вдалось імпортувати"
 
 #. The prompt
-#: src/key-manager.vala:268 ssh/operation.vala:324
+#: src/key-manager.vala:268 ssh/operation.vala:216
 msgid "Import Key"
 msgstr "Імпортувати ключ"
 
@@ -2146,11 +2131,15 @@ msgstr "Фільтр"
 msgid "This collection seems to be empty"
 msgstr "Здається, у цій збірці нічого немає"
 
-#: src/seahorse-key-manager.ui:525
+#: src/seahorse-key-manager.ui:521
+msgid "Add new items"
+msgstr "Додати нові записи"
+
+#: src/seahorse-key-manager.ui:536
 msgid "Keyring is locked"
 msgstr "В'язку заблоковано"
 
-#: src/seahorse-key-manager.ui:530
+#: src/seahorse-key-manager.ui:541
 msgid "Unlock"
 msgstr "Розблокувати"
 
@@ -2172,20 +2161,20 @@ msgid "Configure Key for Secure Shell…"
 msgstr "Налаштовувати к_люч для SSH…"
 
 #. Lock and unlock items
-#: src/sidebar.vala:380
+#: src/sidebar.vala:377
 msgid "_Lock"
 msgstr "_Блокувати"
 
-#: src/sidebar.vala:385
+#: src/sidebar.vala:382
 msgid "_Unlock"
 msgstr "_Розблокувати"
 
 #. Properties item
-#: src/sidebar.vala:402
+#: src/sidebar.vala:399
 msgid "_Properties"
 msgstr "_Властивості"
 
-#: src/sidebar.vala:432
+#: src/sidebar.vala:429
 msgid "Couldn’t lock"
 msgstr "Не вдалося заблокувати"
 
@@ -2226,17 +2215,17 @@ msgstr "Ключ SSH"
 msgid "No public key file is available for this key."
 msgstr "Для цього ключа немає файлів відкритого ключа."
 
-#: ssh/generate.vala:94
+#: ssh/generate.vala:85
+msgid "Creating Secure Shell Key"
+msgstr "Створення ключа віддаленого командного рядка"
+
+#: ssh/generate.vala:93
 msgid "Couldn’t load newly generated Secure Shell key"
 msgstr "Не вдалося завантажити щойно створений ключ SSH"
 
-#: ssh/generate.vala:98
+#: ssh/generate.vala:96
 msgid "Couldn’t generate Secure Shell key"
 msgstr "Не вдалося створити ключ SSH"
-
-#: ssh/generate.vala:101
-msgid "Creating Secure Shell Key"
-msgstr "Створення ключа віддаленого командного рядка"
 
 #: ssh/key-length-chooser.vala:92
 msgid "1024 bits"
@@ -2288,26 +2277,26 @@ msgstr "(ключ оболонки віддаленого командного �
 msgid "Secure Shell Key"
 msgstr "Ключ SSH"
 
-#: ssh/operation.vala:219
+#: ssh/operation.vala:111
 msgid "Remote Host Password"
 msgstr "Пароль віддаленого доступу"
 
-#: ssh/operation.vala:262
+#: ssh/operation.vala:154
 msgid "Enter Key Passphrase"
 msgstr "Введіть пароль ключа"
 
-#: ssh/operation.vala:288
+#: ssh/operation.vala:180
 msgid "Passphrase for New Secure Shell Key"
 msgstr "Пароль для нового ключа віддаленого командного рядка"
 
 #. No filename specified, make one up
 #. Add the comment to the output
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 #, c-format
 msgid "Importing key: %s"
 msgstr "Імпорт ключа: %s"
 
-#: ssh/operation.vala:321
+#: ssh/operation.vala:213
 msgid "Importing key. Enter passphrase"
 msgstr "Імпорт ключа. Введіть пароль"
 
@@ -2338,36 +2327,36 @@ msgstr "Введіть новий пароль для %s"
 msgid "Enter the new passphrase again: %s"
 msgstr "Введіть новий пароль знову: %s"
 
-#: ssh/seahorse-ssh-generate.ui:8
+#: ssh/seahorse-ssh-generate.ui:7
 msgid "New Secure Shell Key"
 msgstr "Новий ключ віддаленого командного рядка"
 
-#: ssh/seahorse-ssh-generate.ui:55
+#: ssh/seahorse-ssh-generate.ui:38
 msgid "A Secure Shell (SSH) key lets you connect securely to other computers."
 msgstr ""
 "Ключ Secure Shell (SSH) допомагає безпечно з'єднатись з іншими комп'ютерами."
 
-#: ssh/seahorse-ssh-generate.ui:78
+#: ssh/seahorse-ssh-generate.ui:61
 msgid "_Description"
 msgstr "_Опис"
 
-#: ssh/seahorse-ssh-generate.ui:111
+#: ssh/seahorse-ssh-generate.ui:94
 msgid "Your email address, or a reminder of what this key is for."
 msgstr "Ваша поштова адреса, або нагадування для чого цей ключ."
 
-#: ssh/seahorse-ssh-generate.ui:148
+#: ssh/seahorse-ssh-generate.ui:131
 msgid "DSA"
 msgstr "DSA"
 
-#: ssh/seahorse-ssh-generate.ui:149
+#: ssh/seahorse-ssh-generate.ui:132
 msgid "ECDSA"
 msgstr "ECDSA"
 
-#: ssh/seahorse-ssh-generate.ui:150
+#: ssh/seahorse-ssh-generate.ui:133
 msgid "ED25519"
 msgstr "ED25519"
 
-#: ssh/seahorse-ssh-generate.ui:195
+#: ssh/seahorse-ssh-generate.ui:178
 msgid ""
 "If there is a computer you want to use this key with, you can set up that "
 "computer to recognize your new key."
@@ -2375,13 +2364,9 @@ msgstr ""
 "Якщо є комп'ютер, з яким бажаєте використовувати цей ключ його, можна "
 "налаштувати цей комп'ютер для розпізнавання нового ключа."
 
-#: ssh/seahorse-ssh-generate.ui:221
-msgid "_Just Create Key"
-msgstr "_Просто створити ключ"
-
-#: ssh/seahorse-ssh-generate.ui:235
-msgid "_Create and Set Up"
-msgstr "Створити та _встановити"
+#: ssh/seahorse-ssh-generate.ui:201
+msgid "_Generate"
+msgstr "С_творити"
 
 #: ssh/seahorse-ssh-key-properties.ui:11
 msgid "SSH Key Properties"
@@ -2486,6 +2471,25 @@ msgstr "Не вдалося налаштувати ключі SSH на відд�
 #: ssh/upload.vala:71
 msgid "Configuring Secure Shell Keys…"
 msgstr "Налаштовування ключів SSH…"
+
+#, c-format
+#~ msgid "Search was not specific enough. Server “%s” found too many keys."
+#~ msgstr ""
+#~ "Параметри пошуку були недостатньо визначеними. Сервер «%s» видав надто "
+#~ "багато ключів."
+
+#, c-format
+#~ msgid "Couldn’t communicate with server “%s”: %s"
+#~ msgstr "Не вдалося зв'язатись з сервером «%s»: %s"
+
+#~ msgid "_Just Create Key"
+#~ msgstr "_Просто створити ключ"
+
+#~ msgid "_Create and Set Up"
+#~ msgstr "Створити та _встановити"
+
+#~ msgid "Seahorse"
+#~ msgstr "Seahorse"
 
 #~ msgid "[Unknown]"
 #~ msgstr "[Невідомо]"
